@@ -1,0 +1,1729 @@
+iteration,laser_distance_um,species,new_particles,newly_qualified_pC,censored_pC,status,case
+0,-4.974999999999999,electrons,,,,unresolved bunch window,Flat pre-K
+0,-4.974999999999999,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+50,-2.4749999999999384,electrons,,,,unresolved bunch window,Flat pre-K
+50,-2.4749999999999384,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+100,0.02500000000012258,electrons,,,,unresolved bunch window,Flat pre-K
+100,0.02500000000012258,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+150,2.5250000000001833,electrons,,,,unresolved bunch window,Flat pre-K
+150,2.5250000000001833,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+200,5.025000000000244,electrons,,,,unresolved bunch window,Flat pre-K
+200,5.025000000000244,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+250,7.475000000000307,electrons,,,,unresolved bunch window,Flat pre-K
+250,7.475000000000307,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+300,9.975000000000358,electrons,,,,unresolved bunch window,Flat pre-K
+300,9.975000000000358,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+350,12.475000000000334,electrons,,,,unresolved bunch window,Flat pre-K
+350,12.475000000000334,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+400,15.02500000000031,electrons,,,,unresolved bunch window,Flat pre-K
+400,15.02500000000031,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+450,17.575000000000287,electrons,,,,unresolved bunch window,Flat pre-K
+450,17.575000000000287,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+500,19.975000000000303,electrons,,,,unresolved bunch window,Flat pre-K
+500,19.975000000000303,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+550,22.425000000000313,electrons,,,,unresolved bunch window,Flat pre-K
+550,22.425000000000313,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+600,24.82500000000031,electrons,,,,unresolved bunch window,Flat pre-K
+600,24.82500000000031,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+650,27.325000000000305,electrons,,,,unresolved bunch window,Flat pre-K
+650,27.325000000000305,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+700,29.925000000000317,electrons,,,,unresolved bunch window,Flat pre-K
+700,29.925000000000317,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+750,32.57500000000034,electrons,,,,unresolved bunch window,Flat pre-K
+750,32.57500000000034,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+800,35.17500000000031,electrons,,,,unresolved bunch window,Flat pre-K
+800,35.17500000000031,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+850,37.72500000000029,electrons,,,,unresolved bunch window,Flat pre-K
+850,37.72500000000029,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+900,40.325000000000266,electrons,,,,unresolved bunch window,Flat pre-K
+900,40.325000000000266,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+950,42.82500000000032,electrons,,,,unresolved bunch window,Flat pre-K
+950,42.82500000000032,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1000,45.32500000000039,electrons,,,,unresolved bunch window,Flat pre-K
+1000,45.32500000000039,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1050,47.82500000000044,electrons,,,,unresolved bunch window,Flat pre-K
+1050,47.82500000000044,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1100,50.32500000000051,electrons,,,,unresolved bunch window,Flat pre-K
+1100,50.32500000000051,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1150,52.77500000000057,electrons,,,,unresolved bunch window,Flat pre-K
+1150,52.77500000000057,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1200,55.275000000000624,electrons,,,,unresolved bunch window,Flat pre-K
+1200,55.275000000000624,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1250,57.72500000000068,electrons,,,,unresolved bunch window,Flat pre-K
+1250,57.72500000000068,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1300,60.17500000000074,electrons,,,,unresolved bunch window,Flat pre-K
+1300,60.17500000000074,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1350,62.67500000000081,electrons,,,,unresolved bunch window,Flat pre-K
+1350,62.67500000000081,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1400,65.17500000000086,electrons,,,,unresolved bunch window,Flat pre-K
+1400,65.17500000000086,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1450,67.62500000000092,electrons,,,,unresolved bunch window,Flat pre-K
+1450,67.62500000000092,nitrogen_electrons,,,,unresolved bunch window,Flat pre-K
+1500,70.12500000000098,electrons,,,14.806312353408497,no usable preceding snapshot,Flat pre-K
+1500,70.12500000000098,nitrogen_electrons,,,429.2806312178449,no usable preceding snapshot,Flat pre-K
+1550,72.57500000000104,electrons,3422.0,2.6701485377003027,0.0,measured,Flat pre-K
+1550,72.57500000000104,nitrogen_electrons,17747.0,26.86813549035477,0.0,measured,Flat pre-K
+1600,75.07500000000111,electrons,3341.0,2.5087026707444453,0.0,measured,Flat pre-K
+1600,75.07500000000111,nitrogen_electrons,17454.0,26.526859229970523,0.0,measured,Flat pre-K
+1650,77.57500000000117,electrons,3354.0,2.4610742524725766,0.0,measured,Flat pre-K
+1650,77.57500000000117,nitrogen_electrons,16944.0,25.742104424487746,0.0,measured,Flat pre-K
+1700,80.02500000000123,electrons,3276.0,2.3269974237574345,0.0,measured,Flat pre-K
+1700,80.02500000000123,nitrogen_electrons,16428.0,25.028126667789547,0.0,measured,Flat pre-K
+1750,82.47500000000129,electrons,3133.0,2.1782608573179045,0.0,measured,Flat pre-K
+1750,82.47500000000129,nitrogen_electrons,15697.0,24.061033818723168,0.0,measured,Flat pre-K
+1800,84.97500000000134,electrons,3193.0,2.204937804936496,0.0,measured,Flat pre-K
+1800,84.97500000000134,nitrogen_electrons,15825.0,24.319755627718013,0.0,measured,Flat pre-K
+1850,87.4750000000014,electrons,3321.0,2.3261165811473927,0.0,measured,Flat pre-K
+1850,87.4750000000014,nitrogen_electrons,15400.0,23.518623522921835,0.0,measured,Flat pre-K
+1900,89.92500000000146,electrons,3258.0,2.2981183696137184,0.0,measured,Flat pre-K
+1900,89.92500000000146,nitrogen_electrons,15148.0,23.304956272655982,0.0,measured,Flat pre-K
+1950,92.42500000000153,electrons,3076.0,1.9231940043797673,0.0,measured,Flat pre-K
+1950,92.42500000000153,nitrogen_electrons,15212.0,23.351108368959526,0.0,measured,Flat pre-K
+2000,94.92500000000159,electrons,3311.0,2.2962308497350428,0.0,measured,Flat pre-K
+2000,94.92500000000159,nitrogen_electrons,14786.0,22.581811120634942,0.0,measured,Flat pre-K
+2050,97.37500000000165,electrons,3117.0,2.2569075189293173,0.0,measured,Flat pre-K
+2050,97.37500000000165,nitrogen_electrons,14499.0,22.105425640123315,0.0,measured,Flat pre-K
+2100,99.82500000000171,electrons,3142.0,2.342349252103969,0.0,measured,Flat pre-K
+2100,99.82500000000171,nitrogen_electrons,14374.0,21.715790369472206,0.0,measured,Flat pre-K
+2150,102.32500000000176,electrons,3456.0,2.5601061287736586,0.0,measured,Flat pre-K
+2150,102.32500000000176,nitrogen_electrons,14523.0,22.095118947756312,0.0,measured,Flat pre-K
+2200,104.77500000000184,electrons,3523.0,2.6063503658011657,0.0,measured,Flat pre-K
+2200,104.77500000000184,nitrogen_electrons,14191.0,21.532386354594625,0.0,measured,Flat pre-K
+2250,107.2750000000019,electrons,3404.0,2.646302869899731,0.0,measured,Flat pre-K
+2250,107.2750000000019,nitrogen_electrons,13953.0,21.073089850784264,0.0,measured,Flat pre-K
+2300,109.77500000000197,electrons,3451.0,2.6987698588563087,0.0,measured,Flat pre-K
+2300,109.77500000000197,nitrogen_electrons,13915.0,20.871712073208446,0.0,measured,Flat pre-K
+2350,112.22500000000203,electrons,3001.0,2.1749266325010717,0.0,measured,Flat pre-K
+2350,112.22500000000203,nitrogen_electrons,13069.0,19.368720242577954,0.0,measured,Flat pre-K
+2400,114.72500000000208,electrons,2970.0,2.0490152577673584,0.0,measured,Flat pre-K
+2400,114.72500000000208,nitrogen_electrons,11674.0,15.576240410327514,0.0,measured,Flat pre-K
+2450,117.17500000000214,electrons,3150.0,2.2295678786224284,0.0,measured,Flat pre-K
+2450,117.17500000000214,nitrogen_electrons,11391.0,11.084439503170227,0.0,measured,Flat pre-K
+2500,119.6750000000022,electrons,3377.0,2.3706271526134954,0.0,measured,Flat pre-K
+2500,119.6750000000022,nitrogen_electrons,12376.0,6.46330290042286,0.0,measured,Flat pre-K
+2550,122.12500000000227,electrons,3661.0,2.613581224953427,0.0,measured,Flat pre-K
+2550,122.12500000000227,nitrogen_electrons,9826.0,2.621789366794194,0.0,measured,Flat pre-K
+2600,124.62500000000234,electrons,3706.0,2.806364555610635,0.0,measured,Flat pre-K
+2600,124.62500000000234,nitrogen_electrons,4294.0,1.0065014296461892,0.0,measured,Flat pre-K
+2650,127.1250000000024,electrons,4101.0,3.188870459023629,0.0,measured,Flat pre-K
+2650,127.1250000000024,nitrogen_electrons,1396.0,0.4210538411291237,0.0,measured,Flat pre-K
+2700,129.57500000000243,electrons,4325.0,3.602803568416567,0.0,measured,Flat pre-K
+2700,129.57500000000243,nitrogen_electrons,569.0,0.24521278860999937,0.0,measured,Flat pre-K
+2750,132.0750000000025,electrons,4438.0,3.678398739557415,0.0,measured,Flat pre-K
+2750,132.0750000000025,nitrogen_electrons,385.0,0.1899484664658389,0.0,measured,Flat pre-K
+2800,134.57500000000255,electrons,4521.0,3.82534216211208,0.0,measured,Flat pre-K
+2800,134.57500000000255,nitrogen_electrons,219.0,0.1238282926755638,0.0,measured,Flat pre-K
+2850,137.0750000000026,electrons,4624.0,4.028344925063332,0.0,measured,Flat pre-K
+2850,137.0750000000026,nitrogen_electrons,148.0,0.07570420595815855,0.0,measured,Flat pre-K
+2900,139.57500000000266,electrons,4702.0,4.113849575567235,0.0,measured,Flat pre-K
+2900,139.57500000000266,nitrogen_electrons,90.0,0.059913614294366604,0.0,measured,Flat pre-K
+2950,142.07500000000275,electrons,4823.0,4.253431670595116,0.0,measured,Flat pre-K
+2950,142.07500000000275,nitrogen_electrons,62.0,0.03390219062939091,0.0,measured,Flat pre-K
+3000,144.5750000000028,electrons,4668.0,4.245787215086485,0.0,measured,Flat pre-K
+3000,144.5750000000028,nitrogen_electrons,38.0,0.015470186134030183,0.0,measured,Flat pre-K
+3050,147.07500000000286,electrons,4598.0,4.028911181026952,0.0,measured,Flat pre-K
+3050,147.07500000000286,nitrogen_electrons,31.0,0.019208621652635004,0.0,measured,Flat pre-K
+3100,149.57500000000292,electrons,4796.0,4.399242581222612,0.0,measured,Flat pre-K
+3100,149.57500000000292,nitrogen_electrons,25.0,0.013589200459936885,0.0,measured,Flat pre-K
+3150,152.07500000000297,electrons,4877.0,4.577896337739025,0.0,measured,Flat pre-K
+3150,152.07500000000297,nitrogen_electrons,13.0,0.004530398885624099,0.0,measured,Flat pre-K
+3200,154.57500000000303,electrons,4773.0,4.433501067020539,0.0,measured,Flat pre-K
+3200,154.57500000000303,nitrogen_electrons,4.0,0.000772284432112165,0.0,measured,Flat pre-K
+3250,157.0750000000031,electrons,4896.0,4.562324298739972,0.0,measured,Flat pre-K
+3250,157.0750000000031,nitrogen_electrons,11.0,0.006808374417021951,0.0,measured,Flat pre-K
+3300,159.52500000000316,electrons,4987.0,4.89386716542888,0.0,measured,Flat pre-K
+3300,159.52500000000316,nitrogen_electrons,5.0,0.002858665028904467,0.0,measured,Flat pre-K
+3350,162.02500000000322,electrons,4943.0,4.804964979143385,0.0,measured,Flat pre-K
+3350,162.02500000000322,nitrogen_electrons,7.0,0.0031964457024084678,0.0,measured,Flat pre-K
+3400,164.57500000000329,electrons,5068.0,4.863572471376174,0.0,measured,Flat pre-K
+3400,164.57500000000329,nitrogen_electrons,3.0,0.0015897840681270991,0.0,measured,Flat pre-K
+3450,167.07500000000334,electrons,4957.0,4.841771616777513,0.0,measured,Flat pre-K
+3450,167.07500000000334,nitrogen_electrons,2.0,0.0008610297401174253,0.0,measured,Flat pre-K
+3500,169.52500000000342,electrons,5143.0,5.137357229777687,0.0,measured,Flat pre-K
+3500,169.52500000000342,nitrogen_electrons,1.0,0.0005284970124510201,0.0,measured,Flat pre-K
+3550,172.02500000000347,electrons,5370.0,5.536284556135198,0.0,measured,Flat pre-K
+3550,172.02500000000347,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+3600,174.5750000000035,electrons,5352.0,5.673884755290463,0.0,measured,Flat pre-K
+3600,174.5750000000035,nitrogen_electrons,2.0,0.002055583690384918,0.0,measured,Flat pre-K
+3650,177.0250000000036,electrons,5584.0,5.933229986620081,0.0,measured,Flat pre-K
+3650,177.0250000000036,nitrogen_electrons,2.0,0.0006840303343631723,0.0,measured,Flat pre-K
+3700,179.47500000000363,electrons,5790.0,6.171057491332855,0.0,measured,Flat pre-K
+3700,179.47500000000363,nitrogen_electrons,1.0,8.530737384526517e-05,0.0,measured,Flat pre-K
+3750,181.97500000000372,electrons,5506.0,6.161997395915261,0.0,measured,Flat pre-K
+3750,181.97500000000372,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+3800,184.47500000000377,electrons,5827.0,6.569984817690388,0.0,measured,Flat pre-K
+3800,184.47500000000377,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+3850,186.97500000000383,electrons,6013.0,6.865004174726918,0.0,measured,Flat pre-K
+3850,186.97500000000383,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+3900,189.4750000000039,electrons,5953.0,6.9539063610124145,0.0,measured,Flat pre-K
+3900,189.4750000000039,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+3950,191.97500000000394,electrons,6030.0,7.159174147818111,0.0,measured,Flat pre-K
+3950,191.97500000000394,nitrogen_electrons,1.0,0.001321263915071008,0.0,measured,Flat pre-K
+4000,194.475000000004,electrons,5997.0,6.955605128903225,0.0,measured,Flat pre-K
+4000,194.475000000004,nitrogen_electrons,1.0,0.0005113616574202157,0.0,measured,Flat pre-K
+4050,196.97500000000406,electrons,5995.0,7.126614429910982,0.0,measured,Flat pre-K
+4050,196.97500000000406,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4100,199.42500000000413,electrons,6279.0,7.5558364503211815,0.0,measured,Flat pre-K
+4100,199.42500000000413,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4150,201.9250000000042,electrons,6309.0,7.525258628286671,0.0,measured,Flat pre-K
+4150,201.9250000000042,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4200,204.42500000000425,electrons,6253.0,7.521861092505071,0.0,measured,Flat pre-K
+4200,204.42500000000425,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4250,206.9250000000043,electrons,6425.0,7.957311928514873,0.0,measured,Flat pre-K
+4250,206.9250000000043,nitrogen_electrons,1.0,0.00010485238980426926,0.0,measured,Flat pre-K
+4300,209.42500000000436,electrons,6588.0,8.011955629002436,0.0,measured,Flat pre-K
+4300,209.42500000000436,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4350,211.92500000000445,electrons,6506.0,8.150688340084928,0.0,measured,Flat pre-K
+4350,211.92500000000445,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4400,214.3750000000045,electrons,6713.0,8.471472343465418,0.0,measured,Flat pre-K
+4400,214.3750000000045,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4450,216.8250000000046,electrons,6660.0,8.266770812623308,0.0,measured,Flat pre-K
+4450,216.8250000000046,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4500,219.32500000000465,electrons,6766.0,8.642198516491408,0.0,measured,Flat pre-K
+4500,219.32500000000465,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4550,221.8250000000047,electrons,6709.0,8.528097939825628,0.0,measured,Flat pre-K
+4550,221.8250000000047,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4600,224.32500000000476,electrons,7002.0,9.015927452468683,0.0,measured,Flat pre-K
+4600,224.32500000000476,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4650,226.82500000000482,electrons,6956.0,9.372102453574312,0.0,measured,Flat pre-K
+4650,226.82500000000482,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4700,229.32500000000488,electrons,6989.0,9.459588999950785,0.0,measured,Flat pre-K
+4700,229.32500000000488,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4750,231.82500000000493,electrons,7327.0,10.163445162707966,0.0,measured,Flat pre-K
+4750,231.82500000000493,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4800,234.27500000000498,electrons,7079.0,9.849739358872519,0.0,measured,Flat pre-K
+4800,234.27500000000498,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4850,236.77500000000504,electrons,7178.0,10.326810008207126,0.0,measured,Flat pre-K
+4850,236.77500000000504,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4900,239.2750000000051,electrons,7408.0,10.57879391200991,0.0,measured,Flat pre-K
+4900,239.2750000000051,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+4950,241.77500000000515,electrons,7104.0,10.853428054356902,0.0,measured,Flat pre-K
+4950,241.77500000000515,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5000,244.2750000000052,electrons,7267.0,11.330498703691536,0.0,measured,Flat pre-K
+5000,244.2750000000052,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5050,246.7750000000053,electrons,7240.0,10.994425789293775,0.0,measured,Flat pre-K
+5050,246.7750000000053,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5100,249.27500000000535,electrons,7386.0,11.165435090301548,0.0,measured,Flat pre-K
+5100,249.27500000000535,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5150,251.72500000000542,electrons,7440.0,11.77132897135564,0.0,measured,Flat pre-K
+5150,251.72500000000542,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5200,254.22500000000548,electrons,7423.0,11.789732290172712,0.0,measured,Flat pre-K
+5200,254.22500000000548,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5250,256.72500000000554,electrons,7241.0,11.106827598068914,0.0,measured,Flat pre-K
+5250,256.72500000000554,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5300,259.2250000000056,electrons,7283.0,11.297089601839183,0.0,measured,Flat pre-K
+5300,259.2250000000056,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5350,261.67500000000564,electrons,7002.0,11.05671394529025,0.0,measured,Flat pre-K
+5350,261.67500000000564,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5400,264.1750000000057,electrons,7416.0,11.379479844543262,0.0,measured,Flat pre-K
+5400,264.1750000000057,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5450,266.67500000000575,electrons,7232.0,11.28378258669457,0.0,measured,Flat pre-K
+5450,266.67500000000575,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5500,269.2250000000054,electrons,6965.0,11.346353870672607,0.0,measured,Flat pre-K
+5500,269.2250000000054,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5550,271.62500000000415,electrons,7152.0,11.578235687767547,0.0,measured,Flat pre-K
+5550,271.62500000000415,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5600,274.17500000000285,electrons,7610.0,11.728859774085615,0.0,measured,Flat pre-K
+5600,274.17500000000285,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5650,276.62500000000153,electrons,7185.0,11.688938728651799,0.0,measured,Flat pre-K
+5650,276.62500000000153,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5700,279.1250000000002,electrons,7154.0,11.920254289783141,0.0,measured,Flat pre-K
+5700,279.1250000000002,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5750,281.6249999999989,electrons,6956.0,11.561814264823111,0.0,measured,Flat pre-K
+5750,281.6249999999989,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5800,284.07499999999766,electrons,7331.0,11.808984992935361,0.0,measured,Flat pre-K
+5800,284.07499999999766,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5850,286.52499999999634,electrons,7234.0,12.199984735802515,0.0,measured,Flat pre-K
+5850,286.52499999999634,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5900,289.02499999999503,electrons,7037.0,12.183846440839856,0.0,measured,Flat pre-K
+5900,289.02499999999503,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+5950,291.5249999999938,electrons,7282.0,12.267369195471082,0.0,measured,Flat pre-K
+5950,291.5249999999938,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6000,294.0249999999925,electrons,7132.0,11.856267365896144,0.0,measured,Flat pre-K
+6000,294.0249999999925,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6050,296.52499999999117,electrons,7147.0,12.452251767587136,0.0,measured,Flat pre-K
+6050,296.52499999999117,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6100,299.02499999998986,electrons,7367.0,12.783511506294241,0.0,measured,Flat pre-K
+6100,299.02499999998986,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6150,301.5249999999886,electrons,7771.0,12.824281935673547,0.0,measured,Flat pre-K
+6150,301.5249999999886,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6200,304.0249999999873,electrons,7332.0,12.255477820235471,0.0,measured,Flat pre-K
+6200,304.0249999999873,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6250,306.524999999986,electrons,7431.0,12.527563810746171,0.0,measured,Flat pre-K
+6250,306.524999999986,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6300,309.0249999999847,electrons,7919.0,12.918846681594973,0.0,measured,Flat pre-K
+6300,309.0249999999847,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6350,311.52499999998344,electrons,7855.0,12.859956061380434,0.0,measured,Flat pre-K
+6350,311.52499999998344,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6400,313.9749999999821,electrons,7764.0,13.292292489590528,0.0,measured,Flat pre-K
+6400,313.9749999999821,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6450,316.4249999999808,electrons,7761.0,13.173661865215491,0.0,measured,Flat pre-K
+6450,316.4249999999808,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6500,318.92499999997955,electrons,7996.0,13.30361760886248,0.0,measured,Flat pre-K
+6500,318.92499999997955,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6550,321.42499999997824,electrons,7949.0,13.216131062485994,0.0,measured,Flat pre-K
+6550,321.42499999997824,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6600,323.92499999997693,electrons,7983.0,13.686123512275646,0.0,measured,Flat pre-K
+6600,323.92499999997693,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6650,326.37499999997567,electrons,8020.0,14.013702587219331,0.0,measured,Flat pre-K
+6650,326.37499999997567,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6700,328.87499999997436,electrons,8096.0,13.53578255393927,0.0,measured,Flat pre-K
+6700,328.87499999997436,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6750,331.37499999997306,electrons,7852.0,12.790589705839212,0.0,measured,Flat pre-K
+6750,331.37499999997306,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6800,333.8749999999718,electrons,8101.0,13.328249743279224,0.0,measured,Flat pre-K
+6800,333.8749999999718,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6850,336.3749999999705,electrons,8338.0,13.715285694401036,0.0,measured,Flat pre-K
+6850,336.3749999999705,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6900,338.8249999999692,electrons,8419.0,13.77729072241542,0.0,measured,Flat pre-K
+6900,338.8249999999692,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+6950,341.3249999999679,electrons,8250.0,13.718683230182673,0.0,measured,Flat pre-K
+6950,341.3249999999679,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7000,343.82499999996656,electrons,8205.0,13.668003321440285,0.0,measured,Flat pre-K
+7000,343.82499999996656,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7050,346.2749999999653,electrons,8645.0,14.158947241883094,0.0,measured,Flat pre-K
+7050,346.2749999999653,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7100,348.774999999964,electrons,8495.0,14.13403197948461,0.0,measured,Flat pre-K
+7100,348.774999999964,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7150,351.3249999999627,electrons,8536.0,14.742474012374855,0.0,measured,Flat pre-K
+7150,351.3249999999627,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7200,353.8249999999614,electrons,8793.0,14.939814215690049,0.0,measured,Flat pre-K
+7200,353.8249999999614,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7250,356.27499999996013,electrons,8599.0,14.779563777990798,0.0,measured,Flat pre-K
+7250,356.27499999996013,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7300,358.7749999999588,electrons,8537.0,14.84355070187777,0.0,measured,Flat pre-K
+7300,358.7749999999588,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7350,361.2749999999575,electrons,8545.0,14.987379716632661,0.0,measured,Flat pre-K
+7350,361.2749999999575,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7400,363.77499999995626,electrons,8554.0,14.914049569346231,0.0,measured,Flat pre-K
+7400,363.77499999995626,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7450,366.224999999955,electrons,8236.0,14.470671149845966,0.0,measured,Flat pre-K
+7450,366.224999999955,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7500,368.7249999999537,electrons,8158.0,14.446322143411106,0.0,measured,Flat pre-K
+7500,368.7249999999537,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7550,371.1749999999524,electrons,8305.0,14.704251734831743,0.0,measured,Flat pre-K
+7550,371.1749999999524,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7600,373.67499999995107,electrons,8402.0,14.817219799570317,0.0,measured,Flat pre-K
+7600,373.67499999995107,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7650,376.17499999994976,electrons,8256.0,14.829111174805972,0.0,measured,Flat pre-K
+7650,376.17499999994976,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7700,378.6249999999485,electrons,8117.0,14.37072697227025,0.0,measured,Flat pre-K
+7700,378.6249999999485,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7750,381.1249999999472,electrons,8299.0,14.635168507272295,0.0,measured,Flat pre-K
+7750,381.1249999999472,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7800,383.6249999999459,electrons,7829.0,14.265969619003972,0.0,measured,Flat pre-K
+7800,383.6249999999459,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7850,386.12499999994463,electrons,8125.0,14.574579119166902,0.0,measured,Flat pre-K
+7850,386.12499999994463,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7900,388.6249999999433,electrons,8294.0,15.278152153942255,0.0,measured,Flat pre-K
+7900,388.6249999999433,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+7950,391.124999999942,electrons,8172.0,15.540894921053532,0.0,measured,Flat pre-K
+7950,391.124999999942,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8000,393.6249999999407,electrons,8274.0,15.667170000936668,0.0,measured,Flat pre-K
+8000,393.6249999999407,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8050,396.12499999993946,electrons,8389.0,15.6532967298285,0.0,measured,Flat pre-K
+8050,396.12499999993946,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8100,398.57499999993814,electrons,8182.0,15.549955016471158,0.0,measured,Flat pre-K
+8100,398.57499999993814,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8150,401.07499999993684,electrons,8236.0,15.715868013806489,0.0,measured,Flat pre-K
+8150,401.07499999993684,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8200,403.5249999999356,electrons,8095.0,15.447745815040996,0.0,measured,Flat pre-K
+8200,403.5249999999356,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8250,406.02499999993427,electrons,8278.0,15.735120716568916,0.0,measured,Flat pre-K
+8250,406.02499999993427,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8300,408.52499999993296,electrons,8195.0,15.621020139903198,0.0,measured,Flat pre-K
+8300,408.52499999993296,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8350,411.02499999993165,electrons,8090.0,15.231152908963315,0.0,measured,Flat pre-K
+8350,411.02499999993165,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8400,413.47499999993033,electrons,8042.0,15.244743052089778,0.0,measured,Flat pre-K
+8400,413.47499999993033,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8450,415.974999999929,electrons,8203.0,15.256917555307151,0.0,measured,Flat pre-K
+8450,415.974999999929,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8500,418.4749999999278,electrons,8497.0,15.61309255641271,0.0,measured,Flat pre-K
+8500,418.4749999999278,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8550,420.97499999992647,electrons,8164.0,15.125829299733349,0.0,measured,Flat pre-K
+8550,420.97499999992647,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8600,423.4249999999252,electrons,8149.0,15.07628190291819,0.0,measured,Flat pre-K
+8600,423.4249999999252,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8650,425.9249999999239,electrons,8358.0,15.35006666131967,0.0,measured,Flat pre-K
+8650,425.9249999999239,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8700,428.3749999999226,electrons,8579.0,15.942653527229009,0.0,measured,Flat pre-K
+8700,428.3749999999226,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8750,430.8749999999213,electrons,8481.0,16.108566524564402,0.0,measured,Flat pre-K
+8750,430.8749999999213,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8800,433.37499999991996,electrons,8560.0,16.420856688490932,0.0,measured,Flat pre-K
+8800,433.37499999991996,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8850,435.8749999999187,electrons,8429.0,16.22351648517563,0.0,measured,Flat pre-K
+8850,435.8749999999187,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8900,438.3749999999174,electrons,8756.0,16.380086259111575,0.0,measured,Flat pre-K
+8900,438.3749999999174,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+8950,440.8749999999161,electrons,8584.0,16.36253232423994,0.0,measured,Flat pre-K
+8950,440.8749999999161,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9000,443.3749999999148,electrons,8615.0,16.598944189043824,0.0,measured,Flat pre-K
+9000,443.3749999999148,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9050,445.87499999991354,electrons,8457.0,16.420007304545553,0.0,measured,Flat pre-K
+9050,445.87499999991354,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9100,448.37499999991223,electrons,8643.0,16.705966566164623,0.0,measured,Flat pre-K
+9100,448.37499999991223,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9150,450.824999999911,electrons,8598.0,16.343845877441016,0.0,measured,Flat pre-K
+9150,450.824999999911,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9200,453.3249999999096,electrons,8518.0,16.340448341659513,0.0,measured,Flat pre-K
+9200,453.3249999999096,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9250,455.8249999999083,electrons,8594.0,16.365363604057972,0.0,measured,Flat pre-K
+9250,455.8249999999083,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9300,458.27499999990704,electrons,8664.0,16.441241903180618,0.0,measured,Flat pre-K
+9300,458.27499999990704,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9350,460.77499999990573,electrons,8522.0,15.847805653325691,0.0,measured,Flat pre-K
+9350,460.77499999990573,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9400,463.2749999999045,electrons,8620.0,15.838179301944452,0.0,measured,Flat pre-K
+9400,463.2749999999045,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9450,465.7249999999031,electrons,8629.0,15.584779758232585,0.0,measured,Flat pre-K
+9450,465.7249999999031,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9500,468.27499999990187,electrons,8632.0,15.59072544585043,0.0,measured,Flat pre-K
+9500,468.27499999990187,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9550,470.72499999990055,electrons,8813.0,16.123855435581625,0.0,measured,Flat pre-K
+9550,470.72499999990055,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9600,473.22499999989924,electrons,8744.0,16.290051560898778,0.0,measured,Flat pre-K
+9600,473.22499999989924,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9650,475.72499999989793,electrons,8452.0,16.0329713534235,0.0,measured,Flat pre-K
+9650,475.72499999989793,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9700,478.2249999998967,electrons,8715.0,16.490789299995875,0.0,measured,Flat pre-K
+9700,478.2249999998967,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9750,480.67499999989536,electrons,9040.0,17.032413129181236,0.0,measured,Flat pre-K
+9750,480.67499999989536,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9800,483.22499999989407,electrons,8762.0,16.682466943675163,0.0,measured,Flat pre-K
+9800,483.22499999989407,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9850,485.6749999998928,electrons,8996.0,16.76004401068857,0.0,measured,Flat pre-K
+9850,485.6749999998928,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9900,488.1749999998915,electrons,8722.0,16.66604552073066,0.0,measured,Flat pre-K
+9900,488.1749999998915,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+9950,490.67499999989013,electrons,8619.0,16.42510360821794,0.0,measured,Flat pre-K
+9950,490.67499999989013,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10000,493.1749999998889,electrons,8878.0,17.055629623688905,0.0,measured,Flat pre-K
+10000,493.1749999998889,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10050,495.6749999998876,electrons,9096.0,16.83818733366564,0.0,measured,Flat pre-K
+10050,495.6749999998876,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10100,498.17499999988627,electrons,8984.0,16.556191863790605,0.0,measured,Flat pre-K
+10100,498.17499999988627,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10150,500.67499999988496,electrons,8817.0,16.699171494599575,0.0,measured,Flat pre-K
+10150,500.67499999988496,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10200,503.1749999998837,electrons,9072.0,16.98598014016401,0.0,measured,Flat pre-K
+10200,503.1749999998837,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10250,505.62499999988245,electrons,9060.0,16.583938406006556,0.0,measured,Flat pre-K
+10250,505.62499999988245,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10300,508.1249999998812,electrons,8744.0,16.383483794891465,0.0,measured,Flat pre-K
+10300,508.1249999998812,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10350,510.6249999998799,electrons,8645.0,16.634618314749005,0.0,measured,Flat pre-K
+10350,510.6249999998799,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10400,513.1249999998803,electrons,9062.0,16.732863724433905,0.0,measured,Flat pre-K
+10400,513.1249999998803,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10450,515.5749999998818,electrons,8935.0,16.438127495379057,0.0,measured,Flat pre-K
+10450,515.5749999998818,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10500,518.0749999998833,electrons,8554.0,16.233425964536917,0.0,measured,Flat pre-K
+10500,518.0749999998833,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10550,520.5249999998846,electrons,8440.0,16.359134788456597,0.0,measured,Flat pre-K
+10550,520.5249999998846,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10600,523.0249999998861,electrons,8564.0,16.735695004251962,0.0,measured,Flat pre-K
+10600,523.0249999998861,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10650,525.4749999998875,electrons,8613.0,16.793169984557537,0.0,measured,Flat pre-K
+10650,525.4749999998875,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10700,527.9749999998888,electrons,8801.0,16.802230079975182,0.0,measured,Flat pre-K
+10700,527.9749999998888,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+10750,530.4749999998902,electrons,8649.0,16.819784014846903,0.0,measured,Flat pre-K
+10750,530.4749999998902,nitrogen_electrons,0.0,0.0,0.0,measured,Flat pre-K
+0,-4.974999999999999,electrons,,,,unresolved bunch window,Mid pre-K
+0,-4.974999999999999,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+50,-2.4749999999999384,electrons,,,,unresolved bunch window,Mid pre-K
+50,-2.4749999999999384,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+100,0.02500000000012258,electrons,,,,unresolved bunch window,Mid pre-K
+100,0.02500000000012258,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+150,2.5250000000001833,electrons,,,,unresolved bunch window,Mid pre-K
+150,2.5250000000001833,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+200,5.025000000000244,electrons,,,,unresolved bunch window,Mid pre-K
+200,5.025000000000244,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+250,7.475000000000307,electrons,,,,unresolved bunch window,Mid pre-K
+250,7.475000000000307,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+300,9.975000000000358,electrons,,,,unresolved bunch window,Mid pre-K
+300,9.975000000000358,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+350,12.475000000000334,electrons,,,,unresolved bunch window,Mid pre-K
+350,12.475000000000334,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+400,15.02500000000031,electrons,,,,unresolved bunch window,Mid pre-K
+400,15.02500000000031,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+450,17.575000000000287,electrons,,,,unresolved bunch window,Mid pre-K
+450,17.575000000000287,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+500,19.975000000000303,electrons,,,,unresolved bunch window,Mid pre-K
+500,19.975000000000303,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+550,22.425000000000313,electrons,,,,unresolved bunch window,Mid pre-K
+550,22.425000000000313,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+600,24.82500000000031,electrons,,,,unresolved bunch window,Mid pre-K
+600,24.82500000000031,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+650,27.325000000000305,electrons,,,,unresolved bunch window,Mid pre-K
+650,27.325000000000305,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+700,29.925000000000317,electrons,,,,unresolved bunch window,Mid pre-K
+700,29.925000000000317,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+750,32.57500000000034,electrons,,,,unresolved bunch window,Mid pre-K
+750,32.57500000000034,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+800,35.17500000000031,electrons,,,,unresolved bunch window,Mid pre-K
+800,35.17500000000031,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+850,37.72500000000029,electrons,,,,unresolved bunch window,Mid pre-K
+850,37.72500000000029,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+900,40.325000000000266,electrons,,,,unresolved bunch window,Mid pre-K
+900,40.325000000000266,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+950,42.82500000000032,electrons,,,,unresolved bunch window,Mid pre-K
+950,42.82500000000032,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1000,45.32500000000039,electrons,,,,unresolved bunch window,Mid pre-K
+1000,45.32500000000039,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1050,47.82500000000044,electrons,,,,unresolved bunch window,Mid pre-K
+1050,47.82500000000044,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1100,50.32500000000051,electrons,,,,unresolved bunch window,Mid pre-K
+1100,50.32500000000051,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1150,52.77500000000057,electrons,,,,unresolved bunch window,Mid pre-K
+1150,52.77500000000057,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1200,55.275000000000624,electrons,,,,unresolved bunch window,Mid pre-K
+1200,55.275000000000624,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1250,57.72500000000068,electrons,,,,unresolved bunch window,Mid pre-K
+1250,57.72500000000068,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1300,60.17500000000074,electrons,,,,unresolved bunch window,Mid pre-K
+1300,60.17500000000074,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1350,62.67500000000081,electrons,,,,unresolved bunch window,Mid pre-K
+1350,62.67500000000081,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1400,65.17500000000086,electrons,,,,unresolved bunch window,Mid pre-K
+1400,65.17500000000086,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1450,67.62500000000092,electrons,,,,unresolved bunch window,Mid pre-K
+1450,67.62500000000092,nitrogen_electrons,,,,unresolved bunch window,Mid pre-K
+1500,70.12500000000098,electrons,,,14.806312353408497,no usable preceding snapshot,Mid pre-K
+1500,70.12500000000098,nitrogen_electrons,,,429.2806312178449,no usable preceding snapshot,Mid pre-K
+1550,72.57500000000104,electrons,3422.0,2.6701485377003027,0.0,measured,Mid pre-K
+1550,72.57500000000104,nitrogen_electrons,17747.0,26.86813549035477,0.0,measured,Mid pre-K
+1600,75.07500000000111,electrons,3341.0,2.5087026707444453,0.0,measured,Mid pre-K
+1600,75.07500000000111,nitrogen_electrons,17454.0,26.526859229970523,0.0,measured,Mid pre-K
+1650,77.57500000000117,electrons,3354.0,2.4610742524725766,0.0,measured,Mid pre-K
+1650,77.57500000000117,nitrogen_electrons,16944.0,25.742104424487746,0.0,measured,Mid pre-K
+1700,80.02500000000123,electrons,3276.0,2.3269974237574345,0.0,measured,Mid pre-K
+1700,80.02500000000123,nitrogen_electrons,16428.0,25.028126667789547,0.0,measured,Mid pre-K
+1750,82.47500000000129,electrons,3133.0,2.1782608573179045,0.0,measured,Mid pre-K
+1750,82.47500000000129,nitrogen_electrons,15697.0,24.061033818723168,0.0,measured,Mid pre-K
+1800,84.97500000000134,electrons,3193.0,2.204937804936496,0.0,measured,Mid pre-K
+1800,84.97500000000134,nitrogen_electrons,15825.0,24.319755627718013,0.0,measured,Mid pre-K
+1850,87.4750000000014,electrons,3321.0,2.3261165811473927,0.0,measured,Mid pre-K
+1850,87.4750000000014,nitrogen_electrons,15400.0,23.518623522921835,0.0,measured,Mid pre-K
+1900,89.92500000000146,electrons,3258.0,2.2981183696137184,0.0,measured,Mid pre-K
+1900,89.92500000000146,nitrogen_electrons,15148.0,23.304956272655982,0.0,measured,Mid pre-K
+1950,92.42500000000153,electrons,3076.0,1.9231940043797673,0.0,measured,Mid pre-K
+1950,92.42500000000153,nitrogen_electrons,15212.0,23.351108368959526,0.0,measured,Mid pre-K
+2000,94.92500000000159,electrons,3311.0,2.2962308497350428,0.0,measured,Mid pre-K
+2000,94.92500000000159,nitrogen_electrons,14786.0,22.581811120634942,0.0,measured,Mid pre-K
+2050,97.37500000000165,electrons,3117.0,2.2569075189293173,0.0,measured,Mid pre-K
+2050,97.37500000000165,nitrogen_electrons,14499.0,22.105425640123315,0.0,measured,Mid pre-K
+2100,99.82500000000171,electrons,3142.0,2.342349252103969,0.0,measured,Mid pre-K
+2100,99.82500000000171,nitrogen_electrons,14374.0,21.715790369472206,0.0,measured,Mid pre-K
+2150,102.32500000000176,electrons,3456.0,2.5601061287736586,0.0,measured,Mid pre-K
+2150,102.32500000000176,nitrogen_electrons,14523.0,22.095118947756312,0.0,measured,Mid pre-K
+2200,104.77500000000184,electrons,3523.0,2.6063503658011657,0.0,measured,Mid pre-K
+2200,104.77500000000184,nitrogen_electrons,14209.0,21.54585066306249,0.0,measured,Mid pre-K
+2250,107.2750000000019,electrons,3412.0,2.655300047988072,0.0,measured,Mid pre-K
+2250,107.2750000000019,nitrogen_electrons,14118.0,21.26555396107958,0.0,measured,Mid pre-K
+2300,109.77500000000197,electrons,3552.0,2.803485819620219,0.0,measured,Mid pre-K
+2300,109.77500000000197,nitrogen_electrons,14308.0,21.34500835936373,0.0,measured,Mid pre-K
+2350,112.22500000000203,electrons,3451.0,2.7153331603893243,0.0,measured,Mid pre-K
+2350,112.22500000000203,nitrogen_electrons,14178.0,20.963250683940043,0.0,measured,Mid pre-K
+2400,114.72500000000208,electrons,3398.0,2.6800899928322615,0.0,measured,Mid pre-K
+2400,114.72500000000208,nitrogen_electrons,14106.0,18.476021334035803,0.0,measured,Mid pre-K
+2450,117.17500000000214,electrons,3547.0,2.808577613844137,0.0,measured,Mid pre-K
+2450,117.17500000000214,nitrogen_electrons,15335.0,13.495420376609742,0.0,measured,Mid pre-K
+2500,119.6750000000022,electrons,3863.0,3.171165645648432,0.0,measured,Mid pre-K
+2500,119.6750000000022,nitrogen_electrons,16820.0,6.8956150038881,0.0,measured,Mid pre-K
+2550,122.12500000000227,electrons,3899.0,3.472208351890974,0.0,measured,Mid pre-K
+2550,122.12500000000227,nitrogen_electrons,11362.0,2.3655526185461486,0.0,measured,Mid pre-K
+2600,124.62500000000234,electrons,4395.0,4.045898859935332,0.0,measured,Mid pre-K
+2600,124.62500000000234,nitrogen_electrons,3888.0,0.8448763812778877,0.0,measured,Mid pre-K
+2650,127.1250000000024,electrons,4361.0,4.200046316693621,0.0,measured,Mid pre-K
+2650,127.1250000000024,nitrogen_electrons,1165.0,0.38859256068071635,0.0,measured,Mid pre-K
+2700,129.62500000000247,electrons,4442.0,4.197215036875626,0.0,measured,Mid pre-K
+2700,129.62500000000247,nitrogen_electrons,529.0,0.23743148800103392,0.0,measured,Mid pre-K
+2750,132.0750000000025,electrons,4561.0,4.347272867230128,0.0,measured,Mid pre-K
+2750,132.0750000000025,nitrogen_electrons,369.0,0.19348333900406647,0.0,measured,Mid pre-K
+2800,134.57500000000255,electrons,4626.0,4.533193575279321,0.0,measured,Mid pre-K
+2800,134.57500000000255,nitrogen_electrons,217.0,0.11058692991889493,0.0,measured,Mid pre-K
+2850,137.12500000000264,electrons,4707.0,4.712822550399669,0.0,measured,Mid pre-K
+2850,137.12500000000264,nitrogen_electrons,145.0,0.0750603784209072,0.0,measured,Mid pre-K
+2900,139.57500000000266,electrons,4667.0,4.592650451457507,0.0,measured,Mid pre-K
+2900,139.57500000000266,nitrogen_electrons,83.0,0.03833407453780356,0.0,measured,Mid pre-K
+2950,142.07500000000275,electrons,4898.0,4.961660587738037,0.0,measured,Mid pre-K
+2950,142.07500000000275,nitrogen_electrons,54.0,0.024942975700160862,0.0,measured,Mid pre-K
+3000,144.5750000000028,electrons,4860.0,4.8704304602688575,0.0,measured,Mid pre-K
+3000,144.5750000000028,nitrogen_electrons,42.0,0.025901988961887334,0.0,measured,Mid pre-K
+3050,147.07500000000286,electrons,4882.0,5.020173703976899,0.0,measured,Mid pre-K
+3050,147.07500000000286,nitrogen_electrons,36.0,0.019139740398675432,0.0,measured,Mid pre-K
+3100,149.57500000000292,electrons,5038.0,5.471290954979686,0.0,measured,Mid pre-K
+3100,149.57500000000292,nitrogen_electrons,12.0,0.005438898480228773,0.0,measured,Mid pre-K
+3150,152.07500000000297,electrons,4976.0,5.291976566505771,0.0,measured,Mid pre-K
+3150,152.07500000000297,nitrogen_electrons,13.0,0.005882951510167732,0.0,measured,Mid pre-K
+3200,154.57500000000303,electrons,4855.0,5.0412510092887475,0.0,measured,Mid pre-K
+3200,154.57500000000303,nitrogen_electrons,8.0,0.005975799872581714,0.0,measured,Mid pre-K
+3250,157.0750000000031,electrons,4953.0,5.2513948891143025,0.0,measured,Mid pre-K
+3250,157.0750000000031,nitrogen_electrons,5.0,0.0016447166222472622,0.0,measured,Mid pre-K
+3300,159.57500000000317,electrons,5001.0,5.383521280621393,0.0,measured,Mid pre-K
+3300,159.57500000000317,nitrogen_electrons,5.0,0.001989630580411817,0.0,measured,Mid pre-K
+3350,162.07500000000323,electrons,4914.0,5.3146268050498415,0.0,measured,Mid pre-K
+3350,162.07500000000323,nitrogen_electrons,8.0,0.008383914245014211,0.0,measured,Mid pre-K
+3400,164.52500000000327,electrons,4775.0,5.208611105197706,0.0,measured,Mid pre-K
+3400,164.52500000000327,nitrogen_electrons,3.0,0.00023754208724096725,0.0,measured,Mid pre-K
+3450,167.02500000000333,electrons,5120.0,5.900387140731266,0.0,measured,Mid pre-K
+3450,167.02500000000333,nitrogen_electrons,1.0,4.6520809407040376e-05,0.0,measured,Mid pre-K
+3500,169.52500000000342,electrons,5038.0,5.694647473955949,0.0,measured,Mid pre-K
+3500,169.52500000000342,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+3550,172.02500000000347,electrons,4922.0,5.546791750126573,0.0,measured,Mid pre-K
+3550,172.02500000000347,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+3600,174.52500000000353,electrons,5106.0,5.910453913417523,0.0,measured,Mid pre-K
+3600,174.52500000000353,nitrogen_electrons,1.0,2.436374639153754e-06,0.0,measured,Mid pre-K
+3650,176.97500000000358,electrons,5154.0,5.74057712433698,0.0,measured,Mid pre-K
+3650,176.97500000000358,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+3700,179.47500000000363,electrons,5099.0,5.87175975590472,0.0,measured,Mid pre-K
+3700,179.47500000000363,nitrogen_electrons,2.0,0.001784700672907892,0.0,measured,Mid pre-K
+3750,181.97500000000372,electrons,5343.0,6.2498929049321665,0.0,measured,Mid pre-K
+3750,181.97500000000372,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+3800,184.47500000000377,electrons,5439.0,6.359998231188075,0.0,measured,Mid pre-K
+3800,184.47500000000377,nitrogen_electrons,1.0,0.0006839757576277093,0.0,measured,Mid pre-K
+3850,186.92500000000382,electrons,5479.0,6.515404034532127,0.0,measured,Mid pre-K
+3850,186.92500000000382,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+3900,189.42500000000388,electrons,5589.0,6.946387740162425,0.0,measured,Mid pre-K
+3900,189.42500000000388,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+3950,191.97500000000394,electrons,5631.0,7.398763337750987,0.0,measured,Mid pre-K
+3950,191.97500000000394,nitrogen_electrons,2.0,0.0014065712889162732,0.0,measured,Mid pre-K
+4000,194.42500000000402,electrons,5693.0,7.995219619411585,0.0,measured,Mid pre-K
+4000,194.42500000000402,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4050,196.92500000000408,electrons,5957.0,9.003784407915429,0.0,measured,Mid pre-K
+4050,196.92500000000408,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4100,199.42500000000413,electrons,5909.0,10.033741088377662,0.0,measured,Mid pre-K
+4100,199.42500000000413,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4150,201.9250000000042,electrons,6210.0,12.748309260554798,0.0,measured,Mid pre-K
+4150,201.9250000000042,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4200,204.42500000000425,electrons,6449.0,15.076565030897658,0.0,measured,Mid pre-K
+4200,204.42500000000425,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4250,206.87500000000432,electrons,6312.0,15.548759587212293,0.0,measured,Mid pre-K
+4250,206.87500000000432,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4300,209.37500000000438,electrons,6559.0,17.480007009741733,0.0,measured,Mid pre-K
+4300,209.37500000000438,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4350,211.82500000000445,electrons,6848.0,19.95234346415758,0.0,measured,Mid pre-K
+4350,211.82500000000445,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4400,214.3250000000045,electrons,6943.0,21.648280075146022,0.0,measured,Mid pre-K
+4400,214.3250000000045,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4450,216.87500000000455,electrons,7092.0,22.920153886725224,0.0,measured,Mid pre-K
+4450,216.87500000000455,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4500,219.3750000000046,electrons,7125.0,23.802569430004755,0.0,measured,Mid pre-K
+4500,219.3750000000046,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4550,221.87500000000466,electrons,7207.0,25.622767766338196,0.0,measured,Mid pre-K
+4550,221.87500000000466,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4600,224.32500000000476,electrons,7332.0,26.553000479877234,0.0,measured,Mid pre-K
+4600,224.32500000000476,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4650,226.82500000000482,electrons,7523.0,28.70382938162485,0.0,measured,Mid pre-K
+4650,226.82500000000482,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4700,229.32500000000488,electrons,7684.0,30.404799378955595,0.0,measured,Mid pre-K
+4700,229.32500000000488,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4750,231.82500000000493,electrons,7676.0,29.608265990155722,0.0,measured,Mid pre-K
+4750,231.82500000000493,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4800,234.325000000005,electrons,7758.0,30.28777314647798,0.0,measured,Mid pre-K
+4800,234.325000000005,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4850,236.77500000000504,electrons,7714.0,30.80747028640578,0.0,measured,Mid pre-K
+4850,236.77500000000504,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4900,239.2750000000051,electrons,7580.0,30.43499969701448,0.0,measured,Mid pre-K
+4900,239.2750000000051,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+4950,241.77500000000515,electrons,7670.0,32.66478984701985,0.0,measured,Mid pre-K
+4950,241.77500000000515,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5000,244.22500000000525,electrons,7682.0,32.47855455232434,0.0,measured,Mid pre-K
+5000,244.22500000000525,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5050,246.7250000000053,electrons,7889.0,33.059596088308936,0.0,measured,Mid pre-K
+5050,246.7250000000053,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5100,249.22500000000537,electrons,8052.0,31.771363771115173,0.0,measured,Mid pre-K
+5100,249.22500000000537,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5150,251.72500000000542,electrons,7894.0,31.09940669430782,0.0,measured,Mid pre-K
+5150,251.72500000000542,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5200,254.22500000000548,electrons,7707.0,29.794815871498137,0.0,measured,Mid pre-K
+5200,254.22500000000548,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5250,256.72500000000554,electrons,7599.0,29.90303367787592,0.0,measured,Mid pre-K
+5250,256.72500000000554,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5300,259.2250000000056,electrons,8085.0,31.841516593272704,0.0,measured,Mid pre-K
+5300,259.2250000000056,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5350,261.67500000000564,electrons,7942.0,32.26148976627746,0.0,measured,Mid pre-K
+5350,261.67500000000564,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5400,264.12500000000574,electrons,7495.0,29.389628270877196,0.0,measured,Mid pre-K
+5400,264.12500000000574,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5450,266.6250000000058,electrons,7943.0,31.40675784788573,0.0,measured,Mid pre-K
+5450,266.6250000000058,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5500,269.1250000000054,electrons,8025.0,30.54101539686767,0.0,measured,Mid pre-K
+5500,269.1250000000054,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5550,271.62500000000415,electrons,7740.0,31.20888284727132,0.0,measured,Mid pre-K
+5550,271.62500000000415,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5600,274.12500000000284,electrons,7657.0,31.944701013307682,0.0,measured,Mid pre-K
+5600,274.12500000000284,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5650,276.62500000000153,electrons,7581.0,30.127019370146154,0.0,measured,Mid pre-K
+5650,276.62500000000153,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5700,279.0750000000003,electrons,7249.0,30.246562295795343,0.0,measured,Mid pre-K
+5700,279.0750000000003,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5750,281.57499999999897,electrons,7475.0,31.430037259722997,0.0,measured,Mid pre-K
+5750,281.57499999999897,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5800,284.07499999999766,electrons,7743.0,30.858747909777954,0.0,measured,Mid pre-K
+5800,284.07499999999766,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5850,286.5749999999964,electrons,7462.0,31.068577202957023,0.0,measured,Mid pre-K
+5850,286.5749999999964,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5900,289.0749999999951,electrons,7348.0,31.250408284602308,0.0,measured,Mid pre-K
+5900,289.0749999999951,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+5950,291.5249999999938,electrons,7426.0,28.87213323747474,0.0,measured,Mid pre-K
+5950,291.5249999999938,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6000,294.0249999999925,electrons,7644.0,30.366419808090537,0.0,measured,Mid pre-K
+6000,294.0249999999925,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6050,296.52499999999117,electrons,7642.0,31.45740629796321,0.0,measured,Mid pre-K
+6050,296.52499999999117,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6100,299.02499999998986,electrons,7739.0,30.58694504724883,0.0,measured,Mid pre-K
+6100,299.02499999998986,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6150,301.5249999999886,electrons,7519.0,30.354150928878887,0.0,measured,Mid pre-K
+6150,301.5249999999886,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6200,304.0249999999873,electrons,7609.0,30.24844981567311,0.0,measured,Mid pre-K
+6200,304.0249999999873,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6250,306.47499999998604,electrons,7741.0,31.063229229966918,0.0,measured,Mid pre-K
+6250,306.47499999998604,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6300,308.97499999998473,electrons,7709.0,30.25411237530965,0.0,measured,Mid pre-K
+6300,308.97499999998473,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6350,311.4749999999834,electrons,7891.0,29.585301164966975,0.0,measured,Mid pre-K
+6350,311.4749999999834,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6400,313.9749999999821,electrons,7860.0,30.852141590203235,0.0,measured,Mid pre-K
+6400,313.9749999999821,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6450,316.47499999998087,electrons,7787.0,30.45356030915555,0.0,measured,Mid pre-K
+6450,316.47499999998087,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6500,318.97499999997956,electrons,8049.0,31.94407184001494,0.0,measured,Mid pre-K
+6500,318.97499999997956,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6550,321.42499999997824,electrons,8031.0,33.58432661458122,0.0,measured,Mid pre-K
+6550,321.42499999997824,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6600,323.874999999977,electrons,8095.0,34.65643790566747,0.0,measured,Mid pre-K
+6600,323.874999999977,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6650,326.37499999997567,electrons,7956.0,31.21077036715061,0.0,measured,Mid pre-K
+6650,326.37499999997567,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6700,328.87499999997436,electrons,7711.0,28.30619186051984,0.0,measured,Mid pre-K
+6700,328.87499999997436,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6750,331.37499999997306,electrons,7778.0,27.633291023773122,0.0,measured,Mid pre-K
+6750,331.37499999997306,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6800,333.82499999997174,electrons,7714.0,27.55149849569721,0.0,measured,Mid pre-K
+6800,333.82499999997174,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6850,336.32499999997043,electrons,7922.0,28.648147545206154,0.0,measured,Mid pre-K
+6850,336.32499999997043,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6900,338.8749999999692,electrons,8106.0,30.348173782596845,0.0,measured,Mid pre-K
+6900,338.8749999999692,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+6950,341.3249999999679,electrons,8031.0,29.461354026267088,0.0,measured,Mid pre-K
+6950,341.3249999999679,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7000,343.82499999996656,electrons,7902.0,28.93567974005642,0.0,measured,Mid pre-K
+7000,343.82499999996656,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7050,346.32499999996526,electrons,7979.0,28.955498698782367,0.0,measured,Mid pre-K
+7050,346.32499999996526,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7100,348.824999999964,electrons,8016.0,28.127192058691758,0.0,measured,Mid pre-K
+7100,348.824999999964,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7150,351.3249999999627,electrons,8238.0,30.584113767430686,0.0,measured,Mid pre-K
+7150,351.3249999999627,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7200,353.77499999996144,electrons,7929.0,27.559363161858037,0.0,measured,Mid pre-K
+7200,353.77499999996144,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7250,356.27499999996013,electrons,7824.0,26.35669841249719,0.0,measured,Mid pre-K
+7250,356.27499999996013,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7300,358.7749999999588,electrons,8012.0,28.154875683579686,0.0,measured,Mid pre-K
+7300,358.7749999999588,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7350,361.3249999999575,electrons,8081.0,29.249322626563316,0.0,measured,Mid pre-K
+7350,361.3249999999575,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7400,363.72499999995625,electrons,7886.0,30.11600883752058,0.0,measured,Mid pre-K
+7400,363.72499999995625,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7450,366.17499999995493,electrons,8081.0,30.515848465152875,0.0,measured,Mid pre-K
+7450,366.17499999995493,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7500,368.7249999999537,electrons,7971.0,29.43996213430936,0.0,measured,Mid pre-K
+7500,368.7249999999537,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7550,371.1749999999524,electrons,7934.0,29.0445267197274,0.0,measured,Mid pre-K
+7550,371.1749999999524,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7600,373.67499999995107,electrons,7814.0,28.83564118648756,0.0,measured,Mid pre-K
+7600,373.67499999995107,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7650,376.17499999994976,electrons,7673.0,26.896214511151204,0.0,measured,Mid pre-K
+7650,376.17499999994976,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7700,378.67499999994845,electrons,7666.0,27.764159068694145,0.0,measured,Mid pre-K
+7700,378.67499999994845,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7750,381.1749999999472,electrons,7812.0,28.75510700499719,0.0,measured,Mid pre-K
+7750,381.1749999999472,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7800,383.6749999999459,electrons,7723.0,30.63539139080131,0.0,measured,Mid pre-K
+7800,383.6749999999459,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7850,386.12499999994463,electrons,8272.0,33.39840590653117,0.0,measured,Mid pre-K
+7850,386.12499999994463,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7900,388.6249999999433,electrons,7971.0,29.204022149474667,0.0,measured,Mid pre-K
+7900,388.6249999999433,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+7950,391.124999999942,electrons,7726.0,25.631890779086646,0.0,measured,Mid pre-K
+7950,391.124999999942,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8000,393.6249999999407,electrons,7627.0,27.142221268671342,0.0,measured,Mid pre-K
+8000,393.6249999999407,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8050,396.12499999993946,electrons,7534.0,28.193255254445592,0.0,measured,Mid pre-K
+8050,396.12499999993946,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8100,398.57499999993814,electrons,7742.0,29.84043093523428,0.0,measured,Mid pre-K
+8100,398.57499999993814,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8150,401.07499999993684,electrons,7898.0,28.945117339450494,0.0,measured,Mid pre-K
+8150,401.07499999993684,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8200,403.5749999999355,electrons,7841.0,27.485120713297203,0.0,measured,Mid pre-K
+8200,403.5749999999355,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8250,406.0749999999342,electrons,7946.0,30.609909872439992,0.0,measured,Mid pre-K
+8250,406.0749999999342,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8300,408.52499999993296,electrons,7944.0,31.51969445396017,0.0,measured,Mid pre-K
+8300,408.52499999993296,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8350,411.02499999993165,electrons,7850.0,31.19755772800004,0.0,measured,Mid pre-K
+8350,411.02499999993165,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8400,413.5249999999304,electrons,7913.0,31.08084608216875,0.0,measured,Mid pre-K
+8400,413.5249999999304,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8450,416.0249999999291,electrons,7579.0,27.467503861096226,0.0,measured,Mid pre-K
+8450,416.0249999999291,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8500,418.5249999999278,electrons,7609.0,28.172807122427095,0.0,measured,Mid pre-K
+8500,418.5249999999278,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8550,421.0249999999265,electrons,7822.0,32.27407323213641,0.0,measured,Mid pre-K
+8550,421.0249999999265,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8600,423.52499999992517,electrons,8132.0,32.30301520360938,0.0,measured,Mid pre-K
+8600,423.52499999992517,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8650,426.0249999999239,electrons,7925.0,31.716940281281303,0.0,measured,Mid pre-K
+8650,426.0249999999239,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8700,428.5249999999226,electrons,7884.0,30.136771556185593,0.0,measured,Mid pre-K
+8700,428.5249999999226,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8750,430.9749999999213,electrons,8150.0,30.497287853011635,0.0,measured,Mid pre-K
+8750,430.9749999999213,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8800,433.47499999992,electrons,7664.0,29.329542221406186,0.0,measured,Mid pre-K
+8800,433.47499999992,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8850,435.9749999999187,electrons,7680.0,27.17147782679074,0.0,measured,Mid pre-K
+8850,435.9749999999187,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8900,438.4249999999174,electrons,7778.0,28.641226638983692,0.0,measured,Mid pre-K
+8900,438.4249999999174,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+8950,440.8749999999161,electrons,8229.0,30.93676539809603,0.0,measured,Mid pre-K
+8950,440.8749999999161,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9000,443.3749999999148,electrons,8133.0,30.40951817865389,0.0,measured,Mid pre-K
+9000,443.3749999999148,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9050,445.82499999991353,electrons,8065.0,31.048129070938458,0.0,measured,Mid pre-K
+9050,445.82499999991353,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9100,448.37499999991223,electrons,7903.0,31.07770021570428,0.0,measured,Mid pre-K
+9100,448.37499999991223,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9150,450.8749999999109,electrons,7866.0,30.290289839651066,0.0,measured,Mid pre-K
+9150,450.8749999999109,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9200,453.3749999999096,electrons,8394.0,32.430737382066255,0.0,measured,Mid pre-K
+9200,453.3749999999096,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9250,455.8749999999083,electrons,8200.0,33.54248659060445,0.0,measured,Mid pre-K
+9250,455.8749999999083,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9300,458.324999999907,electrons,8265.0,33.29994028619539,0.0,measured,Mid pre-K
+9300,458.324999999907,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9350,460.82499999990574,electrons,8242.0,34.117550980306746,0.0,measured,Mid pre-K
+9350,460.82499999990574,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9400,463.32499999990443,electrons,8216.0,33.69977991382715,0.0,measured,Mid pre-K
+9400,463.32499999990443,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9450,465.7749999999032,electrons,8236.0,30.540700810221956,0.0,measured,Mid pre-K
+9450,465.7749999999032,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9500,468.27499999990187,electrons,8027.0,30.259774934945977,0.0,measured,Mid pre-K
+9500,468.27499999990187,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9550,470.77499999990056,electrons,8500.0,33.15491584218291,0.0,measured,Mid pre-K
+9550,470.77499999990056,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9600,473.27499999989925,electrons,8401.0,34.5658369514904,0.0,measured,Mid pre-K
+9600,473.27499999989925,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9650,475.774999999898,electrons,8210.0,32.89129223246169,0.0,measured,Mid pre-K
+9650,475.774999999898,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9700,478.2749999998967,electrons,8053.0,31.8188663547293,0.0,measured,Mid pre-K
+9700,478.2749999998967,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9750,480.82499999989534,electrons,8169.0,31.09657541449063,0.0,measured,Mid pre-K
+9750,480.82499999989534,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9800,483.2749999998941,electrons,8696.0,32.93407601637852,0.0,measured,Mid pre-K
+9800,483.2749999998941,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9850,485.72499999989276,electrons,8705.0,33.882554755411654,0.0,measured,Mid pre-K
+9850,485.72499999989276,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9900,488.22499999989145,electrons,8578.0,33.31724255174929,0.0,measured,Mid pre-K
+9900,488.22499999989145,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+9950,490.7249999998902,electrons,8503.0,35.51148441070644,0.0,measured,Mid pre-K
+9950,490.7249999998902,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10000,493.2749999998889,electrons,8397.0,32.05921055261429,0.0,measured,Mid pre-K
+10000,493.2749999998889,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10050,495.7749999998876,electrons,8692.0,34.10496751444902,0.0,measured,Mid pre-K
+10050,495.7749999998876,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10100,498.27499999988635,electrons,8381.0,34.45950666499211,0.0,measured,Mid pre-K
+10100,498.27499999988635,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10150,500.72499999988503,electrons,8505.0,35.36299951358224,0.0,measured,Mid pre-K
+10150,500.72499999988503,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10200,503.2249999998837,electrons,8665.0,35.2642193065981,0.0,measured,Mid pre-K
+10200,503.2249999998837,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10250,505.7249999998824,electrons,8637.0,35.53413464924751,0.0,measured,Mid pre-K
+10250,505.7249999998824,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10300,508.2249999998811,electrons,8482.0,35.19658317761117,0.0,measured,Mid pre-K
+10300,508.2249999998811,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10350,510.72499999987986,electrons,8891.0,36.42881907173819,0.0,measured,Mid pre-K
+10350,510.72499999987986,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10400,513.2249999998804,electrons,8708.0,35.70621354485249,0.0,measured,Mid pre-K
+10400,513.2249999998804,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10450,515.7249999998818,electrons,8372.0,33.80548102702859,0.0,measured,Mid pre-K
+10450,515.7249999998818,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10500,518.1749999998832,electrons,8555.0,34.922578208556835,0.0,measured,Mid pre-K
+10500,518.1749999998832,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10550,520.6749999998846,electrons,8515.0,34.889232024033895,0.0,measured,Mid pre-K
+10550,520.6749999998846,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10600,523.174999999886,electrons,8588.0,36.093155119980416,0.0,measured,Mid pre-K
+10600,523.174999999886,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10650,525.6749999998874,electrons,8684.0,34.47114637090748,0.0,measured,Mid pre-K
+10650,525.6749999998874,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10700,528.1749999998889,electrons,8692.0,35.41490631024403,0.0,measured,Mid pre-K
+10700,528.1749999998889,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+10750,530.6249999998902,electrons,8710.0,37.07781132335506,0.0,measured,Mid pre-K
+10750,530.6249999998902,nitrogen_electrons,0.0,0.0,0.0,measured,Mid pre-K
+0,-4.974999999999999,electrons,,,,unresolved bunch window,Original restricted
+0,-4.974999999999999,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+50,-2.4749999999999384,electrons,,,,unresolved bunch window,Original restricted
+50,-2.4749999999999384,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+100,0.02500000000012258,electrons,,,,unresolved bunch window,Original restricted
+100,0.02500000000012258,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+150,2.5250000000001833,electrons,,,,unresolved bunch window,Original restricted
+150,2.5250000000001833,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+200,5.025000000000244,electrons,,,,unresolved bunch window,Original restricted
+200,5.025000000000244,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+250,7.475000000000307,electrons,,,,unresolved bunch window,Original restricted
+250,7.475000000000307,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+300,9.975000000000358,electrons,,,,unresolved bunch window,Original restricted
+300,9.975000000000358,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+350,12.475000000000334,electrons,,,,unresolved bunch window,Original restricted
+350,12.475000000000334,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+400,15.02500000000031,electrons,,,,unresolved bunch window,Original restricted
+400,15.02500000000031,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+450,17.575000000000287,electrons,,,,unresolved bunch window,Original restricted
+450,17.575000000000287,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+500,19.975000000000303,electrons,,,,unresolved bunch window,Original restricted
+500,19.975000000000303,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+550,22.425000000000313,electrons,,,,unresolved bunch window,Original restricted
+550,22.425000000000313,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+600,24.82500000000031,electrons,,,,unresolved bunch window,Original restricted
+600,24.82500000000031,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+650,27.325000000000305,electrons,,,,unresolved bunch window,Original restricted
+650,27.325000000000305,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+700,29.925000000000317,electrons,,,,unresolved bunch window,Original restricted
+700,29.925000000000317,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+750,32.57500000000034,electrons,,,,unresolved bunch window,Original restricted
+750,32.57500000000034,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+800,35.17500000000031,electrons,,,,unresolved bunch window,Original restricted
+800,35.17500000000031,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+850,37.72500000000029,electrons,,,,unresolved bunch window,Original restricted
+850,37.72500000000029,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+900,40.325000000000266,electrons,,,,unresolved bunch window,Original restricted
+900,40.325000000000266,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+950,42.82500000000032,electrons,,,,unresolved bunch window,Original restricted
+950,42.82500000000032,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1000,45.32500000000039,electrons,,,,unresolved bunch window,Original restricted
+1000,45.32500000000039,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1050,47.82500000000044,electrons,,,,unresolved bunch window,Original restricted
+1050,47.82500000000044,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1100,50.32500000000051,electrons,,,,unresolved bunch window,Original restricted
+1100,50.32500000000051,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1150,52.77500000000057,electrons,,,,unresolved bunch window,Original restricted
+1150,52.77500000000057,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1200,55.275000000000624,electrons,,,,unresolved bunch window,Original restricted
+1200,55.275000000000624,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1250,57.72500000000068,electrons,,,,unresolved bunch window,Original restricted
+1250,57.72500000000068,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1300,60.17500000000074,electrons,,,,unresolved bunch window,Original restricted
+1300,60.17500000000074,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1350,62.67500000000081,electrons,,,,unresolved bunch window,Original restricted
+1350,62.67500000000081,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1400,65.17500000000086,electrons,,,,unresolved bunch window,Original restricted
+1400,65.17500000000086,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1450,67.62500000000092,electrons,,,,unresolved bunch window,Original restricted
+1450,67.62500000000092,nitrogen_electrons,,,,unresolved bunch window,Original restricted
+1500,70.12500000000098,electrons,,,14.806312353408497,no usable preceding snapshot,Original restricted
+1500,70.12500000000098,nitrogen_electrons,,,429.2806312178449,no usable preceding snapshot,Original restricted
+1550,72.57500000000104,electrons,3422.0,2.6701485377003027,0.0,measured,Original restricted
+1550,72.57500000000104,nitrogen_electrons,17747.0,26.86813549035477,0.0,measured,Original restricted
+1600,75.07500000000111,electrons,3341.0,2.5087026707444453,0.0,measured,Original restricted
+1600,75.07500000000111,nitrogen_electrons,17454.0,26.526859229970523,0.0,measured,Original restricted
+1650,77.57500000000117,electrons,3354.0,2.4610742524725766,0.0,measured,Original restricted
+1650,77.57500000000117,nitrogen_electrons,16944.0,25.742104424487746,0.0,measured,Original restricted
+1700,80.02500000000123,electrons,3276.0,2.3269974237574345,0.0,measured,Original restricted
+1700,80.02500000000123,nitrogen_electrons,16428.0,25.028126667789547,0.0,measured,Original restricted
+1750,82.47500000000129,electrons,3133.0,2.1782608573179045,0.0,measured,Original restricted
+1750,82.47500000000129,nitrogen_electrons,15697.0,24.061033818723168,0.0,measured,Original restricted
+1800,84.97500000000134,electrons,3193.0,2.204937804936496,0.0,measured,Original restricted
+1800,84.97500000000134,nitrogen_electrons,15825.0,24.319755627718013,0.0,measured,Original restricted
+1850,87.4750000000014,electrons,3321.0,2.3261165811473927,0.0,measured,Original restricted
+1850,87.4750000000014,nitrogen_electrons,15400.0,23.518623522921835,0.0,measured,Original restricted
+1900,89.92500000000146,electrons,3258.0,2.2981183696137184,0.0,measured,Original restricted
+1900,89.92500000000146,nitrogen_electrons,15148.0,23.304956272655982,0.0,measured,Original restricted
+1950,92.42500000000153,electrons,3076.0,1.9231940043797673,0.0,measured,Original restricted
+1950,92.42500000000153,nitrogen_electrons,15212.0,23.351108368959526,0.0,measured,Original restricted
+2000,94.92500000000159,electrons,3311.0,2.2962308497350428,0.0,measured,Original restricted
+2000,94.92500000000159,nitrogen_electrons,14786.0,22.581811120634942,0.0,measured,Original restricted
+2050,97.37500000000165,electrons,3117.0,2.2569075189293173,0.0,measured,Original restricted
+2050,97.37500000000165,nitrogen_electrons,14499.0,22.105425640123315,0.0,measured,Original restricted
+2100,99.82500000000171,electrons,3142.0,2.342349252103969,0.0,measured,Original restricted
+2100,99.82500000000171,nitrogen_electrons,14374.0,21.715790369472206,0.0,measured,Original restricted
+2150,102.32500000000176,electrons,3456.0,2.5601061287736586,0.0,measured,Original restricted
+2150,102.32500000000176,nitrogen_electrons,14524.0,22.09757272359859,0.0,measured,Original restricted
+2200,104.77500000000184,electrons,3523.0,2.6063503658011657,0.0,measured,Original restricted
+2200,104.77500000000184,nitrogen_electrons,14236.0,21.575736394474806,0.0,measured,Original restricted
+2250,107.2750000000019,electrons,3417.0,2.65693589854959,0.0,measured,Original restricted
+2250,107.2750000000019,nitrogen_electrons,14268.0,21.41567470876335,0.0,measured,Original restricted
+2300,109.77500000000197,electrons,3654.0,2.909929792202754,0.0,measured,Original restricted
+2300,109.77500000000197,nitrogen_electrons,14604.0,21.74211180829388,0.0,measured,Original restricted
+2350,112.22500000000203,electrons,3929.0,3.38262415479978,0.0,measured,Original restricted
+2350,112.22500000000203,nitrogen_electrons,15366.0,22.682102995933782,0.0,measured,Original restricted
+2400,114.72500000000208,electrons,4227.0,3.752378170281814,0.0,measured,Original restricted
+2400,114.72500000000208,nitrogen_electrons,17024.0,21.680810189586293,0.0,measured,Original restricted
+2450,117.17500000000214,electrons,4136.0,5.065391925493796,0.0,measured,Original restricted
+2450,117.17500000000214,nitrogen_electrons,19212.0,15.166467103475364,0.0,measured,Original restricted
+2500,119.6750000000022,electrons,5102.0,21.585074882557365,0.0,measured,Original restricted
+2500,119.6750000000022,nitrogen_electrons,19896.0,6.5528822848207335,0.0,measured,Original restricted
+2550,122.12500000000227,electrons,6766.0,47.55764860413203,0.0,measured,Original restricted
+2550,122.12500000000227,nitrogen_electrons,11187.0,1.9256240731730732,0.0,measured,Original restricted
+2600,124.62500000000234,electrons,7702.0,62.20856557465406,0.0,measured,Original restricted
+2600,124.62500000000234,nitrogen_electrons,3051.0,0.7324065375957666,0.0,measured,Original restricted
+2650,127.1250000000024,electrons,8018.0,65.4198660615697,0.0,measured,Original restricted
+2650,127.1250000000024,nitrogen_electrons,920.0,0.3613728921993667,0.0,measured,Original restricted
+2700,129.62500000000247,electrons,8224.0,67.38747970042832,0.0,measured,Original restricted
+2700,129.62500000000247,nitrogen_electrons,487.0,0.23327776292524655,0.0,measured,Original restricted
+2750,132.12500000000253,electrons,8397.0,70.46901319568532,0.0,measured,Original restricted
+2750,132.12500000000253,nitrogen_electrons,300.0,0.14665361765381796,0.0,measured,Original restricted
+2800,134.6250000000026,electrons,8494.0,71.37530586542997,0.0,measured,Original restricted
+2800,134.6250000000026,nitrogen_electrons,214.0,0.12247733956446716,0.0,measured,Original restricted
+2850,137.0750000000026,electrons,8668.0,72.04663376894536,0.0,measured,Original restricted
+2850,137.0750000000026,nitrogen_electrons,140.0,0.06526958993641643,0.0,measured,Original restricted
+2900,139.57500000000266,electrons,8477.0,69.0405381515049,0.0,measured,Original restricted
+2900,139.57500000000266,nitrogen_electrons,89.0,0.03964923562376714,0.0,measured,Original restricted
+2950,142.07500000000275,electrons,8219.0,64.37307899552226,0.0,measured,Original restricted
+2950,142.07500000000275,nitrogen_electrons,53.0,0.030978930310274322,0.0,measured,Original restricted
+3000,144.5750000000028,electrons,8290.0,65.18593943127284,0.0,measured,Original restricted
+3000,144.5750000000028,nitrogen_electrons,33.0,0.023317038497983923,0.0,measured,Original restricted
+3050,147.07500000000286,electrons,8248.0,63.90557178023976,0.0,measured,Original restricted
+3050,147.07500000000286,nitrogen_electrons,29.0,0.0107496775918107,0.0,measured,Original restricted
+3100,149.57500000000292,electrons,8099.0,64.93574867135497,0.0,measured,Original restricted
+3100,149.57500000000292,nitrogen_electrons,17.0,0.006502908748447656,0.0,measured,Original restricted
+3150,152.025000000003,electrons,7909.0,65.21258492022685,0.0,measured,Original restricted
+3150,152.025000000003,nitrogen_electrons,15.0,0.01007392766125755,0.0,measured,Original restricted
+3200,154.52500000000305,electrons,8117.0,64.49281067315957,0.0,measured,Original restricted
+3200,154.52500000000305,nitrogen_electrons,10.0,0.005712761699348758,0.0,measured,Original restricted
+3250,157.0250000000031,electrons,8059.0,63.88999974124094,0.0,measured,Original restricted
+3250,157.0250000000031,nitrogen_electrons,4.0,0.0022771175572969446,0.0,measured,Original restricted
+3300,159.52500000000316,electrons,7947.0,65.310169697954,0.0,measured,Original restricted
+3300,159.52500000000316,nitrogen_electrons,3.0,0.0023127713425283615,0.0,measured,Original restricted
+3350,162.02500000000322,electrons,7859.0,63.14807859426378,0.0,measured,Original restricted
+3350,162.02500000000322,nitrogen_electrons,4.0,0.0009547293519087754,0.0,measured,Original restricted
+3400,164.52500000000327,electrons,8089.0,67.04247252527088,0.0,measured,Original restricted
+3400,164.52500000000327,nitrogen_electrons,6.0,0.003875246967933794,0.0,measured,Original restricted
+3450,167.02500000000333,electrons,7831.0,64.69836158794706,0.0,measured,Original restricted
+3450,167.02500000000333,nitrogen_electrons,2.0,0.0012198558026285371,0.0,measured,Original restricted
+3500,169.4750000000034,electrons,7956.0,65.26691403406775,0.0,measured,Original restricted
+3500,169.4750000000034,nitrogen_electrons,3.0,0.0013790584093819793,0.0,measured,Original restricted
+3550,171.97500000000346,electrons,7900.0,66.91755016796733,0.0,measured,Original restricted
+3550,171.97500000000346,nitrogen_electrons,1.0,0.001044511289947971,0.0,measured,Original restricted
+3600,174.47500000000352,electrons,8289.0,69.55476148378465,0.0,measured,Original restricted
+3600,174.47500000000352,nitrogen_electrons,1.0,4.6520809407040376e-05,0.0,measured,Original restricted
+3650,176.97500000000358,electrons,8179.0,69.75685194546104,0.0,measured,Original restricted
+3650,176.97500000000358,nitrogen_electrons,1.0,0.0005284970124510201,0.0,measured,Original restricted
+3700,179.47500000000363,electrons,8285.0,70.59289741705479,0.0,measured,Original restricted
+3700,179.47500000000363,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+3750,181.97500000000372,electrons,8297.0,70.97216307800966,0.0,measured,Original restricted
+3750,181.97500000000372,nitrogen_electrons,1.0,2.436374639153754e-06,0.0,measured,Original restricted
+3800,184.42500000000376,electrons,8293.0,70.83720540668448,0.0,measured,Original restricted
+3800,184.42500000000376,nitrogen_electrons,1.0,0.001256203660456872,0.0,measured,Original restricted
+3850,186.97500000000383,electrons,8329.0,70.65726184491753,0.0,measured,Original restricted
+3850,186.97500000000383,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+3900,189.42500000000388,electrons,8332.0,70.7572689398225,0.0,measured,Original restricted
+3900,189.42500000000388,nitrogen_electrons,1.0,0.001321263915071008,0.0,measured,Original restricted
+3950,191.92500000000393,electrons,8489.0,71.55767174437382,0.0,measured,Original restricted
+3950,191.92500000000393,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4000,194.475000000004,electrons,8792.0,74.59421934918922,0.0,measured,Original restricted
+4000,194.475000000004,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4050,196.92500000000408,electrons,8400.0,70.79118138030951,0.0,measured,Original restricted
+4050,196.92500000000408,nitrogen_electrons,1.0,0.0006839757576277093,0.0,measured,Original restricted
+4100,199.42500000000413,electrons,8559.0,70.2274735685436,0.0,measured,Original restricted
+4100,199.42500000000413,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4150,201.9250000000042,electrons,8721.0,72.60065231199931,0.0,measured,Original restricted
+4150,201.9250000000042,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4200,204.42500000000425,electrons,8694.0,75.6288948293481,0.0,measured,Original restricted
+4200,204.42500000000425,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4250,206.87500000000432,electrons,8764.0,73.49863989427782,0.0,measured,Original restricted
+4250,206.87500000000432,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4300,209.37500000000438,electrons,8726.0,72.83215662511843,0.0,measured,Original restricted
+4300,209.37500000000438,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4350,211.87500000000443,electrons,8778.0,74.21010905387912,0.0,measured,Original restricted
+4350,211.87500000000443,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4400,214.3750000000045,electrons,8885.0,75.80572398331536,0.0,measured,Original restricted
+4400,214.3750000000045,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4450,216.8250000000046,electrons,8895.0,74.01182509062484,0.0,measured,Original restricted
+4450,216.8250000000046,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4500,219.32500000000465,electrons,8805.0,73.67962159197853,0.0,measured,Original restricted
+4500,219.32500000000465,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4550,221.8250000000047,electrons,8753.0,73.0830394756591,0.0,measured,Original restricted
+4550,221.8250000000047,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4600,224.27500000000472,electrons,8802.0,73.34984041050913,0.0,measured,Original restricted
+4600,224.27500000000472,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4650,226.77500000000478,electrons,9230.0,76.59643751915668,0.0,measured,Original restricted
+4650,226.77500000000478,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4700,229.27500000000487,electrons,9185.0,76.19329473173669,0.0,measured,Original restricted
+4700,229.27500000000487,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4750,231.77500000000492,electrons,8943.0,73.44361868981474,0.0,measured,Original restricted
+4750,231.77500000000492,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4800,234.27500000000498,electrons,8995.0,75.54965045310868,0.0,measured,Original restricted
+4800,234.27500000000498,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4850,236.77500000000504,electrons,8947.0,74.41323765148931,0.0,measured,Original restricted
+4850,236.77500000000504,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4900,239.2250000000051,electrons,8916.0,73.0944589709253,0.0,measured,Original restricted
+4900,239.2250000000051,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+4950,241.7250000000052,electrons,8959.0,74.51774333543844,0.0,measured,Original restricted
+4950,241.7250000000052,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5000,244.22500000000525,electrons,8836.0,72.70550404125981,0.0,measured,Original restricted
+5000,244.22500000000525,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5050,246.67500000000527,electrons,9137.0,78.31870503245348,0.0,measured,Original restricted
+5050,246.67500000000527,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5100,249.17500000000533,electrons,9309.0,80.46626223307901,0.0,measured,Original restricted
+5100,249.17500000000533,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5150,251.6750000000054,electrons,9320.0,80.47422127523377,0.0,measured,Original restricted
+5150,251.6750000000054,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5200,254.22500000000548,electrons,9226.0,78.4851528270875,0.0,measured,Original restricted
+5200,254.22500000000548,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5250,256.6750000000055,electrons,9492.0,82.80449040011699,0.0,measured,Original restricted
+5250,256.6750000000055,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5300,259.1750000000056,electrons,9294.0,80.26867036044952,0.0,measured,Original restricted
+5300,259.1750000000056,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5350,261.67500000000564,electrons,9282.0,81.55595891770497,0.0,measured,Original restricted
+5350,261.67500000000564,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5400,264.12500000000574,electrons,9125.0,76.28811114697879,0.0,measured,Original restricted
+5400,264.12500000000574,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5450,266.6250000000058,electrons,9200.0,77.15703092312603,0.0,measured,Original restricted
+5450,266.6250000000058,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5500,269.1250000000054,electrons,9533.0,83.5785937610267,0.0,measured,Original restricted
+5500,269.1250000000054,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5550,271.57500000000414,electrons,9442.0,83.42737196007995,0.0,measured,Original restricted
+5550,271.57500000000414,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5600,274.07500000000283,electrons,9230.0,83.80940598352285,0.0,measured,Original restricted
+5600,274.07500000000283,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5650,276.5750000000016,electrons,9586.0,82.90069099660116,0.0,measured,Original restricted
+5650,276.5750000000016,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5700,279.0750000000003,electrons,9435.0,82.3895820721197,0.0,measured,Original restricted
+5700,279.0750000000003,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5750,281.57499999999897,electrons,9347.0,83.30106542153163,0.0,measured,Original restricted
+5750,281.57499999999897,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5800,284.07499999999766,electrons,9546.0,86.27463277972923,0.0,measured,Original restricted
+5800,284.07499999999766,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5850,286.5749999999964,electrons,9479.0,86.38778959645582,0.0,measured,Original restricted
+5850,286.5749999999964,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5900,289.0749999999951,electrons,9102.0,83.41214596639182,0.0,measured,Original restricted
+5900,289.0749999999951,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+5950,291.5749999999938,electrons,9491.0,86.57119361133377,0.0,measured,Original restricted
+5950,291.5749999999938,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6000,294.0749999999925,electrons,9392.0,85.981186355925,0.0,measured,Original restricted
+6000,294.0749999999925,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6050,296.52499999999117,electrons,9710.0,91.35042540279946,0.0,measured,Original restricted
+6050,296.52499999999117,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6100,299.02499999998986,electrons,9257.0,86.33173025605956,0.0,measured,Original restricted
+6100,299.02499999998986,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6150,301.5249999999886,electrons,9413.0,88.31941452296161,0.0,measured,Original restricted
+6150,301.5249999999886,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6200,304.0249999999873,electrons,9295.0,88.01420255857961,0.0,measured,Original restricted
+6200,304.0249999999873,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6250,306.524999999986,electrons,9224.0,87.91904009802911,0.0,measured,Original restricted
+6250,306.524999999986,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6300,308.97499999998473,electrons,9276.0,88.07822094113007,0.0,measured,Original restricted
+6300,308.97499999998473,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6350,311.52499999998344,electrons,9268.0,84.84615773554883,0.0,measured,Original restricted
+6350,311.52499999998344,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6400,313.9749999999821,electrons,9182.0,85.80262697540219,0.0,measured,Original restricted
+6400,313.9749999999821,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6450,316.47499999998087,electrons,9520.0,89.1315828680884,0.0,measured,Original restricted
+6450,316.47499999998087,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6500,318.97499999997956,electrons,9275.0,87.68891996615343,0.0,measured,Original restricted
+6500,318.97499999997956,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6550,321.47499999997825,electrons,8981.0,84.56482289763281,0.0,measured,Original restricted
+6550,321.47499999997825,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6600,323.97499999997694,electrons,9215.0,86.66947047968338,0.0,measured,Original restricted
+6600,323.97499999997694,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6650,326.4249999999756,electrons,9176.0,87.43180830001418,0.0,measured,Original restricted
+6650,326.4249999999756,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6700,328.9249999999743,electrons,9152.0,86.14036719902614,0.0,measured,Original restricted
+6700,328.9249999999743,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6750,331.37499999997306,electrons,9244.0,90.66871613995104,0.0,measured,Original restricted
+6750,331.37499999997306,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6800,333.8749999999718,electrons,8873.0,84.02914475606525,0.0,measured,Original restricted
+6800,333.8749999999718,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6850,336.3749999999705,electrons,9165.0,87.72629285975219,0.0,measured,Original restricted
+6850,336.3749999999705,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6900,338.8749999999692,electrons,9135.0,89.12362382593395,0.0,measured,Original restricted
+6900,338.8749999999692,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+6950,341.3749999999679,electrons,9048.0,87.705184095775,0.0,measured,Original restricted
+6950,341.3749999999679,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7000,343.82499999996656,electrons,9102.0,87.16327713860822,0.0,measured,Original restricted
+7000,343.82499999996656,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7050,346.32499999996526,electrons,9090.0,87.19442121660619,0.0,measured,Original restricted
+7050,346.32499999996526,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7100,348.824999999964,electrons,9037.0,86.89024738815847,0.0,measured,Original restricted
+7100,348.824999999964,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7150,351.3249999999627,electrons,8715.0,83.65610791070999,0.0,measured,Original restricted
+7150,351.3249999999627,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7200,353.8249999999614,electrons,8641.0,84.02014757797605,0.0,measured,Original restricted
+7200,353.8249999999614,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7250,356.3249999999601,electrons,8727.0,83.674102266887,0.0,measured,Original restricted
+7250,356.3249999999601,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7300,358.7749999999588,electrons,8664.0,83.98519700155725,0.0,measured,Original restricted
+7300,358.7749999999588,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7350,361.2749999999575,electrons,8604.0,85.97426544970335,0.0,measured,Original restricted
+7350,361.2749999999575,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7400,363.77499999995626,electrons,8678.0,88.58137082345634,0.0,measured,Original restricted
+7400,363.77499999995626,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7450,366.27499999995496,electrons,8646.0,84.94374251327686,0.0,measured,Original restricted
+7450,366.27499999995496,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7500,368.77499999995365,electrons,8436.0,80.82026658632662,0.0,measured,Original restricted
+7500,368.77499999995365,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7550,371.27499999995234,electrons,8391.0,82.6594974147702,0.0,measured,Original restricted
+7550,371.27499999995234,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7600,373.7249999999511,electrons,8362.0,81.91930649434866,0.0,measured,Original restricted
+7600,373.7249999999511,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7650,376.2249999999498,electrons,8608.0,87.01378556421808,0.0,measured,Original restricted
+7650,376.2249999999498,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7700,378.7249999999485,electrons,8268.0,85.28217482752258,0.0,measured,Original restricted
+7700,378.7249999999485,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7750,381.2249999999472,electrons,8662.0,87.62490158360305,0.0,measured,Original restricted
+7750,381.2249999999472,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7800,383.7249999999459,electrons,8544.0,84.77833285457577,0.0,measured,Original restricted
+7800,383.7249999999459,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7850,386.2249999999446,electrons,8236.0,82.23282354619582,0.0,measured,Original restricted
+7850,386.2249999999446,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7900,388.6749999999433,electrons,8121.0,82.01100850178692,0.0,measured,Original restricted
+7900,388.6749999999433,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+7950,391.17499999994203,electrons,8118.0,83.6114680655791,0.0,measured,Original restricted
+7950,391.17499999994203,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8000,393.6749999999407,electrons,7815.0,83.56613612982544,0.0,measured,Original restricted
+8000,393.6749999999407,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8050,396.1749999999394,electrons,7471.0,79.61222240531025,0.0,measured,Original restricted
+8050,396.1749999999394,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8100,398.6749999999381,electrons,7682.0,80.5212834375439,0.0,measured,Original restricted
+8100,398.6749999999381,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8150,401.12499999993685,electrons,7218.0,78.26368382799207,0.0,measured,Original restricted
+8150,401.12499999993685,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8200,403.67499999993555,electrons,6846.0,81.94076130363558,0.0,measured,Original restricted
+8200,403.67499999993555,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8250,406.1249999999343,electrons,7103.0,83.08582523803301,0.0,measured,Original restricted
+8250,406.1249999999343,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8300,408.5749999999329,electrons,7106.0,81.57256909263619,0.0,measured,Original restricted
+8300,408.5749999999329,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8350,411.1249999999317,electrons,7078.0,81.5566510083251,0.0,measured,Original restricted
+8350,411.1249999999317,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8400,413.62499999993037,electrons,6744.0,77.6338813618081,0.0,measured,Original restricted
+8400,413.62499999993037,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8450,416.12499999992906,electrons,6862.0,80.76697560841761,0.0,measured,Original restricted
+8450,416.12499999992906,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8500,418.57499999992774,electrons,6831.0,80.69603631964408,0.0,measured,Original restricted
+8500,418.57499999992774,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8550,421.0749999999265,electrons,7164.0,82.86401019362405,0.0,measured,Original restricted
+8550,421.0749999999265,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8600,423.6249999999252,electrons,7440.0,88.56406855789947,0.0,measured,Original restricted
+8600,423.6249999999252,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8650,426.1249999999239,electrons,6737.0,80.95626239358369,0.0,measured,Original restricted
+8650,426.1249999999239,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8700,428.57499999992257,electrons,7284.0,83.03910912103518,0.0,measured,Original restricted
+8700,428.57499999992257,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8750,431.0249999999213,electrons,7136.0,81.88885450697147,0.0,measured,Original restricted
+8750,431.0249999999213,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8800,433.57499999992,electrons,6765.0,79.48556982145112,0.0,measured,Original restricted
+8800,433.57499999992,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8850,436.0749999999187,electrons,6836.0,77.21447444476684,0.0,measured,Original restricted
+8850,436.0749999999187,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8900,438.5749999999174,electrons,6623.0,78.15260328313173,0.0,measured,Original restricted
+8900,438.5749999999174,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+8950,441.0749999999161,electrons,6151.0,76.69229207033082,0.0,measured,Original restricted
+8950,441.0749999999161,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9000,443.57499999991484,electrons,5925.0,77.9622783620311,0.0,measured,Original restricted
+9000,443.57499999991484,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9050,446.07499999991353,electrons,5809.0,73.4048616149754,0.0,measured,Original restricted
+9050,446.07499999991353,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9100,448.52499999991227,electrons,6170.0,76.84905059625544,0.0,measured,Original restricted
+9100,448.52499999991227,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9150,451.02499999991096,electrons,6276.0,79.90463069318128,0.0,measured,Original restricted
+9150,451.02499999991096,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9200,453.5249999999096,electrons,6157.0,82.51139002162242,0.0,measured,Original restricted
+9200,453.5249999999096,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9250,455.97499999990833,electrons,6371.0,84.1128877213474,0.0,measured,Original restricted
+9250,455.97499999990833,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9300,458.474999999907,electrons,6457.0,81.20541501756846,0.0,measured,Original restricted
+9300,458.474999999907,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9350,460.9749999999058,electrons,6602.0,83.34847362914891,0.0,measured,Original restricted
+9350,460.9749999999058,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9400,463.47499999990447,electrons,6818.0,86.00194907458773,0.0,measured,Original restricted
+9400,463.47499999990447,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9450,465.97499999990316,electrons,6506.0,81.59263972067785,0.0,measured,Original restricted
+9450,465.97499999990316,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9500,468.47499999990185,electrons,6601.0,80.4281972488599,0.0,measured,Original restricted
+9500,468.47499999990185,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9550,470.92499999990054,electrons,6556.0,81.21060569723494,0.0,measured,Original restricted
+9550,470.92499999990054,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9600,473.4249999998992,electrons,6416.0,81.52758320219267,0.0,measured,Original restricted
+9600,473.4249999998992,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9650,475.924999999898,electrons,6590.0,79.93992731491159,0.0,measured,Original restricted
+9650,475.924999999898,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9700,478.42499999989667,electrons,6646.0,80.54550660931933,0.0,measured,Original restricted
+9700,478.42499999989667,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9750,480.92499999989536,electrons,6327.0,77.49580928268296,0.0,measured,Original restricted
+9750,480.92499999989536,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9800,483.42499999989406,electrons,6330.0,81.90408050065902,0.0,measured,Original restricted
+9800,483.42499999989406,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9850,485.9249999998928,electrons,6377.0,81.52031625065976,0.0,measured,Original restricted
+9850,485.9249999998928,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9900,488.4249999998915,electrons,6125.0,81.54107896932514,0.0,measured,Original restricted
+9900,488.4249999998915,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+9950,490.9249999998902,electrons,6342.0,82.35463149569853,0.0,measured,Original restricted
+9950,490.9249999998902,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10000,493.37499999988887,electrons,6162.0,82.77749886584945,0.0,measured,Original restricted
+10000,493.37499999988887,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10050,495.87499999988756,electrons,6757.0,82.7792290924062,0.0,measured,Original restricted
+10050,495.87499999988756,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10100,498.37499999988626,electrons,6657.0,82.45602277184713,0.0,measured,Original restricted
+10100,498.37499999988626,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10150,500.874999999885,electrons,6457.0,79.0627024512934,0.0,measured,Original restricted
+10150,500.874999999885,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10200,503.32499999988374,electrons,6928.0,88.22563624364399,0.0,measured,Original restricted
+10200,503.32499999988374,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10250,505.8249999998825,electrons,6638.0,86.08638413048541,0.0,measured,Original restricted
+10250,505.8249999998825,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10300,508.3249999998812,electrons,6557.0,88.81287513656264,0.0,measured,Original restricted
+10300,508.3249999998812,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10350,510.8249999998799,electrons,6431.0,86.35180088409119,0.0,measured,Original restricted
+10350,510.8249999998799,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10400,513.2749999998804,electrons,6250.0,83.95336083292558,0.0,measured,Original restricted
+10400,513.2749999998804,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10450,515.7749999998819,electrons,6627.0,83.15088175650764,0.0,measured,Original restricted
+10450,515.7749999998819,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10500,518.2749999998832,electrons,6687.0,86.48675855541558,0.0,measured,Original restricted
+10500,518.2749999998832,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10550,520.7749999998847,electrons,6530.0,82.54980105114498,0.0,measured,Original restricted
+10550,520.7749999998847,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10600,523.2749999998861,electrons,7033.0,90.26764962438592,0.0,measured,Original restricted
+10600,523.2749999998861,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10650,525.7249999998875,electrons,6319.0,84.6284952348617,0.0,measured,Original restricted
+10650,525.7249999998875,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10700,528.2249999998888,electrons,6304.0,82.80725876259453,0.0,measured,Original restricted
+10700,528.2249999998888,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+10750,530.6749999998902,electrons,6119.0,83.33774622449558,0.0,measured,Original restricted
+10750,530.6749999998902,nitrogen_electrons,0.0,0.0,0.0,measured,Original restricted
+0,-4.974999999999999,electrons,,,,unresolved bunch window,Unrestricted ionisation
+0,-4.974999999999999,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+50,-2.4749999999999384,electrons,,,,unresolved bunch window,Unrestricted ionisation
+50,-2.4749999999999384,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+100,0.02500000000012258,electrons,,,,unresolved bunch window,Unrestricted ionisation
+100,0.02500000000012258,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+150,2.5250000000001833,electrons,,,,unresolved bunch window,Unrestricted ionisation
+150,2.5250000000001833,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+200,5.025000000000244,electrons,,,,unresolved bunch window,Unrestricted ionisation
+200,5.025000000000244,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+250,7.475000000000307,electrons,,,,unresolved bunch window,Unrestricted ionisation
+250,7.475000000000307,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+300,9.975000000000358,electrons,,,,unresolved bunch window,Unrestricted ionisation
+300,9.975000000000358,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+350,12.475000000000334,electrons,,,,unresolved bunch window,Unrestricted ionisation
+350,12.475000000000334,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+400,15.02500000000031,electrons,,,,unresolved bunch window,Unrestricted ionisation
+400,15.02500000000031,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+450,17.575000000000287,electrons,,,,unresolved bunch window,Unrestricted ionisation
+450,17.575000000000287,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+500,19.975000000000303,electrons,,,,unresolved bunch window,Unrestricted ionisation
+500,19.975000000000303,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+550,22.425000000000313,electrons,,,,unresolved bunch window,Unrestricted ionisation
+550,22.425000000000313,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+600,24.82500000000031,electrons,,,,unresolved bunch window,Unrestricted ionisation
+600,24.82500000000031,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+650,27.325000000000305,electrons,,,,unresolved bunch window,Unrestricted ionisation
+650,27.325000000000305,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+700,29.925000000000317,electrons,,,,unresolved bunch window,Unrestricted ionisation
+700,29.925000000000317,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+750,32.57500000000034,electrons,,,,unresolved bunch window,Unrestricted ionisation
+750,32.57500000000034,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+800,35.17500000000031,electrons,,,,unresolved bunch window,Unrestricted ionisation
+800,35.17500000000031,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+850,37.72500000000029,electrons,,,,unresolved bunch window,Unrestricted ionisation
+850,37.72500000000029,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+900,40.325000000000266,electrons,,,,unresolved bunch window,Unrestricted ionisation
+900,40.325000000000266,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+950,42.82500000000032,electrons,,,,unresolved bunch window,Unrestricted ionisation
+950,42.82500000000032,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1000,45.32500000000039,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1000,45.32500000000039,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1050,47.82500000000044,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1050,47.82500000000044,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1100,50.32500000000051,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1100,50.32500000000051,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1150,52.77500000000057,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1150,52.77500000000057,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1200,55.275000000000624,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1200,55.275000000000624,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1250,57.72500000000068,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1250,57.72500000000068,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1300,60.17500000000074,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1300,60.17500000000074,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1350,62.67500000000081,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1350,62.67500000000081,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1400,65.17500000000086,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1400,65.17500000000086,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1450,67.62500000000092,electrons,,,,unresolved bunch window,Unrestricted ionisation
+1450,67.62500000000092,nitrogen_electrons,,,,unresolved bunch window,Unrestricted ionisation
+1500,70.12500000000098,electrons,,,14.806312353408497,no usable preceding snapshot,Unrestricted ionisation
+1500,70.12500000000098,nitrogen_electrons,,,429.2806312178449,no usable preceding snapshot,Unrestricted ionisation
+1550,72.57500000000104,electrons,3422.0,2.6701485377003027,0.0,measured,Unrestricted ionisation
+1550,72.57500000000104,nitrogen_electrons,17747.0,26.86813549035477,0.0,measured,Unrestricted ionisation
+1600,75.07500000000111,electrons,3341.0,2.5087026707444453,0.0,measured,Unrestricted ionisation
+1600,75.07500000000111,nitrogen_electrons,17454.0,26.526859229970523,0.0,measured,Unrestricted ionisation
+1650,77.52500000000117,electrons,3354.0,2.4610742524725766,0.0,measured,Unrestricted ionisation
+1650,77.52500000000117,nitrogen_electrons,16943.0,25.74380319237855,0.0,measured,Unrestricted ionisation
+1700,80.02500000000123,electrons,3277.0,2.327626597050326,0.0,measured,Unrestricted ionisation
+1700,80.02500000000123,nitrogen_electrons,16443.0,25.04530309868547,0.0,measured,Unrestricted ionisation
+1750,82.47500000000129,electrons,3134.0,2.1732903883040624,0.0,measured,Unrestricted ionisation
+1750,82.47500000000129,nitrogen_electrons,15786.0,24.30332845381546,0.0,measured,Unrestricted ionisation
+1800,84.97500000000134,electrons,3180.0,2.198331485361137,0.0,measured,Unrestricted ionisation
+1800,84.97500000000134,nitrogen_electrons,15761.0,24.14547462558722,0.0,measured,Unrestricted ionisation
+1850,87.4750000000014,electrons,3321.0,2.3232853013293764,0.0,measured,Unrestricted ionisation
+1850,87.4750000000014,nitrogen_electrons,15548.0,23.748145940168456,0.0,measured,Unrestricted ionisation
+1900,89.92500000000146,electrons,3261.0,2.2660934490055453,0.0,measured,Unrestricted ionisation
+1900,89.92500000000146,nitrogen_electrons,15082.0,23.00710563580151,0.0,measured,Unrestricted ionisation
+1950,92.42500000000153,electrons,3086.0,1.956791858220149,0.0,measured,Unrestricted ionisation
+1950,92.42500000000153,nitrogen_electrons,14875.0,22.664743223744757,0.0,measured,Unrestricted ionisation
+2000,94.92500000000159,electrons,3286.0,2.2809419387177767,0.0,measured,Unrestricted ionisation
+2000,94.92500000000159,nitrogen_electrons,14677.0,22.316866246998618,0.0,measured,Unrestricted ionisation
+2050,97.37500000000165,electrons,3110.0,2.259550046759463,0.0,measured,Unrestricted ionisation
+2050,97.37500000000165,nitrogen_electrons,14492.0,22.059307237754368,0.0,measured,Unrestricted ionisation
+2100,99.82500000000171,electrons,3175.0,2.2965454363814746,0.0,measured,Unrestricted ionisation
+2100,99.82500000000171,nitrogen_electrons,14438.0,21.96821469458001,0.0,measured,Unrestricted ionisation
+2150,102.32500000000176,electrons,3424.0,2.547396828257258,0.0,measured,Unrestricted ionisation
+2150,102.32500000000176,nitrogen_electrons,14444.0,21.90227733348518,0.0,measured,Unrestricted ionisation
+2200,104.77500000000184,electrons,3504.0,2.5896772735395572,0.0,measured,Unrestricted ionisation
+2200,104.77500000000184,nitrogen_electrons,14384.0,21.740328127894976,0.0,measured,Unrestricted ionisation
+2250,107.2750000000019,electrons,3401.0,2.610754578851396,0.0,measured,Unrestricted ionisation
+2250,107.2750000000019,nitrogen_electrons,14065.0,21.11461528811496,0.0,measured,Unrestricted ionisation
+2300,109.77500000000197,electrons,3544.0,2.797115708205692,0.0,measured,Unrestricted ionisation
+2300,109.77500000000197,nitrogen_electrons,14265.0,21.270650264752007,0.0,measured,Unrestricted ionisation
+2350,112.22500000000203,electrons,3487.0,2.857264675006075,0.0,measured,Unrestricted ionisation
+2350,112.22500000000203,nitrogen_electrons,13943.0,21.01317890722466,0.0,measured,Unrestricted ionisation
+2400,114.72500000000208,electrons,3774.0,3.2218705982363898,0.0,measured,Unrestricted ionisation
+2400,114.72500000000208,nitrogen_electrons,13784.0,20.548170572525333,0.0,measured,Unrestricted ionisation
+2450,117.22500000000214,electrons,4003.0,3.3678388021871277,0.0,measured,Unrestricted ionisation
+2450,117.22500000000214,nitrogen_electrons,14242.0,21.307834406361934,0.0,measured,Unrestricted ionisation
+2500,119.72500000000221,electrons,4102.0,3.677329144960195,0.0,measured,Unrestricted ionisation
+2500,119.72500000000221,nitrogen_electrons,14117.0,20.907365605436723,0.0,measured,Unrestricted ionisation
+2550,122.17500000000226,electrons,4303.0,3.8757704015380154,0.0,measured,Unrestricted ionisation
+2550,122.17500000000226,nitrogen_electrons,14189.0,20.886854556088455,0.0,measured,Unrestricted ionisation
+2600,124.67500000000231,electrons,4216.0,3.606672984168559,0.0,measured,Unrestricted ionisation
+2600,124.67500000000231,nitrogen_electrons,14163.0,20.72024946813105,0.0,measured,Unrestricted ionisation
+2650,127.1250000000024,electrons,4358.0,3.9050898769867453,0.0,measured,Unrestricted ionisation
+2650,127.1250000000024,nitrogen_electrons,14549.0,21.378616401812224,0.0,measured,Unrestricted ionisation
+2700,129.62500000000247,electrons,4439.0,3.954857484454422,0.0,measured,Unrestricted ionisation
+2700,129.62500000000247,nitrogen_electrons,14341.0,21.02728603506185,0.0,measured,Unrestricted ionisation
+2750,132.0750000000025,electrons,4550.0,3.951711617989937,0.0,measured,Unrestricted ionisation
+2750,132.0750000000025,nitrogen_electrons,14912.0,21.908820735731336,0.0,measured,Unrestricted ionisation
+2800,134.57500000000255,electrons,4623.0,4.09654731001332,0.0,measured,Unrestricted ionisation
+2800,134.57500000000255,nitrogen_electrons,14750.0,21.30267518535995,0.0,measured,Unrestricted ionisation
+2850,137.02500000000265,electrons,4592.0,4.133039361000983,0.0,measured,Unrestricted ionisation
+2850,137.02500000000265,nitrogen_electrons,14681.0,21.29694970839414,0.0,measured,Unrestricted ionisation
+2900,139.5250000000027,electrons,4544.0,4.036272508554401,0.0,measured,Unrestricted ionisation
+2900,139.5250000000027,nitrogen_electrons,15029.0,21.64828007514439,0.0,measured,Unrestricted ionisation
+2950,141.97500000000275,electrons,4720.0,4.351173741646182,0.0,measured,Unrestricted ionisation
+2950,141.97500000000275,nitrogen_electrons,15226.0,21.85068512346751,0.0,measured,Unrestricted ionisation
+3000,144.4750000000028,electrons,4827.0,4.558549258982958,0.0,measured,Unrestricted ionisation
+3000,144.4750000000028,nitrogen_electrons,15166.0,21.91309911412227,0.0,measured,Unrestricted ionisation
+3050,146.97500000000286,electrons,4722.0,4.362813447564665,0.0,measured,Unrestricted ionisation
+3050,146.97500000000286,nitrogen_electrons,15410.0,22.001309209785518,0.0,measured,Unrestricted ionisation
+3100,149.47500000000292,electrons,4880.0,4.815314879811621,0.0,measured,Unrestricted ionisation
+3100,149.47500000000292,nitrogen_electrons,15600.0,22.227685760567788,0.0,measured,Unrestricted ionisation
+3150,151.92500000000297,electrons,4895.0,5.155445961948353,0.0,measured,Unrestricted ionisation
+3150,151.92500000000297,nitrogen_electrons,15917.0,22.595437550262492,0.0,measured,Unrestricted ionisation
+3200,154.42500000000302,electrons,4932.0,5.33935331546036,0.0,measured,Unrestricted ionisation
+3200,154.42500000000302,nitrogen_electrons,15982.0,22.413040212653552,0.0,measured,Unrestricted ionisation
+3250,156.9250000000031,electrons,5285.0,5.803557370955301,0.0,measured,Unrestricted ionisation
+3250,156.9250000000031,nitrogen_electrons,16314.0,22.858117400044446,0.0,measured,Unrestricted ionisation
+3300,159.42500000000317,electrons,5316.0,5.94084298346411,0.0,measured,Unrestricted ionisation
+3300,159.42500000000317,nitrogen_electrons,16317.0,22.839305118586925,0.0,measured,Unrestricted ionisation
+3350,161.92500000000322,electrons,5382.0,6.1971681829878635,0.0,measured,Unrestricted ionisation
+3350,161.92500000000322,nitrogen_electrons,16659.0,23.164210207035882,0.0,measured,Unrestricted ionisation
+3400,164.37500000000327,electrons,5516.0,6.509678557566803,0.0,measured,Unrestricted ionisation
+3400,164.37500000000327,nitrogen_electrons,17126.0,23.672267641045266,0.0,measured,Unrestricted ionisation
+3450,166.87500000000333,electrons,5488.0,6.820993502889243,0.0,measured,Unrestricted ionisation
+3450,166.87500000000333,nitrogen_electrons,17266.0,23.981317562513212,0.0,measured,Unrestricted ionisation
+3500,169.3750000000034,electrons,5482.0,6.964130427021919,0.0,measured,Unrestricted ionisation
+3500,169.3750000000034,nitrogen_electrons,17424.0,24.071415178055364,0.0,measured,Unrestricted ionisation
+3550,171.82500000000348,electrons,5651.0,7.087070888452822,0.0,measured,Unrestricted ionisation
+3550,171.82500000000348,nitrogen_electrons,17924.0,24.498246339952434,0.0,measured,Unrestricted ionisation
+3600,174.32500000000354,electrons,5208.0,6.624565600848658,0.0,measured,Unrestricted ionisation
+3600,174.32500000000354,nitrogen_electrons,18160.0,24.707006038533745,0.0,measured,Unrestricted ionisation
+3650,176.7750000000036,electrons,5480.0,7.1987491479409895,0.0,measured,Unrestricted ionisation
+3650,176.7750000000036,nitrogen_electrons,18558.0,24.990637358968787,0.0,measured,Unrestricted ionisation
+3700,179.27500000000364,electrons,6004.0,7.735371049447742,0.0,measured,Unrestricted ionisation
+3700,179.27500000000364,nitrogen_electrons,18932.0,25.564820906061303,0.0,measured,Unrestricted ionisation
+3750,181.7750000000037,electrons,6005.0,8.040268427182646,0.0,measured,Unrestricted ionisation
+3750,181.7750000000037,nitrogen_electrons,19292.0,26.130447696370172,0.0,measured,Unrestricted ionisation
+3800,184.27500000000376,electrons,5881.0,8.142068665972397,0.0,measured,Unrestricted ionisation
+3800,184.27500000000376,nitrogen_electrons,19666.0,26.161654691697464,0.0,measured,Unrestricted ionisation
+3850,186.72500000000386,electrons,6424.0,8.945082539689146,0.0,measured,Unrestricted ionisation
+3850,186.72500000000386,nitrogen_electrons,19857.0,26.646055209894207,0.0,measured,Unrestricted ionisation
+3900,189.1750000000039,electrons,6256.0,9.177310402095104,0.0,measured,Unrestricted ionisation
+3900,189.1750000000039,nitrogen_electrons,20164.0,27.034821387571476,0.0,measured,Unrestricted ionisation
+3950,191.67500000000396,electrons,6513.0,9.391292239007358,0.0,measured,Unrestricted ionisation
+3950,191.67500000000396,nitrogen_electrons,20491.0,27.299892095866525,0.0,measured,Unrestricted ionisation
+4000,194.12500000000404,electrons,6380.0,9.710346015832341,0.0,measured,Unrestricted ionisation
+4000,194.12500000000404,nitrogen_electrons,21064.0,27.895530452246245,0.0,measured,Unrestricted ionisation
+4050,196.6250000000041,electrons,6270.0,9.62899390906151,0.0,measured,Unrestricted ionisation
+4050,196.6250000000041,nitrogen_electrons,21145.0,27.908680174067474,0.0,measured,Unrestricted ionisation
+4100,199.12500000000415,electrons,6450.0,9.986238504765033,0.0,measured,Unrestricted ionisation
+4100,199.12500000000415,nitrogen_electrons,21395.0,28.164250365640054,0.0,measured,Unrestricted ionisation
+4150,201.6250000000042,electrons,6853.0,10.604212513042446,0.0,measured,Unrestricted ionisation
+4150,201.6250000000042,nitrogen_electrons,21939.0,28.919384151767474,0.0,measured,Unrestricted ionisation
+4200,204.07500000000428,electrons,6803.0,11.039222927747096,0.0,measured,Unrestricted ionisation
+4200,204.07500000000428,nitrogen_electrons,22273.0,28.97349305495612,0.0,measured,Unrestricted ionisation
+4250,206.57500000000434,electrons,6891.0,10.944721099154899,0.0,measured,Unrestricted ionisation
+4250,206.57500000000434,nitrogen_electrons,22391.0,29.364587173817235,0.0,measured,Unrestricted ionisation
+4300,209.0750000000044,electrons,7197.0,10.949314064193063,0.0,measured,Unrestricted ionisation
+4300,209.0750000000044,nitrogen_electrons,22554.0,29.314442062373907,0.0,measured,Unrestricted ionisation
+4350,211.52500000000444,electrons,6681.0,10.77352304615935,0.0,measured,Unrestricted ionisation
+4350,211.52500000000444,nitrogen_electrons,23103.0,29.98142867016754,0.0,measured,Unrestricted ionisation
+4400,214.02500000000452,electrons,6682.0,10.879727497999312,0.0,measured,Unrestricted ionisation
+4400,214.02500000000452,nitrogen_electrons,23600.0,30.38844087333833,0.0,measured,Unrestricted ionisation
+4450,216.52500000000458,electrons,6925.0,11.521358422089445,0.0,measured,Unrestricted ionisation
+4450,216.52500000000458,nitrogen_electrons,23355.0,30.37692700207881,0.0,measured,Unrestricted ionisation
+4500,219.02500000000464,electrons,7361.0,11.903769949508433,0.0,measured,Unrestricted ionisation
+4500,219.02500000000464,nitrogen_electrons,23439.0,30.450917781322683,0.0,measured,Unrestricted ionisation
+4550,221.47500000000468,electrons,7551.0,12.521555205797972,0.0,measured,Unrestricted ionisation
+4550,221.47500000000468,nitrogen_electrons,23931.0,30.79947978558432,0.0,measured,Unrestricted ionisation
+4600,223.97500000000474,electrons,7322.0,12.484245229529519,0.0,measured,Unrestricted ionisation
+4600,223.97500000000474,nitrogen_electrons,24733.0,31.64534036054674,0.0,measured,Unrestricted ionisation
+4650,226.42500000000481,electrons,7226.0,12.37898453762891,0.0,measured,Unrestricted ionisation
+4650,226.42500000000481,nitrogen_electrons,24475.0,31.317918578926598,0.0,measured,Unrestricted ionisation
+4700,228.92500000000487,electrons,7554.0,12.744660055457114,0.0,measured,Unrestricted ionisation
+4700,228.92500000000487,nitrogen_electrons,24471.0,31.231470168483103,0.0,measured,Unrestricted ionisation
+4750,231.37500000000495,electrons,7092.0,12.289327343392033,0.0,measured,Unrestricted ionisation
+4750,231.37500000000495,nitrogen_electrons,24563.0,31.477602760662354,0.0,measured,Unrestricted ionisation
+4800,233.92500000000499,electrons,7171.0,12.748623847202303,0.0,measured,Unrestricted ionisation
+4800,233.92500000000499,nitrogen_electrons,25212.0,32.16359040190106,0.0,measured,Unrestricted ionisation
+4850,236.42500000000504,electrons,7551.0,13.554846504712653,0.0,measured,Unrestricted ionisation
+4850,236.42500000000504,nitrogen_electrons,25454.0,32.09853388341631,0.0,measured,Unrestricted ionisation
+4900,238.87500000000512,electrons,8014.0,14.126387523974781,0.0,measured,Unrestricted ionisation
+4900,238.87500000000512,nitrogen_electrons,25184.0,32.088592945388555,0.0,measured,Unrestricted ionisation
+4950,241.32500000000516,electrons,7912.0,14.095620949952394,0.0,measured,Unrestricted ionisation
+4950,241.32500000000516,nitrogen_electrons,25459.0,32.384996483669454,0.0,measured,Unrestricted ionisation
+5000,243.82500000000525,electrons,7586.0,13.85282297622578,0.0,measured,Unrestricted ionisation
+5000,243.82500000000525,nitrogen_electrons,25551.0,32.21713304912624,0.0,measured,Unrestricted ionisation
+5050,246.3250000000053,electrons,7713.0,13.708553540165898,0.0,measured,Unrestricted ionisation
+5050,246.3250000000053,nitrogen_electrons,25780.0,32.652458050477186,0.0,measured,Unrestricted ionisation
+5100,248.82500000000536,electrons,7601.0,13.71050397737387,0.0,measured,Unrestricted ionisation
+5100,248.82500000000536,nitrogen_electrons,26043.0,32.64056667524164,0.0,measured,Unrestricted ionisation
+5150,251.32500000000542,electrons,7483.0,14.089329217023508,0.0,measured,Unrestricted ionisation
+5150,251.32500000000542,nitrogen_electrons,25767.0,32.44426460785976,0.0,measured,Unrestricted ionisation
+5200,253.82500000000547,electrons,7648.0,14.512196587175545,0.0,measured,Unrestricted ionisation
+5200,253.82500000000547,nitrogen_electrons,25799.0,32.33579513216527,0.0,measured,Unrestricted ionisation
+5250,256.32500000000556,electrons,7716.0,14.680185856377559,0.0,measured,Unrestricted ionisation
+5250,256.32500000000556,nitrogen_electrons,26318.0,33.05500312326939,0.0,measured,Unrestricted ionisation
+5300,258.8250000000056,electrons,7754.0,15.142754061311042,0.0,measured,Unrestricted ionisation
+5300,258.8250000000056,nitrogen_electrons,26155.0,32.67001198534958,0.0,measured,Unrestricted ionisation
+5350,261.27500000000566,electrons,7639.0,15.329618529299665,0.0,measured,Unrestricted ionisation
+5350,261.27500000000566,nitrogen_electrons,26283.0,32.79358162007337,0.0,measured,Unrestricted ionisation
+5400,263.7250000000057,electrons,7280.0,14.570709703414673,0.0,measured,Unrestricted ionisation
+5400,263.7250000000057,nitrogen_electrons,25764.0,31.937968859071265,0.0,measured,Unrestricted ionisation
+5450,266.17500000000575,electrons,7145.0,15.03535418021469,0.0,measured,Unrestricted ionisation
+5450,266.17500000000575,nitrogen_electrons,26094.0,32.35951496530789,0.0,measured,Unrestricted ionisation
+5500,268.7250000000054,electrons,7584.0,15.98439917521136,0.0,measured,Unrestricted ionisation
+5500,268.7250000000054,nitrogen_electrons,26079.0,32.3812214439127,0.0,measured,Unrestricted ionisation
+5550,271.2250000000042,electrons,6970.0,15.033026239031066,0.0,measured,Unrestricted ionisation
+5550,271.2250000000042,nitrogen_electrons,25872.0,31.903490162620674,0.0,measured,Unrestricted ionisation
+5600,273.7750000000028,electrons,6984.0,15.442114714068794,0.0,measured,Unrestricted ionisation
+5600,273.7750000000028,nitrogen_electrons,25841.0,31.997048231273364,0.0,measured,Unrestricted ionisation
+5650,276.27500000000157,electrons,7100.0,16.235753905721484,0.0,measured,Unrestricted ionisation
+5650,276.27500000000157,nitrogen_electrons,25878.0,31.931677126142052,0.0,measured,Unrestricted ionisation
+5700,278.77500000000026,electrons,7061.0,15.881277672506684,0.0,measured,Unrestricted ionisation
+5700,278.77500000000026,nitrogen_electrons,25366.0,31.21479707622207,0.0,measured,Unrestricted ionisation
+5750,281.27499999999895,electrons,6711.0,15.594374650948513,0.0,measured,Unrestricted ionisation
+5750,281.27499999999895,nitrogen_electrons,25431.0,31.259908801322442,0.0,measured,Unrestricted ionisation
+5800,283.77499999999765,electrons,6962.0,15.975968253086853,0.0,measured,Unrestricted ionisation
+5800,283.77499999999765,nitrogen_electrons,25124.0,30.87202346625495,0.0,measured,Unrestricted ionisation
+5850,286.2749999999964,electrons,6927.0,16.07613264131502,0.0,measured,Unrestricted ionisation
+5850,286.2749999999964,nitrogen_electrons,25068.0,30.815901208529258,0.0,measured,Unrestricted ionisation
+5900,288.7249999999951,electrons,6913.0,16.099097466505633,0.0,measured,Unrestricted ionisation
+5900,288.7249999999951,nitrogen_electrons,24839.0,30.445506891004293,0.0,measured,Unrestricted ionisation
+5950,291.2749999999938,electrons,6780.0,16.38058959774508,0.0,measured,Unrestricted ionisation
+5950,291.2749999999938,nitrogen_electrons,24558.0,30.2453668665358,0.0,measured,Unrestricted ionisation
+6000,293.7749999999968,electrons,6871.0,16.614390393383317,0.0,measured,Unrestricted ionisation
+6000,293.7749999999968,nitrogen_electrons,24251.0,30.024841627377373,0.0,measured,Unrestricted ionisation
+6050,296.2749999999955,electrons,6815.0,16.677370640001765,0.0,measured,Unrestricted ionisation
+6050,296.2749999999955,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6100,298.7749999999942,electrons,6772.0,16.569026998965914,0.0,measured,Unrestricted ionisation
+6100,298.7749999999942,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6150,301.2749999999929,electrons,6847.0,17.158247787758356,0.0,measured,Unrestricted ionisation
+6150,301.2749999999929,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6200,303.72499999999155,electrons,6774.0,17.34429433046622,0.0,measured,Unrestricted ionisation
+6200,303.72499999999155,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6250,306.12499999999034,electrons,7048.0,16.935205855428407,0.0,measured,Unrestricted ionisation
+6250,306.12499999999034,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6300,308.62499999998903,electrons,6955.0,16.859516308293696,0.0,measured,Unrestricted ionisation
+6300,308.62499999998903,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6350,311.17499999998773,electrons,,,,particle weight changed,Unrestricted ionisation
+6350,311.17499999998773,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6400,313.6749999999864,electrons,,,,particle weight changed,Unrestricted ionisation
+6400,313.6749999999864,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6450,316.2249999999851,electrons,,,,particle weight changed,Unrestricted ionisation
+6450,316.2249999999851,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6500,318.7249999999838,electrons,,,,particle weight changed,Unrestricted ionisation
+6500,318.7249999999838,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6550,321.2249999999825,electrons,,,,particle weight changed,Unrestricted ionisation
+6550,321.2249999999825,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6600,323.67499999998125,electrons,,,,particle weight changed,Unrestricted ionisation
+6600,323.67499999998125,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6650,326.17499999997995,electrons,,,,particle weight changed,Unrestricted ionisation
+6650,326.17499999997995,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6700,328.67499999997864,electrons,,,,particle weight changed,Unrestricted ionisation
+6700,328.67499999997864,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6750,331.17499999997733,electrons,,,,particle weight changed,Unrestricted ionisation
+6750,331.17499999997733,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6800,333.62499999997607,electrons,,,,particle weight changed,Unrestricted ionisation
+6800,333.62499999997607,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6850,336.1249999999748,electrons,,,,particle weight changed,Unrestricted ionisation
+6850,336.1249999999748,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6900,338.67499999997347,electrons,,,,particle weight changed,Unrestricted ionisation
+6900,338.67499999997347,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+6950,341.17499999997216,electrons,,,,particle weight changed,Unrestricted ionisation
+6950,341.17499999997216,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7000,343.6749999999709,electrons,,,,particle weight changed,Unrestricted ionisation
+7000,343.6749999999709,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7050,346.22499999996955,electrons,,,,particle weight changed,Unrestricted ionisation
+7050,346.22499999996955,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7100,348.57499999996827,electrons,,,,particle weight changed,Unrestricted ionisation
+7100,348.57499999996827,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7150,351.074999999967,electrons,,,,particle weight changed,Unrestricted ionisation
+7150,351.074999999967,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7200,353.5749999999657,electrons,,,,particle weight changed,Unrestricted ionisation
+7200,353.5749999999657,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7250,356.0749999999644,electrons,,,,particle weight changed,Unrestricted ionisation
+7250,356.0749999999644,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7300,358.5749999999631,electrons,,,,particle weight changed,Unrestricted ionisation
+7300,358.5749999999631,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7350,361.0749999999618,electrons,,,,particle weight changed,Unrestricted ionisation
+7350,361.0749999999618,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7400,363.62499999996055,electrons,,,,particle weight changed,Unrestricted ionisation
+7400,363.62499999996055,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7450,366.12499999995924,electrons,,,,particle weight changed,Unrestricted ionisation
+7450,366.12499999995924,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7500,368.62499999995794,electrons,,,,particle weight changed,Unrestricted ionisation
+7500,368.62499999995794,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7550,371.1249999999567,electrons,,,,particle weight changed,Unrestricted ionisation
+7550,371.1249999999567,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7600,373.67499999995533,electrons,,,,particle weight changed,Unrestricted ionisation
+7600,373.67499999995533,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7650,376.174999999954,electrons,,,,particle weight changed,Unrestricted ionisation
+7650,376.174999999954,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7700,378.6749999999528,electrons,,,,particle weight changed,Unrestricted ionisation
+7700,378.6749999999528,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7750,381.2249999999514,electrons,,,,particle weight changed,Unrestricted ionisation
+7750,381.2249999999514,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7800,383.67499999995016,electrons,,,,particle weight changed,Unrestricted ionisation
+7800,383.67499999995016,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7850,386.17499999994885,electrons,,,,particle weight changed,Unrestricted ionisation
+7850,386.17499999994885,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7900,388.6749999999476,electrons,,,,particle weight changed,Unrestricted ionisation
+7900,388.6749999999476,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+7950,391.22499999994625,electrons,,,,particle weight changed,Unrestricted ionisation
+7950,391.22499999994625,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8000,393.72499999994494,electrons,,,,particle weight changed,Unrestricted ionisation
+8000,393.72499999994494,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8050,396.2249999999437,electrons,,,,particle weight changed,Unrestricted ionisation
+8050,396.2249999999437,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8100,398.7249999999424,electrons,,,,particle weight changed,Unrestricted ionisation
+8100,398.7249999999424,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8150,401.2249999999411,electrons,,,,particle weight changed,Unrestricted ionisation
+8150,401.2249999999411,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8200,403.77499999993984,electrons,,,,particle weight changed,Unrestricted ionisation
+8200,403.77499999993984,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8250,406.27499999993853,electrons,,,,particle weight changed,Unrestricted ionisation
+8250,406.27499999993853,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8300,408.7249999999372,electrons,,,,particle weight changed,Unrestricted ionisation
+8300,408.7249999999372,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8350,411.2249999999359,electrons,,,,particle weight changed,Unrestricted ionisation
+8350,411.2249999999359,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8400,413.52499999993466,electrons,,,,particle weight changed,Unrestricted ionisation
+8400,413.52499999993466,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8450,416.02499999993336,electrons,,,,particle weight changed,Unrestricted ionisation
+8450,416.02499999993336,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8500,418.47499999993204,electrons,,,,particle weight changed,Unrestricted ionisation
+8500,418.47499999993204,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8550,421.0249999999308,electrons,,,,particle weight changed,Unrestricted ionisation
+8550,421.0249999999308,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8600,423.5249999999295,electrons,,,,particle weight changed,Unrestricted ionisation
+8600,423.5249999999295,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8650,426.0249999999282,electrons,,,,particle weight changed,Unrestricted ionisation
+8650,426.0249999999282,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8700,428.5249999999269,electrons,,,,particle weight changed,Unrestricted ionisation
+8700,428.5249999999269,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8750,431.02499999992557,electrons,,,,particle weight changed,Unrestricted ionisation
+8750,431.02499999992557,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8800,433.5749999999243,electrons,,,,particle weight changed,Unrestricted ionisation
+8800,433.5749999999243,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8850,436.024999999923,electrons,,,,particle weight changed,Unrestricted ionisation
+8850,436.024999999923,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8900,438.4749999999217,electrons,,,,particle weight changed,Unrestricted ionisation
+8900,438.4749999999217,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+8950,440.92499999992043,electrons,,,,particle weight changed,Unrestricted ionisation
+8950,440.92499999992043,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9000,443.4749999999191,electrons,,,,particle weight changed,Unrestricted ionisation
+9000,443.4749999999191,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9050,445.9749999999178,electrons,,,,particle weight changed,Unrestricted ionisation
+9050,445.9749999999178,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9100,448.4749999999165,electrons,,,,particle weight changed,Unrestricted ionisation
+9100,448.4749999999165,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9150,450.9749999999152,electrons,,,,particle weight changed,Unrestricted ionisation
+9150,450.9749999999152,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9200,453.4749999999139,electrons,,,,particle weight changed,Unrestricted ionisation
+9200,453.4749999999139,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9250,455.9749999999126,electrons,,,,particle weight changed,Unrestricted ionisation
+9250,455.9749999999126,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9300,458.47499999991135,electrons,,,,particle weight changed,Unrestricted ionisation
+9300,458.47499999991135,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9350,460.97499999991004,electrons,,,,particle weight changed,Unrestricted ionisation
+9350,460.97499999991004,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9400,463.47499999990873,electrons,,,,particle weight changed,Unrestricted ionisation
+9400,463.47499999990873,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9450,465.9749999999074,electrons,,,,particle weight changed,Unrestricted ionisation
+9450,465.9749999999074,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9500,468.4749999999062,electrons,,,,particle weight changed,Unrestricted ionisation
+9500,468.4749999999062,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9550,470.92499999990486,electrons,,,,particle weight changed,Unrestricted ionisation
+9550,470.92499999990486,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9600,473.37499999990354,electrons,,,,particle weight changed,Unrestricted ionisation
+9600,473.37499999990354,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9650,475.8749999999023,electrons,,,,particle weight changed,Unrestricted ionisation
+9650,475.8749999999023,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9700,478.374999999901,electrons,,,,particle weight changed,Unrestricted ionisation
+9700,478.374999999901,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9750,480.9249999998997,electrons,,,,particle weight changed,Unrestricted ionisation
+9750,480.9249999998997,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9800,483.37499999989836,electrons,,,,particle weight changed,Unrestricted ionisation
+9800,483.37499999989836,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9850,485.8249999998971,electrons,,,,particle weight changed,Unrestricted ionisation
+9850,485.8249999998971,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9900,488.2749999998958,electrons,,,,particle weight changed,Unrestricted ionisation
+9900,488.2749999998958,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+9950,490.77499999989453,electrons,,,,particle weight changed,Unrestricted ionisation
+9950,490.77499999989453,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10000,493.2749999998933,electrons,,,,particle weight changed,Unrestricted ionisation
+10000,493.2749999998933,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10050,495.774999999892,electrons,,,,particle weight changed,Unrestricted ionisation
+10050,495.774999999892,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10100,498.27499999989067,electrons,,,,particle weight changed,Unrestricted ionisation
+10100,498.27499999989067,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10150,500.72499999988935,electrons,,,,particle weight changed,Unrestricted ionisation
+10150,500.72499999988935,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10200,503.22499999988804,electrons,,,,particle weight changed,Unrestricted ionisation
+10200,503.22499999988804,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10250,505.72499999988673,electrons,,,,particle weight changed,Unrestricted ionisation
+10250,505.72499999988673,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10300,508.2249999998855,electrons,,,,particle weight changed,Unrestricted ionisation
+10300,508.2249999998855,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10350,510.7249999998842,electrons,,,,particle weight changed,Unrestricted ionisation
+10350,510.7249999998842,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10400,513.2249999998847,electrons,,,,particle weight changed,Unrestricted ionisation
+10400,513.2249999998847,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10450,515.7749999998862,electrons,,,,particle weight changed,Unrestricted ionisation
+10450,515.7749999998862,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10500,518.2249999998876,electrons,,,,particle weight changed,Unrestricted ionisation
+10500,518.2249999998876,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10550,520.5249999998889,electrons,,,,particle weight changed,Unrestricted ionisation
+10550,520.5249999998889,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10600,523.0249999998904,electrons,,,,particle weight changed,Unrestricted ionisation
+10600,523.0249999998904,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10650,525.5749999998918,electrons,,,,particle weight changed,Unrestricted ionisation
+10650,525.5749999998918,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10700,528.1249999998931,electrons,,,,particle weight changed,Unrestricted ionisation
+10700,528.1249999998931,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation
+10750,530.6249999998946,electrons,,,,particle weight changed,Unrestricted ionisation
+10750,530.6249999998946,nitrogen_electrons,,,,ambiguous IDs,Unrestricted ionisation

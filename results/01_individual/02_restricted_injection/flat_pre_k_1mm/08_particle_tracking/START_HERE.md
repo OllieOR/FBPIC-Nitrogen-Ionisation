@@ -1,0 +1,5 @@
+# Peak-energy electron
+
+Peak energy in the main-population window was 239.50 MeV at iteration 19,950 for ID 48990 in `nitrogen_electrons`. Position figures are in `06_peak_electron/`.
+
+The peak is selected across saved snapshots and both electron species, using positive-weight forward particles with `u_z ≥ 1` inside the longitudinal selection window. The trajectory follows the same species and particle ID. A separate curve shows the position of the current energy leader at each saved snapshot. Gaps mark an absent or ambiguous ID in the saved forward diagnostics. The density and field figures match the snapshots, axes and colour scales in `01_wake`. The yellow marker gives the tracked electron's projection onto the plotted plane at (ξ, x). The annotation reports the full radius r = √(x² + y²). The marker is absent when the record is missing or its projection lies outside the plotted range. The gold line in the on-axis field panel shows the tracked ξ. The energy figure uses the field gathered at the particle. The trajectory can extend outside the selection window before or after the peak.

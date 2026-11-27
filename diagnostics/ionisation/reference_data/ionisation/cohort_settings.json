@@ -1,0 +1,1030 @@
+{
+  "status": "complete",
+  "seed_iteration": 6000,
+  "requested_end_iteration": 6000,
+  "selection_time_ps": 1.0006922855944564,
+  "energy_cut_MeV": 5.0,
+  "N_reference": 250234,
+  "Q_reference_pC": 450.3038494186553,
+  "Q_with_first_observation_pC": 450.3038494186553,
+  "Q_present_at_first_history_pC": 0.0,
+  "Q_without_first_observation_pC": 0.0,
+  "Q_spatial_summary_pC": 450.3038494186553,
+  "first_observed_z_10_90_um": [
+    24.939656627849974,
+    223.8435115778573
+  ],
+  "first_observed_z_10_90_width_um": 198.90385495000731,
+  "first_observed_time_10_90_ps": [
+    0.10006922855944562,
+    0.7671974189557498
+  ],
+  "unfiltered_iterations": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200,
+    1400,
+    1600,
+    1800,
+    2000,
+    2200,
+    2400,
+    2600,
+    2800,
+    3000,
+    3200,
+    3400,
+    3600,
+    3800,
+    4000,
+    4200,
+    4400,
+    4600,
+    4800,
+    5000,
+    5200,
+    5400,
+    5600,
+    5800,
+    6000
+  ],
+  "selection": "Fixed nitrogen cohort at selection: inside grid, uz >= 1, K >= cut, xi < 0; no radius or bucket cut",
+  "identity_scope": "Nitrogen IDs audited in every selected and unfiltered snapshot through selection; no tracking after the verified restart boundary 6000",
+  "interpretation": "Sampled first unfiltered observations of a later energetic cohort, not exact ionisation events or all released charge. Absence at a preceding snapshot is not proof of birth in that interval. No trapping efficiency is inferred.",
+  "censoring": "Members already present at the first available unfiltered snapshot are left censored and excluded from position/time 10-90% spans. Unobserved members remain in the reference charge.",
+  "spatial_width": "Charge-weighted 10-90% span of first observed lab z for non-left-censored members; not an exact injection length",
+  "settings": {
+    "cache_version": 1,
+    "end_iteration": 6000,
+    "seed_iteration": 6000,
+    "energy_cut_MeV": 5.0
+  },
+  "source": {
+    "run_path": "/home/ollie/fbpic-projects/nitrogen-ionization/ionization_run",
+    "config": {
+      "use_cuda": false,
+      "n_order": -1,
+      "Nz": 1200,
+      "zmin": -3e-05,
+      "zmax": 3e-05,
+      "Nr": 100,
+      "rmax": 4e-05,
+      "Nm": 2,
+      "dt": 1.6678204759907605e-16,
+      "boundaries": {
+        "z": "open",
+        "r": "open"
+      },
+      "p_nz": 2,
+      "p_nr": 2,
+      "p_nt": 8,
+      "p_rmax": 3.8e-05,
+      "n_He": 2e+24,
+      "n_N": 1e+24,
+      "helium_level_start": 1,
+      "nitrogen_level_start": 5,
+      "p_zmin": 0.0,
+      "ramp_length": 2e-05,
+      "p_zmax": 0.001,
+      "a0": 4.0,
+      "w0": 5e-06,
+      "tau": 1.6e-14,
+      "z0": -5e-06,
+      "z_foc": 2e-05,
+      "lambda0": 8e-07,
+      "theta_pol": 0.0,
+      "v_window": 299792458.0,
+      "window_travel": 0.00054,
+      "N_step": 10800,
+      "diag_period": 50,
+      "history_period": 200,
+      "last_snapshot": 10750,
+      "checkpoint_period": 2000,
+      "random_seed": 0
+    },
+    "files": [
+      {
+        "source": "selected_diagnostics",
+        "iteration": 0,
+        "bytes": 23091920,
+        "mtime_ns": 1792367386134042985
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 50,
+        "bytes": 24469992,
+        "mtime_ns": 1792367609090045585
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 100,
+        "bytes": 28644792,
+        "mtime_ns": 1792367802446037182
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 150,
+        "bytes": 34071080,
+        "mtime_ns": 1792367990658027339
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 200,
+        "bytes": 38942072,
+        "mtime_ns": 1792368199314017544
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 250,
+        "bytes": 43048440,
+        "mtime_ns": 1792368392373998709
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 300,
+        "bytes": 45700824,
+        "mtime_ns": 1792368588233988795
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 350,
+        "bytes": 45643368,
+        "mtime_ns": 1792368781841986636
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 400,
+        "bytes": 41905368,
+        "mtime_ns": 1792368979201977125
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 450,
+        "bytes": 38911608,
+        "mtime_ns": 1792369180485965098
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 500,
+        "bytes": 38034088,
+        "mtime_ns": 1792369382805955802
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 550,
+        "bytes": 38854040,
+        "mtime_ns": 1792369592397943881
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 600,
+        "bytes": 51946504,
+        "mtime_ns": 1792369801557933784
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 650,
+        "bytes": 57035672,
+        "mtime_ns": 1792370015925926083
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 700,
+        "bytes": 57381192,
+        "mtime_ns": 1792370230765915164
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 750,
+        "bytes": 57502264,
+        "mtime_ns": 1792370447509905230
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 800,
+        "bytes": 59618168,
+        "mtime_ns": 1792370666165897249
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 850,
+        "bytes": 62131224,
+        "mtime_ns": 1792370882613883013
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 900,
+        "bytes": 64912184,
+        "mtime_ns": 1792371100505871627
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 950,
+        "bytes": 68542552,
+        "mtime_ns": 1792371325517858752
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1000,
+        "bytes": 71420056,
+        "mtime_ns": 1792371544121849279
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1050,
+        "bytes": 73440760,
+        "mtime_ns": 1792371761601839576
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1100,
+        "bytes": 74930248,
+        "mtime_ns": 1792371978381827653
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1150,
+        "bytes": 76638024,
+        "mtime_ns": 1792372199553818728
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1200,
+        "bytes": 78248136,
+        "mtime_ns": 1792372417877807590
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1250,
+        "bytes": 79649816,
+        "mtime_ns": 1792372641089795225
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1300,
+        "bytes": 81060456,
+        "mtime_ns": 1792372856385783081
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1350,
+        "bytes": 82235000,
+        "mtime_ns": 1792373080093774958
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1400,
+        "bytes": 83555480,
+        "mtime_ns": 1792373297613761672
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1450,
+        "bytes": 85007000,
+        "mtime_ns": 1792373519153751525
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1500,
+        "bytes": 86328824,
+        "mtime_ns": 1792373742957741524
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1550,
+        "bytes": 87847544,
+        "mtime_ns": 1792373965701729641
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1600,
+        "bytes": 89160744,
+        "mtime_ns": 1792374186837716694
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1650,
+        "bytes": 90781496,
+        "mtime_ns": 1792374408077704539
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1700,
+        "bytes": 92107464,
+        "mtime_ns": 1792374628105695323
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1750,
+        "bytes": 93358616,
+        "mtime_ns": 1792374851689686542
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1800,
+        "bytes": 94889208,
+        "mtime_ns": 1792375068625675742
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1850,
+        "bytes": 96262328,
+        "mtime_ns": 1792375289897661610
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1900,
+        "bytes": 97780152,
+        "mtime_ns": 1792375511021653716
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 1950,
+        "bytes": 99139720,
+        "mtime_ns": 1792375730781641148
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2000,
+        "bytes": 100583064,
+        "mtime_ns": 1792375951821630329
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2050,
+        "bytes": 101701384,
+        "mtime_ns": 1792376175985619534
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2100,
+        "bytes": 102890936,
+        "mtime_ns": 1792376398625603728
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2150,
+        "bytes": 104218808,
+        "mtime_ns": 1792376616821592236
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2200,
+        "bytes": 105280232,
+        "mtime_ns": 1792376839021587590
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2250,
+        "bytes": 106482664,
+        "mtime_ns": 1792377059781574991
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2300,
+        "bytes": 107499848,
+        "mtime_ns": 1792377282505563222
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2350,
+        "bytes": 108714936,
+        "mtime_ns": 1792377500149554258
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2400,
+        "bytes": 109581928,
+        "mtime_ns": 1792377722417545075
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2450,
+        "bytes": 110379592,
+        "mtime_ns": 1792377943753534206
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2500,
+        "bytes": 111445160,
+        "mtime_ns": 1792378163525521713
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2550,
+        "bytes": 112115032,
+        "mtime_ns": 1792378383393511272
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2600,
+        "bytes": 113126952,
+        "mtime_ns": 1792378604869501283
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2650,
+        "bytes": 113909272,
+        "mtime_ns": 1792378826205491109
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2700,
+        "bytes": 115114168,
+        "mtime_ns": 1792379047021477473
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2750,
+        "bytes": 116072216,
+        "mtime_ns": 1792379266765466983
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2800,
+        "bytes": 117070920,
+        "mtime_ns": 1792379487141455951
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2850,
+        "bytes": 118325656,
+        "mtime_ns": 1792379707661442534
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2900,
+        "bytes": 119233416,
+        "mtime_ns": 1792379928265434539
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 2950,
+        "bytes": 120361144,
+        "mtime_ns": 1792380146609424824
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3000,
+        "bytes": 121145480,
+        "mtime_ns": 1792380371577412335
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3050,
+        "bytes": 122339848,
+        "mtime_ns": 1792380591637398845
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3100,
+        "bytes": 123266088,
+        "mtime_ns": 1792380813437390996
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3150,
+        "bytes": 124099928,
+        "mtime_ns": 1792381034521381312
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3200,
+        "bytes": 125353544,
+        "mtime_ns": 1792381254497370663
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3250,
+        "bytes": 126238120,
+        "mtime_ns": 1792381479513358576
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3300,
+        "bytes": 127472696,
+        "mtime_ns": 1792381703473346346
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3350,
+        "bytes": 128284248,
+        "mtime_ns": 1792381922765336428
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3400,
+        "bytes": 129496424,
+        "mtime_ns": 1792382144369326551
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3450,
+        "bytes": 130357032,
+        "mtime_ns": 1792382365933313997
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3500,
+        "bytes": 131094888,
+        "mtime_ns": 1792382588053307763
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3550,
+        "bytes": 132304264,
+        "mtime_ns": 1792382808709288990
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3600,
+        "bytes": 133015688,
+        "mtime_ns": 1792383032373281741
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3650,
+        "bytes": 134177912,
+        "mtime_ns": 1792383254225271419
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3700,
+        "bytes": 135003240,
+        "mtime_ns": 1792383478469258583
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3750,
+        "bytes": 136252152,
+        "mtime_ns": 1792383696997244623
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3800,
+        "bytes": 136945208,
+        "mtime_ns": 1792383920325236168
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3850,
+        "bytes": 137637704,
+        "mtime_ns": 1792384141877224509
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3900,
+        "bytes": 138712904,
+        "mtime_ns": 1792384360753215020
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 3950,
+        "bytes": 139320504,
+        "mtime_ns": 1792384581689209196
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4000,
+        "bytes": 140248536,
+        "mtime_ns": 1792384799633191431
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4050,
+        "bytes": 140730472,
+        "mtime_ns": 1792385024321176999
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4100,
+        "bytes": 141744744,
+        "mtime_ns": 1792385247445172116
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4150,
+        "bytes": 142482936,
+        "mtime_ns": 1792385464157159967
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4200,
+        "bytes": 143209368,
+        "mtime_ns": 1792385688521149771
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4250,
+        "bytes": 144472728,
+        "mtime_ns": 1792385912293136939
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4300,
+        "bytes": 145144504,
+        "mtime_ns": 1792386134105129045
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4350,
+        "bytes": 146350632,
+        "mtime_ns": 1792386356349115620
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4400,
+        "bytes": 147060824,
+        "mtime_ns": 1792386577741105444
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4450,
+        "bytes": 148202888,
+        "mtime_ns": 1792386804033094384
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4500,
+        "bytes": 148716520,
+        "mtime_ns": 1792387030913083459
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4550,
+        "bytes": 149182888,
+        "mtime_ns": 1792387254361072755
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4600,
+        "bytes": 150135448,
+        "mtime_ns": 1792387476409063067
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4650,
+        "bytes": 150411864,
+        "mtime_ns": 1792387700393053073
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4700,
+        "bytes": 150994488,
+        "mtime_ns": 1792387922637042611
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4750,
+        "bytes": 150676744,
+        "mtime_ns": 1792388147005030440
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4800,
+        "bytes": 151169544,
+        "mtime_ns": 1792388367321018356
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4850,
+        "bytes": 151243912,
+        "mtime_ns": 1792388596249005438
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4900,
+        "bytes": 151359608,
+        "mtime_ns": 1792388828408994570
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 4950,
+        "bytes": 151966312,
+        "mtime_ns": 1792389050624984115
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5000,
+        "bytes": 151931368,
+        "mtime_ns": 1792389276836972826
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5050,
+        "bytes": 152390568,
+        "mtime_ns": 1792389501972959933
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5100,
+        "bytes": 152195464,
+        "mtime_ns": 1792389778512946895
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5150,
+        "bytes": 152663288,
+        "mtime_ns": 1792390021208936901
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5200,
+        "bytes": 152525304,
+        "mtime_ns": 1792390245724923945
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5250,
+        "bytes": 152317208,
+        "mtime_ns": 1792390478304907935
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5300,
+        "bytes": 152806984,
+        "mtime_ns": 1792390701444892770
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5350,
+        "bytes": 152655672,
+        "mtime_ns": 1792390926812889761
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5400,
+        "bytes": 152800040,
+        "mtime_ns": 1792391153124880470
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5450,
+        "bytes": 152310824,
+        "mtime_ns": 1792391377472866787
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5500,
+        "bytes": 152413976,
+        "mtime_ns": 1792391604348857512
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5550,
+        "bytes": 151575544,
+        "mtime_ns": 1792391833636848143
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5600,
+        "bytes": 150955624,
+        "mtime_ns": 1792392056636835048
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5650,
+        "bytes": 150797928,
+        "mtime_ns": 1792392279632823525
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5700,
+        "bytes": 149809304,
+        "mtime_ns": 1792392501448811113
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5750,
+        "bytes": 149526952,
+        "mtime_ns": 1792392723132802939
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5800,
+        "bytes": 148407848,
+        "mtime_ns": 1792392944532788523
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5850,
+        "bytes": 147957944,
+        "mtime_ns": 1792393171052776743
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5900,
+        "bytes": 146899208,
+        "mtime_ns": 1792395074553645484
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 5950,
+        "bytes": 145837336,
+        "mtime_ns": 1792395363745646318
+      },
+      {
+        "source": "selected_diagnostics",
+        "iteration": 6000,
+        "bytes": 145556408,
+        "mtime_ns": 1792449893970580970
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 0,
+        "bytes": 116768872,
+        "mtime_ns": 1792367386723547672
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 200,
+        "bytes": 189475568,
+        "mtime_ns": 1792368199500160502
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 400,
+        "bytes": 246373360,
+        "mtime_ns": 1792368980264018648
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 600,
+        "bytes": 303308912,
+        "mtime_ns": 1792369801982598037
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 800,
+        "bytes": 343685872,
+        "mtime_ns": 1792370666850712756
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 1000,
+        "bytes": 356262640,
+        "mtime_ns": 1792371544397257565
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 1200,
+        "bytes": 359537520,
+        "mtime_ns": 1792372418292246884
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 1400,
+        "bytes": 363390256,
+        "mtime_ns": 1792373297907128025
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 1600,
+        "bytes": 367478192,
+        "mtime_ns": 1792374187309251491
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 1800,
+        "bytes": 371310064,
+        "mtime_ns": 1792375069154650438
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 2000,
+        "bytes": 375465968,
+        "mtime_ns": 1792375952390389510
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 2200,
+        "bytes": 378294768,
+        "mtime_ns": 1792376839718221484
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 2400,
+        "bytes": 382070384,
+        "mtime_ns": 1792377723146411773
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 2600,
+        "bytes": 385564464,
+        "mtime_ns": 1792378605188415806
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 2800,
+        "bytes": 387846832,
+        "mtime_ns": 1792379487526742376
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 3000,
+        "bytes": 391278000,
+        "mtime_ns": 1792380372291279003
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 3200,
+        "bytes": 394740592,
+        "mtime_ns": 1792381255045007983
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 3400,
+        "bytes": 398241456,
+        "mtime_ns": 1792382144696933902
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 3600,
+        "bytes": 400558640,
+        "mtime_ns": 1792383032757369257
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 3800,
+        "bytes": 404443824,
+        "mtime_ns": 1792383920708355315
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 4000,
+        "bytes": 408035184,
+        "mtime_ns": 1792384800140396389
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 4200,
+        "bytes": 409591984,
+        "mtime_ns": 1792385689094201438
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 4400,
+        "bytes": 412813040,
+        "mtime_ns": 1792386578251292239
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 4600,
+        "bytes": 415984432,
+        "mtime_ns": 1792387477024306986
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 4800,
+        "bytes": 418136560,
+        "mtime_ns": 1792388367782346945
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 5000,
+        "bytes": 418093488,
+        "mtime_ns": 1792389277673536890
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 5200,
+        "bytes": 419908400,
+        "mtime_ns": 1792390246408907111
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 5400,
+        "bytes": 421910704,
+        "mtime_ns": 1792391153749274971
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 5600,
+        "bytes": 421279280,
+        "mtime_ns": 1792392057128297698
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 5800,
+        "bytes": 421822256,
+        "mtime_ns": 1792392945333681469
+      },
+      {
+        "source": "unfiltered_history",
+        "iteration": 6000,
+        "bytes": 422029592,
+        "mtime_ns": 1792449896424013938
+      }
+    ]
+  },
+  "sha256": {
+    "injection_cohort.npz": "d5ecb848f27597afb82529be5968b994beae17b3f6b328301557367deb078297",
+    "injection_evolution.csv": "65f5384859a49bcd2cfe5cee0244d20a21f9c8615d82380f8c442c6b56b10be1",
+    "injection_first_observations.csv": "653595981cfed7be5041e5116c2835cbfdfae82acfb68e1c6956f132e466126c",
+    "injection_id_audit.csv": "ceaf2818c24aafdbdad027ad3bf1f6214f1bd29be3e055b2f47fa3e77a78868b"
+  }
+}

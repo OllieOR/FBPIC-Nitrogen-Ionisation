@@ -1,0 +1,29 @@
+case,iteration,first_period,separatrix_status,closed
+"Nm 2, p_nt 8",2000,resolved,closed,True
+"Nm 3, p_nt 16",2000,resolved,closed,True
+"Nm 2, p_nt 8",3500,resolved,closed,True
+"Nm 3, p_nt 16",3500,resolved,closed,True
+"Nm 2, p_nt 8",4000,resolved,closed,True
+"Nm 3, p_nt 16",4000,resolved,closed,True
+"Nm 2, p_nt 8",4500,resolved,closed,True
+"Nm 3, p_nt 16",4500,resolved,closed,True
+"Nm 2, p_nt 8",6000,resolved,closed,True
+"Nm 3, p_nt 16",6000,resolved,closed,True
+"Nm 2, p_nt 8",8000,resolved,closed,True
+"Nm 3, p_nt 16",8000,resolved,closed,True
+"Nm 2, p_nt 8",10000,resolved,closed,True
+"Nm 3, p_nt 16",10000,resolved,closed,True
+"Nm 2, p_nt 8",10750,resolved,closed,True
+"Nm 3, p_nt 16",10750,resolved,closed,True
+"Nm 2, p_nt 8",12000,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+"Nm 3, p_nt 16",12000,resolved,closed,True
+"Nm 2, p_nt 8",14000,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+"Nm 3, p_nt 16",14000,resolved,closed,True
+"Nm 2, p_nt 8",16000,resolved,closed,True
+"Nm 3, p_nt 16",16000,resolved,closed,True
+"Nm 2, p_nt 8",17000,resolved,closed,True
+"Nm 3, p_nt 16",17000,resolved,closed,True
+"Nm 2, p_nt 8",18000,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+"Nm 3, p_nt 16",18000,resolved,closed,True
+"Nm 2, p_nt 8",19950,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+"Nm 3, p_nt 16",19950,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False

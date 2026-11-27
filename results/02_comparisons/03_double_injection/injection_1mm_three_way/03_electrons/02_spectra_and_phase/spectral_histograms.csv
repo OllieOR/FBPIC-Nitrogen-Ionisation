@@ -1,0 +1,3409 @@
+case,origin,iteration,energy_low_MeV,energy_high_MeV,dQ_dK_pC_per_MeV
+Double injection 1 mm,N1,2000,0.0,2.0,0.0
+Double injection 1 mm,N1,2000,2.0,4.0,0.0
+Double injection 1 mm,N1,2000,4.0,6.0,0.0
+Double injection 1 mm,N1,2000,6.0,8.0,0.0
+Double injection 1 mm,N1,2000,8.0,10.0,0.0
+Double injection 1 mm,N1,2000,10.0,12.0,0.0
+Double injection 1 mm,N1,2000,12.0,14.0,0.0
+Double injection 1 mm,N1,2000,14.0,16.0,0.0
+Double injection 1 mm,N1,2000,16.0,18.0,0.0
+Double injection 1 mm,N1,2000,18.0,20.0,0.0
+Double injection 1 mm,N1,2000,20.0,22.0,4.891862285678049
+Double injection 1 mm,N1,2000,22.0,24.0,4.166990235753839
+Double injection 1 mm,N1,2000,24.0,26.0,3.4689529294934207
+Double injection 1 mm,N1,2000,26.0,28.0,2.57182406450962
+Double injection 1 mm,N1,2000,28.0,30.0,1.7658080222328483
+Double injection 1 mm,N1,2000,30.0,32.0,0.7888285481135604
+Double injection 1 mm,N1,2000,32.0,34.0,0.1681557599157948
+Double injection 1 mm,N1,2000,34.0,36.0,2.7656177408630356e-05
+Double injection 1 mm,N1,2000,36.0,38.0,0.0
+Double injection 1 mm,N1,2000,38.0,40.0,0.0
+Double injection 1 mm,N1,2000,40.0,42.0,0.0
+Double injection 1 mm,N1,2000,42.0,44.0,0.0
+Double injection 1 mm,N1,2000,44.0,46.0,0.0
+Double injection 1 mm,N1,2000,46.0,48.0,0.0
+Double injection 1 mm,N1,2000,48.0,50.0,0.0
+Double injection 1 mm,N1,2000,50.0,52.0,0.0
+Double injection 1 mm,N1,2000,52.0,54.0,0.0
+Double injection 1 mm,N1,2000,54.0,56.0,0.0
+Double injection 1 mm,N1,2000,56.0,58.0,0.0
+Double injection 1 mm,N1,2000,58.0,60.0,0.0
+Double injection 1 mm,N1,2000,60.0,62.0,0.0
+Double injection 1 mm,N1,2000,62.0,64.0,0.0
+Double injection 1 mm,N1,2000,64.0,66.0,0.0
+Double injection 1 mm,N1,2000,66.0,68.0,0.0
+Double injection 1 mm,N1,2000,68.0,70.0,0.0
+Double injection 1 mm,N1,2000,70.0,72.0,0.0
+Double injection 1 mm,N1,2000,72.0,74.0,0.0
+Double injection 1 mm,N1,2000,74.0,76.0,0.0
+Double injection 1 mm,N1,2000,76.0,78.0,0.0
+Double injection 1 mm,N1,2000,78.0,80.0,0.0
+Double injection 1 mm,N1,2000,80.0,82.0,0.0
+Double injection 1 mm,N1,2000,82.0,84.0,0.0
+Double injection 1 mm,N1,2000,84.0,86.0,0.0
+Double injection 1 mm,N1,2000,86.0,88.0,0.0
+Double injection 1 mm,N1,2000,88.0,90.0,0.0
+Double injection 1 mm,N1,2000,90.0,92.0,0.0
+Double injection 1 mm,N1,2000,92.0,94.0,0.0
+Double injection 1 mm,N1,2000,94.0,96.0,0.0
+Double injection 1 mm,N1,2000,96.0,98.0,0.0
+Double injection 1 mm,N1,2000,98.0,100.0,0.0
+Double injection 1 mm,N1,2000,100.0,102.0,0.0
+Double injection 1 mm,N1,2000,102.0,104.0,0.0
+Double injection 1 mm,N1,2000,104.0,106.0,0.0
+Double injection 1 mm,N1,2000,106.0,108.0,0.0
+Double injection 1 mm,N1,2000,108.0,110.0,0.0
+Double injection 1 mm,N1,2000,110.0,112.0,0.0
+Double injection 1 mm,N1,2000,112.0,114.0,0.0
+Double injection 1 mm,N1,2000,114.0,116.0,0.0
+Double injection 1 mm,N1,2000,116.0,118.0,0.0
+Double injection 1 mm,N1,2000,118.0,120.0,0.0
+Double injection 1 mm,N1,2000,120.0,122.0,0.0
+Double injection 1 mm,N1,2000,122.0,124.0,0.0
+Double injection 1 mm,N1,2000,124.0,126.0,0.0
+Double injection 1 mm,N1,2000,126.0,128.0,0.0
+Double injection 1 mm,N1,2000,128.0,130.0,0.0
+Double injection 1 mm,N1,2000,130.0,132.0,0.0
+Double injection 1 mm,N1,2000,132.0,134.0,0.0
+Double injection 1 mm,N1,2000,134.0,136.0,0.0
+Double injection 1 mm,N1,2000,136.0,138.0,0.0
+Double injection 1 mm,N1,2000,138.0,140.0,0.0
+Double injection 1 mm,N1,2000,140.0,142.0,0.0
+Double injection 1 mm,N1,2000,142.0,144.0,0.0
+Double injection 1 mm,N1,2000,144.0,146.0,0.0
+Double injection 1 mm,N1,2000,146.0,148.0,0.0
+Double injection 1 mm,N1,2000,148.0,150.0,0.0
+Double injection 1 mm,N1,2000,150.0,152.0,0.0
+Double injection 1 mm,N1,2000,152.0,154.0,0.0
+Double injection 1 mm,N1,2000,154.0,156.0,0.0
+Double injection 1 mm,N1,2000,156.0,158.0,0.0
+Double injection 1 mm,N1,2000,158.0,160.0,0.0
+Double injection 1 mm,N1,2000,160.0,162.0,0.0
+Double injection 1 mm,N1,2000,162.0,164.0,0.0
+Double injection 1 mm,N1,2000,164.0,166.0,0.0
+Double injection 1 mm,N1,2000,166.0,168.0,0.0
+Double injection 1 mm,N1,2000,168.0,170.0,0.0
+Double injection 1 mm,N1,2000,170.0,172.0,0.0
+Double injection 1 mm,N1,2000,172.0,174.0,0.0
+Double injection 1 mm,N1,2000,174.0,176.0,0.0
+Double injection 1 mm,N1,2000,176.0,178.0,0.0
+Double injection 1 mm,N1,2000,178.0,180.0,0.0
+Double injection 1 mm,N1,2000,180.0,182.0,0.0
+Double injection 1 mm,N1,2000,182.0,184.0,0.0
+Double injection 1 mm,N1,2000,184.0,186.0,0.0
+Double injection 1 mm,N1,2000,186.0,188.0,0.0
+Double injection 1 mm,N1,2000,188.0,190.0,0.0
+Double injection 1 mm,N1,2000,190.0,192.0,0.0
+Double injection 1 mm,N1,2000,192.0,194.0,0.0
+Double injection 1 mm,N1,2000,194.0,196.0,0.0
+Double injection 1 mm,N1,2000,196.0,198.0,0.0
+Double injection 1 mm,N1,2000,198.0,200.0,0.0
+Double injection 1 mm,N1,2000,200.0,202.0,0.0
+Double injection 1 mm,N1,2000,202.0,204.0,0.0
+Double injection 1 mm,N1,2000,204.0,206.0,0.0
+Double injection 1 mm,N1,2000,206.0,208.0,0.0
+Double injection 1 mm,N1,2000,208.0,210.0,0.0
+Double injection 1 mm,N1,2000,210.0,212.0,0.0
+Double injection 1 mm,N1,2000,212.0,214.0,0.0
+Double injection 1 mm,N1,2000,214.0,216.0,0.0
+Double injection 1 mm,N1,2000,216.0,218.0,0.0
+Double injection 1 mm,N1,2000,218.0,220.0,0.0
+Double injection 1 mm,N1,2000,220.0,222.0,0.0
+Double injection 1 mm,N1,2000,222.0,224.0,0.0
+Double injection 1 mm,N1,2000,224.0,226.0,0.0
+Double injection 1 mm,N1,2000,226.0,228.0,0.0
+Double injection 1 mm,N1,2000,228.0,230.0,0.0
+Double injection 1 mm,N1,2000,230.0,232.0,0.0
+Double injection 1 mm,N1,2000,232.0,234.0,0.0
+Double injection 1 mm,N1,2000,234.0,236.0,0.0
+Double injection 1 mm,N1,2000,236.0,238.0,0.0
+Double injection 1 mm,N1,2000,238.0,240.0,0.0
+Double injection 1 mm,N1,2000,240.0,242.0,0.0
+Double injection 1 mm,N1,2000,242.0,244.0,0.0
+Double injection 1 mm,N1,2000,244.0,246.0,0.0
+Double injection 1 mm,N1,2000,246.0,248.0,0.0
+Double injection 1 mm,N1,2000,248.0,250.0,0.0
+Double injection 1 mm,N1,2000,250.0,252.0,0.0
+Double injection 1 mm,N1,2000,252.0,254.0,0.0
+Double injection 1 mm,N1,2000,254.0,256.0,0.0
+Double injection 1 mm,N1,2000,256.0,258.0,0.0
+Double injection 1 mm,N1,2000,258.0,260.0,0.0
+Double injection 1 mm,N1,2000,260.0,262.0,0.0
+Double injection 1 mm,N1,2000,262.0,264.0,0.0
+Double injection 1 mm,N1,2000,264.0,266.0,0.0
+Double injection 1 mm,N1,2000,266.0,268.0,0.0
+Double injection 1 mm,N1,2000,268.0,270.0,0.0
+Double injection 1 mm,N1,2000,270.0,272.0,0.0
+Double injection 1 mm,N1,2000,272.0,274.0,0.0
+Double injection 1 mm,N1,2000,274.0,276.0,0.0
+Double injection 1 mm,N1,2000,276.0,278.0,0.0
+Double injection 1 mm,N1,2000,278.0,280.0,0.0
+Double injection 1 mm,N1,2000,280.0,282.0,0.0
+Double injection 1 mm,N1,2000,282.0,284.0,0.0
+Double injection 1 mm,N2,2000,0.0,2.0,0.0
+Double injection 1 mm,N2,2000,2.0,4.0,0.0
+Double injection 1 mm,N2,2000,4.0,6.0,0.0
+Double injection 1 mm,N2,2000,6.0,8.0,0.0
+Double injection 1 mm,N2,2000,8.0,10.0,0.0
+Double injection 1 mm,N2,2000,10.0,12.0,0.0
+Double injection 1 mm,N2,2000,12.0,14.0,0.0
+Double injection 1 mm,N2,2000,14.0,16.0,0.0
+Double injection 1 mm,N2,2000,16.0,18.0,0.0
+Double injection 1 mm,N2,2000,18.0,20.0,0.0
+Double injection 1 mm,N2,2000,20.0,22.0,0.0
+Double injection 1 mm,N2,2000,22.0,24.0,0.0
+Double injection 1 mm,N2,2000,24.0,26.0,0.0
+Double injection 1 mm,N2,2000,26.0,28.0,0.0
+Double injection 1 mm,N2,2000,28.0,30.0,0.0
+Double injection 1 mm,N2,2000,30.0,32.0,0.0
+Double injection 1 mm,N2,2000,32.0,34.0,0.0
+Double injection 1 mm,N2,2000,34.0,36.0,0.0
+Double injection 1 mm,N2,2000,36.0,38.0,0.0
+Double injection 1 mm,N2,2000,38.0,40.0,0.0
+Double injection 1 mm,N2,2000,40.0,42.0,0.0
+Double injection 1 mm,N2,2000,42.0,44.0,0.0
+Double injection 1 mm,N2,2000,44.0,46.0,0.0
+Double injection 1 mm,N2,2000,46.0,48.0,0.0
+Double injection 1 mm,N2,2000,48.0,50.0,0.0
+Double injection 1 mm,N2,2000,50.0,52.0,0.0
+Double injection 1 mm,N2,2000,52.0,54.0,0.0
+Double injection 1 mm,N2,2000,54.0,56.0,0.0
+Double injection 1 mm,N2,2000,56.0,58.0,0.0
+Double injection 1 mm,N2,2000,58.0,60.0,0.0
+Double injection 1 mm,N2,2000,60.0,62.0,0.0
+Double injection 1 mm,N2,2000,62.0,64.0,0.0
+Double injection 1 mm,N2,2000,64.0,66.0,0.0
+Double injection 1 mm,N2,2000,66.0,68.0,0.0
+Double injection 1 mm,N2,2000,68.0,70.0,0.0
+Double injection 1 mm,N2,2000,70.0,72.0,0.0
+Double injection 1 mm,N2,2000,72.0,74.0,0.0
+Double injection 1 mm,N2,2000,74.0,76.0,0.0
+Double injection 1 mm,N2,2000,76.0,78.0,0.0
+Double injection 1 mm,N2,2000,78.0,80.0,0.0
+Double injection 1 mm,N2,2000,80.0,82.0,0.0
+Double injection 1 mm,N2,2000,82.0,84.0,0.0
+Double injection 1 mm,N2,2000,84.0,86.0,0.0
+Double injection 1 mm,N2,2000,86.0,88.0,0.0
+Double injection 1 mm,N2,2000,88.0,90.0,0.0
+Double injection 1 mm,N2,2000,90.0,92.0,0.0
+Double injection 1 mm,N2,2000,92.0,94.0,0.0
+Double injection 1 mm,N2,2000,94.0,96.0,0.0
+Double injection 1 mm,N2,2000,96.0,98.0,0.0
+Double injection 1 mm,N2,2000,98.0,100.0,0.0
+Double injection 1 mm,N2,2000,100.0,102.0,0.0
+Double injection 1 mm,N2,2000,102.0,104.0,0.0
+Double injection 1 mm,N2,2000,104.0,106.0,0.0
+Double injection 1 mm,N2,2000,106.0,108.0,0.0
+Double injection 1 mm,N2,2000,108.0,110.0,0.0
+Double injection 1 mm,N2,2000,110.0,112.0,0.0
+Double injection 1 mm,N2,2000,112.0,114.0,0.0
+Double injection 1 mm,N2,2000,114.0,116.0,0.0
+Double injection 1 mm,N2,2000,116.0,118.0,0.0
+Double injection 1 mm,N2,2000,118.0,120.0,0.0
+Double injection 1 mm,N2,2000,120.0,122.0,0.0
+Double injection 1 mm,N2,2000,122.0,124.0,0.0
+Double injection 1 mm,N2,2000,124.0,126.0,0.0
+Double injection 1 mm,N2,2000,126.0,128.0,0.0
+Double injection 1 mm,N2,2000,128.0,130.0,0.0
+Double injection 1 mm,N2,2000,130.0,132.0,0.0
+Double injection 1 mm,N2,2000,132.0,134.0,0.0
+Double injection 1 mm,N2,2000,134.0,136.0,0.0
+Double injection 1 mm,N2,2000,136.0,138.0,0.0
+Double injection 1 mm,N2,2000,138.0,140.0,0.0
+Double injection 1 mm,N2,2000,140.0,142.0,0.0
+Double injection 1 mm,N2,2000,142.0,144.0,0.0
+Double injection 1 mm,N2,2000,144.0,146.0,0.0
+Double injection 1 mm,N2,2000,146.0,148.0,0.0
+Double injection 1 mm,N2,2000,148.0,150.0,0.0
+Double injection 1 mm,N2,2000,150.0,152.0,0.0
+Double injection 1 mm,N2,2000,152.0,154.0,0.0
+Double injection 1 mm,N2,2000,154.0,156.0,0.0
+Double injection 1 mm,N2,2000,156.0,158.0,0.0
+Double injection 1 mm,N2,2000,158.0,160.0,0.0
+Double injection 1 mm,N2,2000,160.0,162.0,0.0
+Double injection 1 mm,N2,2000,162.0,164.0,0.0
+Double injection 1 mm,N2,2000,164.0,166.0,0.0
+Double injection 1 mm,N2,2000,166.0,168.0,0.0
+Double injection 1 mm,N2,2000,168.0,170.0,0.0
+Double injection 1 mm,N2,2000,170.0,172.0,0.0
+Double injection 1 mm,N2,2000,172.0,174.0,0.0
+Double injection 1 mm,N2,2000,174.0,176.0,0.0
+Double injection 1 mm,N2,2000,176.0,178.0,0.0
+Double injection 1 mm,N2,2000,178.0,180.0,0.0
+Double injection 1 mm,N2,2000,180.0,182.0,0.0
+Double injection 1 mm,N2,2000,182.0,184.0,0.0
+Double injection 1 mm,N2,2000,184.0,186.0,0.0
+Double injection 1 mm,N2,2000,186.0,188.0,0.0
+Double injection 1 mm,N2,2000,188.0,190.0,0.0
+Double injection 1 mm,N2,2000,190.0,192.0,0.0
+Double injection 1 mm,N2,2000,192.0,194.0,0.0
+Double injection 1 mm,N2,2000,194.0,196.0,0.0
+Double injection 1 mm,N2,2000,196.0,198.0,0.0
+Double injection 1 mm,N2,2000,198.0,200.0,0.0
+Double injection 1 mm,N2,2000,200.0,202.0,0.0
+Double injection 1 mm,N2,2000,202.0,204.0,0.0
+Double injection 1 mm,N2,2000,204.0,206.0,0.0
+Double injection 1 mm,N2,2000,206.0,208.0,0.0
+Double injection 1 mm,N2,2000,208.0,210.0,0.0
+Double injection 1 mm,N2,2000,210.0,212.0,0.0
+Double injection 1 mm,N2,2000,212.0,214.0,0.0
+Double injection 1 mm,N2,2000,214.0,216.0,0.0
+Double injection 1 mm,N2,2000,216.0,218.0,0.0
+Double injection 1 mm,N2,2000,218.0,220.0,0.0
+Double injection 1 mm,N2,2000,220.0,222.0,0.0
+Double injection 1 mm,N2,2000,222.0,224.0,0.0
+Double injection 1 mm,N2,2000,224.0,226.0,0.0
+Double injection 1 mm,N2,2000,226.0,228.0,0.0
+Double injection 1 mm,N2,2000,228.0,230.0,0.0
+Double injection 1 mm,N2,2000,230.0,232.0,0.0
+Double injection 1 mm,N2,2000,232.0,234.0,0.0
+Double injection 1 mm,N2,2000,234.0,236.0,0.0
+Double injection 1 mm,N2,2000,236.0,238.0,0.0
+Double injection 1 mm,N2,2000,238.0,240.0,0.0
+Double injection 1 mm,N2,2000,240.0,242.0,0.0
+Double injection 1 mm,N2,2000,242.0,244.0,0.0
+Double injection 1 mm,N2,2000,244.0,246.0,0.0
+Double injection 1 mm,N2,2000,246.0,248.0,0.0
+Double injection 1 mm,N2,2000,248.0,250.0,0.0
+Double injection 1 mm,N2,2000,250.0,252.0,0.0
+Double injection 1 mm,N2,2000,252.0,254.0,0.0
+Double injection 1 mm,N2,2000,254.0,256.0,0.0
+Double injection 1 mm,N2,2000,256.0,258.0,0.0
+Double injection 1 mm,N2,2000,258.0,260.0,0.0
+Double injection 1 mm,N2,2000,260.0,262.0,0.0
+Double injection 1 mm,N2,2000,262.0,264.0,0.0
+Double injection 1 mm,N2,2000,264.0,266.0,0.0
+Double injection 1 mm,N2,2000,266.0,268.0,0.0
+Double injection 1 mm,N2,2000,268.0,270.0,0.0
+Double injection 1 mm,N2,2000,270.0,272.0,0.0
+Double injection 1 mm,N2,2000,272.0,274.0,0.0
+Double injection 1 mm,N2,2000,274.0,276.0,0.0
+Double injection 1 mm,N2,2000,276.0,278.0,0.0
+Double injection 1 mm,N2,2000,278.0,280.0,0.0
+Double injection 1 mm,N2,2000,280.0,282.0,0.0
+Double injection 1 mm,N2,2000,282.0,284.0,0.0
+Restricted control,N1,2000,0.0,2.0,0.0
+Restricted control,N1,2000,2.0,4.0,0.0
+Restricted control,N1,2000,4.0,6.0,0.0
+Restricted control,N1,2000,6.0,8.0,0.0
+Restricted control,N1,2000,8.0,10.0,0.0
+Restricted control,N1,2000,10.0,12.0,0.0
+Restricted control,N1,2000,12.0,14.0,0.0
+Restricted control,N1,2000,14.0,16.0,0.0
+Restricted control,N1,2000,16.0,18.0,0.0
+Restricted control,N1,2000,18.0,20.0,0.0
+Restricted control,N1,2000,20.0,22.0,4.913260559837046
+Restricted control,N1,2000,22.0,24.0,4.364541823506959
+Restricted control,N1,2000,24.0,26.0,3.348833839455697
+Restricted control,N1,2000,26.0,28.0,2.5512473633182893
+Restricted control,N1,2000,28.0,30.0,1.7110967032756417
+Restricted control,N1,2000,30.0,32.0,0.8482977815332831
+Restricted control,N1,2000,32.0,34.0,0.163650582744868
+Restricted control,N1,2000,34.0,36.0,2.474066575430811e-05
+Restricted control,N1,2000,36.0,38.0,0.0
+Restricted control,N1,2000,38.0,40.0,0.0
+Restricted control,N1,2000,40.0,42.0,0.0
+Restricted control,N1,2000,42.0,44.0,0.0
+Restricted control,N1,2000,44.0,46.0,0.0
+Restricted control,N1,2000,46.0,48.0,0.0
+Restricted control,N1,2000,48.0,50.0,0.0
+Restricted control,N1,2000,50.0,52.0,0.0
+Restricted control,N1,2000,52.0,54.0,0.0
+Restricted control,N1,2000,54.0,56.0,0.0
+Restricted control,N1,2000,56.0,58.0,0.0
+Restricted control,N1,2000,58.0,60.0,0.0
+Restricted control,N1,2000,60.0,62.0,0.0
+Restricted control,N1,2000,62.0,64.0,0.0
+Restricted control,N1,2000,64.0,66.0,0.0
+Restricted control,N1,2000,66.0,68.0,0.0
+Restricted control,N1,2000,68.0,70.0,0.0
+Restricted control,N1,2000,70.0,72.0,0.0
+Restricted control,N1,2000,72.0,74.0,0.0
+Restricted control,N1,2000,74.0,76.0,0.0
+Restricted control,N1,2000,76.0,78.0,0.0
+Restricted control,N1,2000,78.0,80.0,0.0
+Restricted control,N1,2000,80.0,82.0,0.0
+Restricted control,N1,2000,82.0,84.0,0.0
+Restricted control,N1,2000,84.0,86.0,0.0
+Restricted control,N1,2000,86.0,88.0,0.0
+Restricted control,N1,2000,88.0,90.0,0.0
+Restricted control,N1,2000,90.0,92.0,0.0
+Restricted control,N1,2000,92.0,94.0,0.0
+Restricted control,N1,2000,94.0,96.0,0.0
+Restricted control,N1,2000,96.0,98.0,0.0
+Restricted control,N1,2000,98.0,100.0,0.0
+Restricted control,N1,2000,100.0,102.0,0.0
+Restricted control,N1,2000,102.0,104.0,0.0
+Restricted control,N1,2000,104.0,106.0,0.0
+Restricted control,N1,2000,106.0,108.0,0.0
+Restricted control,N1,2000,108.0,110.0,0.0
+Restricted control,N1,2000,110.0,112.0,0.0
+Restricted control,N1,2000,112.0,114.0,0.0
+Restricted control,N1,2000,114.0,116.0,0.0
+Restricted control,N1,2000,116.0,118.0,0.0
+Restricted control,N1,2000,118.0,120.0,0.0
+Restricted control,N1,2000,120.0,122.0,0.0
+Restricted control,N1,2000,122.0,124.0,0.0
+Restricted control,N1,2000,124.0,126.0,0.0
+Restricted control,N1,2000,126.0,128.0,0.0
+Restricted control,N1,2000,128.0,130.0,0.0
+Restricted control,N1,2000,130.0,132.0,0.0
+Restricted control,N1,2000,132.0,134.0,0.0
+Restricted control,N1,2000,134.0,136.0,0.0
+Restricted control,N1,2000,136.0,138.0,0.0
+Restricted control,N1,2000,138.0,140.0,0.0
+Restricted control,N1,2000,140.0,142.0,0.0
+Restricted control,N1,2000,142.0,144.0,0.0
+Restricted control,N1,2000,144.0,146.0,0.0
+Restricted control,N1,2000,146.0,148.0,0.0
+Restricted control,N1,2000,148.0,150.0,0.0
+Restricted control,N1,2000,150.0,152.0,0.0
+Restricted control,N1,2000,152.0,154.0,0.0
+Restricted control,N1,2000,154.0,156.0,0.0
+Restricted control,N1,2000,156.0,158.0,0.0
+Restricted control,N1,2000,158.0,160.0,0.0
+Restricted control,N1,2000,160.0,162.0,0.0
+Restricted control,N1,2000,162.0,164.0,0.0
+Restricted control,N1,2000,164.0,166.0,0.0
+Restricted control,N1,2000,166.0,168.0,0.0
+Restricted control,N1,2000,168.0,170.0,0.0
+Restricted control,N1,2000,170.0,172.0,0.0
+Restricted control,N1,2000,172.0,174.0,0.0
+Restricted control,N1,2000,174.0,176.0,0.0
+Restricted control,N1,2000,176.0,178.0,0.0
+Restricted control,N1,2000,178.0,180.0,0.0
+Restricted control,N1,2000,180.0,182.0,0.0
+Restricted control,N1,2000,182.0,184.0,0.0
+Restricted control,N1,2000,184.0,186.0,0.0
+Restricted control,N1,2000,186.0,188.0,0.0
+Restricted control,N1,2000,188.0,190.0,0.0
+Restricted control,N1,2000,190.0,192.0,0.0
+Restricted control,N1,2000,192.0,194.0,0.0
+Restricted control,N1,2000,194.0,196.0,0.0
+Restricted control,N1,2000,196.0,198.0,0.0
+Restricted control,N1,2000,198.0,200.0,0.0
+Restricted control,N1,2000,200.0,202.0,0.0
+Restricted control,N1,2000,202.0,204.0,0.0
+Restricted control,N1,2000,204.0,206.0,0.0
+Restricted control,N1,2000,206.0,208.0,0.0
+Restricted control,N1,2000,208.0,210.0,0.0
+Restricted control,N1,2000,210.0,212.0,0.0
+Restricted control,N1,2000,212.0,214.0,0.0
+Restricted control,N1,2000,214.0,216.0,0.0
+Restricted control,N1,2000,216.0,218.0,0.0
+Restricted control,N1,2000,218.0,220.0,0.0
+Restricted control,N1,2000,220.0,222.0,0.0
+Restricted control,N1,2000,222.0,224.0,0.0
+Restricted control,N1,2000,224.0,226.0,0.0
+Restricted control,N1,2000,226.0,228.0,0.0
+Restricted control,N1,2000,228.0,230.0,0.0
+Restricted control,N1,2000,230.0,232.0,0.0
+Restricted control,N1,2000,232.0,234.0,0.0
+Restricted control,N1,2000,234.0,236.0,0.0
+Restricted control,N1,2000,236.0,238.0,0.0
+Restricted control,N1,2000,238.0,240.0,0.0
+Restricted control,N1,2000,240.0,242.0,0.0
+Restricted control,N1,2000,242.0,244.0,0.0
+Restricted control,N1,2000,244.0,246.0,0.0
+Restricted control,N1,2000,246.0,248.0,0.0
+Restricted control,N1,2000,248.0,250.0,0.0
+Restricted control,N1,2000,250.0,252.0,0.0
+Restricted control,N1,2000,252.0,254.0,0.0
+Restricted control,N1,2000,254.0,256.0,0.0
+Restricted control,N1,2000,256.0,258.0,0.0
+Restricted control,N1,2000,258.0,260.0,0.0
+Restricted control,N1,2000,260.0,262.0,0.0
+Restricted control,N1,2000,262.0,264.0,0.0
+Restricted control,N1,2000,264.0,266.0,0.0
+Restricted control,N1,2000,266.0,268.0,0.0
+Restricted control,N1,2000,268.0,270.0,0.0
+Restricted control,N1,2000,270.0,272.0,0.0
+Restricted control,N1,2000,272.0,274.0,0.0
+Restricted control,N1,2000,274.0,276.0,0.0
+Restricted control,N1,2000,276.0,278.0,0.0
+Restricted control,N1,2000,278.0,280.0,0.0
+Restricted control,N1,2000,280.0,282.0,0.0
+Restricted control,N1,2000,282.0,284.0,0.0
+Flat pre-K,N1,2000,0.0,2.0,0.0
+Flat pre-K,N1,2000,2.0,4.0,0.0
+Flat pre-K,N1,2000,4.0,6.0,0.0
+Flat pre-K,N1,2000,6.0,8.0,0.0
+Flat pre-K,N1,2000,8.0,10.0,0.0
+Flat pre-K,N1,2000,10.0,12.0,0.0
+Flat pre-K,N1,2000,12.0,14.0,0.0
+Flat pre-K,N1,2000,14.0,16.0,0.0
+Flat pre-K,N1,2000,16.0,18.0,0.0
+Flat pre-K,N1,2000,18.0,20.0,0.0
+Flat pre-K,N1,2000,20.0,22.0,4.913260559837046
+Flat pre-K,N1,2000,22.0,24.0,4.364541823506959
+Flat pre-K,N1,2000,24.0,26.0,3.348833839455697
+Flat pre-K,N1,2000,26.0,28.0,2.5512473633182893
+Flat pre-K,N1,2000,28.0,30.0,1.7110967032756417
+Flat pre-K,N1,2000,30.0,32.0,0.8482977815332831
+Flat pre-K,N1,2000,32.0,34.0,0.163650582744868
+Flat pre-K,N1,2000,34.0,36.0,2.474066575430811e-05
+Flat pre-K,N1,2000,36.0,38.0,0.0
+Flat pre-K,N1,2000,38.0,40.0,0.0
+Flat pre-K,N1,2000,40.0,42.0,0.0
+Flat pre-K,N1,2000,42.0,44.0,0.0
+Flat pre-K,N1,2000,44.0,46.0,0.0
+Flat pre-K,N1,2000,46.0,48.0,0.0
+Flat pre-K,N1,2000,48.0,50.0,0.0
+Flat pre-K,N1,2000,50.0,52.0,0.0
+Flat pre-K,N1,2000,52.0,54.0,0.0
+Flat pre-K,N1,2000,54.0,56.0,0.0
+Flat pre-K,N1,2000,56.0,58.0,0.0
+Flat pre-K,N1,2000,58.0,60.0,0.0
+Flat pre-K,N1,2000,60.0,62.0,0.0
+Flat pre-K,N1,2000,62.0,64.0,0.0
+Flat pre-K,N1,2000,64.0,66.0,0.0
+Flat pre-K,N1,2000,66.0,68.0,0.0
+Flat pre-K,N1,2000,68.0,70.0,0.0
+Flat pre-K,N1,2000,70.0,72.0,0.0
+Flat pre-K,N1,2000,72.0,74.0,0.0
+Flat pre-K,N1,2000,74.0,76.0,0.0
+Flat pre-K,N1,2000,76.0,78.0,0.0
+Flat pre-K,N1,2000,78.0,80.0,0.0
+Flat pre-K,N1,2000,80.0,82.0,0.0
+Flat pre-K,N1,2000,82.0,84.0,0.0
+Flat pre-K,N1,2000,84.0,86.0,0.0
+Flat pre-K,N1,2000,86.0,88.0,0.0
+Flat pre-K,N1,2000,88.0,90.0,0.0
+Flat pre-K,N1,2000,90.0,92.0,0.0
+Flat pre-K,N1,2000,92.0,94.0,0.0
+Flat pre-K,N1,2000,94.0,96.0,0.0
+Flat pre-K,N1,2000,96.0,98.0,0.0
+Flat pre-K,N1,2000,98.0,100.0,0.0
+Flat pre-K,N1,2000,100.0,102.0,0.0
+Flat pre-K,N1,2000,102.0,104.0,0.0
+Flat pre-K,N1,2000,104.0,106.0,0.0
+Flat pre-K,N1,2000,106.0,108.0,0.0
+Flat pre-K,N1,2000,108.0,110.0,0.0
+Flat pre-K,N1,2000,110.0,112.0,0.0
+Flat pre-K,N1,2000,112.0,114.0,0.0
+Flat pre-K,N1,2000,114.0,116.0,0.0
+Flat pre-K,N1,2000,116.0,118.0,0.0
+Flat pre-K,N1,2000,118.0,120.0,0.0
+Flat pre-K,N1,2000,120.0,122.0,0.0
+Flat pre-K,N1,2000,122.0,124.0,0.0
+Flat pre-K,N1,2000,124.0,126.0,0.0
+Flat pre-K,N1,2000,126.0,128.0,0.0
+Flat pre-K,N1,2000,128.0,130.0,0.0
+Flat pre-K,N1,2000,130.0,132.0,0.0
+Flat pre-K,N1,2000,132.0,134.0,0.0
+Flat pre-K,N1,2000,134.0,136.0,0.0
+Flat pre-K,N1,2000,136.0,138.0,0.0
+Flat pre-K,N1,2000,138.0,140.0,0.0
+Flat pre-K,N1,2000,140.0,142.0,0.0
+Flat pre-K,N1,2000,142.0,144.0,0.0
+Flat pre-K,N1,2000,144.0,146.0,0.0
+Flat pre-K,N1,2000,146.0,148.0,0.0
+Flat pre-K,N1,2000,148.0,150.0,0.0
+Flat pre-K,N1,2000,150.0,152.0,0.0
+Flat pre-K,N1,2000,152.0,154.0,0.0
+Flat pre-K,N1,2000,154.0,156.0,0.0
+Flat pre-K,N1,2000,156.0,158.0,0.0
+Flat pre-K,N1,2000,158.0,160.0,0.0
+Flat pre-K,N1,2000,160.0,162.0,0.0
+Flat pre-K,N1,2000,162.0,164.0,0.0
+Flat pre-K,N1,2000,164.0,166.0,0.0
+Flat pre-K,N1,2000,166.0,168.0,0.0
+Flat pre-K,N1,2000,168.0,170.0,0.0
+Flat pre-K,N1,2000,170.0,172.0,0.0
+Flat pre-K,N1,2000,172.0,174.0,0.0
+Flat pre-K,N1,2000,174.0,176.0,0.0
+Flat pre-K,N1,2000,176.0,178.0,0.0
+Flat pre-K,N1,2000,178.0,180.0,0.0
+Flat pre-K,N1,2000,180.0,182.0,0.0
+Flat pre-K,N1,2000,182.0,184.0,0.0
+Flat pre-K,N1,2000,184.0,186.0,0.0
+Flat pre-K,N1,2000,186.0,188.0,0.0
+Flat pre-K,N1,2000,188.0,190.0,0.0
+Flat pre-K,N1,2000,190.0,192.0,0.0
+Flat pre-K,N1,2000,192.0,194.0,0.0
+Flat pre-K,N1,2000,194.0,196.0,0.0
+Flat pre-K,N1,2000,196.0,198.0,0.0
+Flat pre-K,N1,2000,198.0,200.0,0.0
+Flat pre-K,N1,2000,200.0,202.0,0.0
+Flat pre-K,N1,2000,202.0,204.0,0.0
+Flat pre-K,N1,2000,204.0,206.0,0.0
+Flat pre-K,N1,2000,206.0,208.0,0.0
+Flat pre-K,N1,2000,208.0,210.0,0.0
+Flat pre-K,N1,2000,210.0,212.0,0.0
+Flat pre-K,N1,2000,212.0,214.0,0.0
+Flat pre-K,N1,2000,214.0,216.0,0.0
+Flat pre-K,N1,2000,216.0,218.0,0.0
+Flat pre-K,N1,2000,218.0,220.0,0.0
+Flat pre-K,N1,2000,220.0,222.0,0.0
+Flat pre-K,N1,2000,222.0,224.0,0.0
+Flat pre-K,N1,2000,224.0,226.0,0.0
+Flat pre-K,N1,2000,226.0,228.0,0.0
+Flat pre-K,N1,2000,228.0,230.0,0.0
+Flat pre-K,N1,2000,230.0,232.0,0.0
+Flat pre-K,N1,2000,232.0,234.0,0.0
+Flat pre-K,N1,2000,234.0,236.0,0.0
+Flat pre-K,N1,2000,236.0,238.0,0.0
+Flat pre-K,N1,2000,238.0,240.0,0.0
+Flat pre-K,N1,2000,240.0,242.0,0.0
+Flat pre-K,N1,2000,242.0,244.0,0.0
+Flat pre-K,N1,2000,244.0,246.0,0.0
+Flat pre-K,N1,2000,246.0,248.0,0.0
+Flat pre-K,N1,2000,248.0,250.0,0.0
+Flat pre-K,N1,2000,250.0,252.0,0.0
+Flat pre-K,N1,2000,252.0,254.0,0.0
+Flat pre-K,N1,2000,254.0,256.0,0.0
+Flat pre-K,N1,2000,256.0,258.0,0.0
+Flat pre-K,N1,2000,258.0,260.0,0.0
+Flat pre-K,N1,2000,260.0,262.0,0.0
+Flat pre-K,N1,2000,262.0,264.0,0.0
+Flat pre-K,N1,2000,264.0,266.0,0.0
+Flat pre-K,N1,2000,266.0,268.0,0.0
+Flat pre-K,N1,2000,268.0,270.0,0.0
+Flat pre-K,N1,2000,270.0,272.0,0.0
+Flat pre-K,N1,2000,272.0,274.0,0.0
+Flat pre-K,N1,2000,274.0,276.0,0.0
+Flat pre-K,N1,2000,276.0,278.0,0.0
+Flat pre-K,N1,2000,278.0,280.0,0.0
+Flat pre-K,N1,2000,280.0,282.0,0.0
+Flat pre-K,N1,2000,282.0,284.0,0.0
+Double injection 1 mm,N1,6000,0.0,2.0,0.0
+Double injection 1 mm,N1,6000,2.0,4.0,0.0
+Double injection 1 mm,N1,6000,4.0,6.0,0.0
+Double injection 1 mm,N1,6000,6.0,8.0,0.0
+Double injection 1 mm,N1,6000,8.0,10.0,0.0
+Double injection 1 mm,N1,6000,10.0,12.0,0.0
+Double injection 1 mm,N1,6000,12.0,14.0,0.0
+Double injection 1 mm,N1,6000,14.0,16.0,0.0
+Double injection 1 mm,N1,6000,16.0,18.0,0.0
+Double injection 1 mm,N1,6000,18.0,20.0,0.0
+Double injection 1 mm,N1,6000,20.0,22.0,2.6398367028731986
+Double injection 1 mm,N1,6000,22.0,24.0,2.403064522355918
+Double injection 1 mm,N1,6000,24.0,26.0,2.081811609901993
+Double injection 1 mm,N1,6000,26.0,28.0,1.8688105491169082
+Double injection 1 mm,N1,6000,28.0,30.0,1.6281862497081558
+Double injection 1 mm,N1,6000,30.0,32.0,1.423563214645121
+Double injection 1 mm,N1,6000,32.0,34.0,1.2133750955539586
+Double injection 1 mm,N1,6000,34.0,36.0,1.1599502854110106
+Double injection 1 mm,N1,6000,36.0,38.0,0.9745768254259559
+Double injection 1 mm,N1,6000,38.0,40.0,0.8003157407444945
+Double injection 1 mm,N1,6000,40.0,42.0,0.7369802167494157
+Double injection 1 mm,N1,6000,42.0,44.0,0.6703976149552986
+Double injection 1 mm,N1,6000,44.0,46.0,0.5422778771309069
+Double injection 1 mm,N1,6000,46.0,48.0,0.4778137285011681
+Double injection 1 mm,N1,6000,48.0,50.0,0.45367295679027464
+Double injection 1 mm,N1,6000,50.0,52.0,0.3848890820163433
+Double injection 1 mm,N1,6000,52.0,54.0,0.32856482446288027
+Double injection 1 mm,N1,6000,54.0,56.0,0.27258765857893863
+Double injection 1 mm,N1,6000,56.0,58.0,0.23315308890335018
+Double injection 1 mm,N1,6000,58.0,60.0,0.1953415345045073
+Double injection 1 mm,N1,6000,60.0,62.0,0.19754604883543792
+Double injection 1 mm,N1,6000,62.0,64.0,0.1347561137743618
+Double injection 1 mm,N1,6000,64.0,66.0,0.1259601800961434
+Double injection 1 mm,N1,6000,66.0,68.0,0.09778859618764457
+Double injection 1 mm,N1,6000,68.0,70.0,0.08891129129276365
+Double injection 1 mm,N1,6000,70.0,72.0,0.0647942664057446
+Double injection 1 mm,N1,6000,72.0,74.0,0.054983604663775054
+Double injection 1 mm,N1,6000,74.0,76.0,0.04518982100014313
+Double injection 1 mm,N1,6000,76.0,78.0,0.037931130350060016
+Double injection 1 mm,N1,6000,78.0,80.0,0.04297025546510014
+Double injection 1 mm,N1,6000,80.0,82.0,0.04358705957680087
+Double injection 1 mm,N1,6000,82.0,84.0,0.05726632793837538
+Double injection 1 mm,N1,6000,84.0,86.0,0.07099933618239973
+Double injection 1 mm,N1,6000,86.0,88.0,0.08486570896693735
+Double injection 1 mm,N1,6000,88.0,90.0,0.0921580345370181
+Double injection 1 mm,N1,6000,90.0,92.0,0.11981289373002113
+Double injection 1 mm,N1,6000,92.0,94.0,0.14722337965017473
+Double injection 1 mm,N1,6000,94.0,96.0,0.19677256947613486
+Double injection 1 mm,N1,6000,96.0,98.0,0.28926346373606293
+Double injection 1 mm,N1,6000,98.0,100.0,0.36215446123337713
+Double injection 1 mm,N1,6000,100.0,102.0,0.36004133482510525
+Double injection 1 mm,N1,6000,102.0,104.0,0.3880497828075171
+Double injection 1 mm,N1,6000,104.0,106.0,0.4017963117849739
+Double injection 1 mm,N1,6000,106.0,108.0,0.45758503270240425
+Double injection 1 mm,N1,6000,108.0,110.0,0.5414198204731733
+Double injection 1 mm,N1,6000,110.0,112.0,0.5796281355101165
+Double injection 1 mm,N1,6000,112.0,114.0,0.5438658941446199
+Double injection 1 mm,N1,6000,114.0,116.0,0.6285701993495287
+Double injection 1 mm,N1,6000,116.0,118.0,0.6906489164549363
+Double injection 1 mm,N1,6000,118.0,120.0,0.7788400091782961
+Double injection 1 mm,N1,6000,120.0,122.0,0.895635826387501
+Double injection 1 mm,N1,6000,122.0,124.0,1.0407981539233475
+Double injection 1 mm,N1,6000,124.0,126.0,1.097934389663493
+Double injection 1 mm,N1,6000,126.0,128.0,1.2303273768054552
+Double injection 1 mm,N1,6000,128.0,130.0,1.217461903388383
+Double injection 1 mm,N1,6000,130.0,132.0,1.2371121017445574
+Double injection 1 mm,N1,6000,132.0,134.0,1.2745346845767145
+Double injection 1 mm,N1,6000,134.0,136.0,1.2218542703864372
+Double injection 1 mm,N1,6000,136.0,138.0,1.224918216643978
+Double injection 1 mm,N1,6000,138.0,140.0,1.1608975889753594
+Double injection 1 mm,N1,6000,140.0,142.0,0.9776897359010022
+Double injection 1 mm,N1,6000,142.0,144.0,0.7628766666037166
+Double injection 1 mm,N1,6000,144.0,146.0,0.5243662587190698
+Double injection 1 mm,N1,6000,146.0,148.0,0.22684398814728723
+Double injection 1 mm,N1,6000,148.0,150.0,0.02438311752311506
+Double injection 1 mm,N1,6000,150.0,152.0,2.7656177408630356e-05
+Double injection 1 mm,N1,6000,152.0,154.0,0.0
+Double injection 1 mm,N1,6000,154.0,156.0,0.0
+Double injection 1 mm,N1,6000,156.0,158.0,0.0
+Double injection 1 mm,N1,6000,158.0,160.0,0.0
+Double injection 1 mm,N1,6000,160.0,162.0,0.0
+Double injection 1 mm,N1,6000,162.0,164.0,0.0
+Double injection 1 mm,N1,6000,164.0,166.0,0.0
+Double injection 1 mm,N1,6000,166.0,168.0,0.0
+Double injection 1 mm,N1,6000,168.0,170.0,0.0
+Double injection 1 mm,N1,6000,170.0,172.0,0.0
+Double injection 1 mm,N1,6000,172.0,174.0,0.0
+Double injection 1 mm,N1,6000,174.0,176.0,0.0
+Double injection 1 mm,N1,6000,176.0,178.0,0.0
+Double injection 1 mm,N1,6000,178.0,180.0,0.0
+Double injection 1 mm,N1,6000,180.0,182.0,0.0
+Double injection 1 mm,N1,6000,182.0,184.0,0.0
+Double injection 1 mm,N1,6000,184.0,186.0,0.0
+Double injection 1 mm,N1,6000,186.0,188.0,0.0
+Double injection 1 mm,N1,6000,188.0,190.0,0.0
+Double injection 1 mm,N1,6000,190.0,192.0,0.0
+Double injection 1 mm,N1,6000,192.0,194.0,0.0
+Double injection 1 mm,N1,6000,194.0,196.0,0.0
+Double injection 1 mm,N1,6000,196.0,198.0,0.0
+Double injection 1 mm,N1,6000,198.0,200.0,0.0
+Double injection 1 mm,N1,6000,200.0,202.0,0.0
+Double injection 1 mm,N1,6000,202.0,204.0,0.0
+Double injection 1 mm,N1,6000,204.0,206.0,0.0
+Double injection 1 mm,N1,6000,206.0,208.0,0.0
+Double injection 1 mm,N1,6000,208.0,210.0,0.0
+Double injection 1 mm,N1,6000,210.0,212.0,0.0
+Double injection 1 mm,N1,6000,212.0,214.0,0.0
+Double injection 1 mm,N1,6000,214.0,216.0,0.0
+Double injection 1 mm,N1,6000,216.0,218.0,0.0
+Double injection 1 mm,N1,6000,218.0,220.0,0.0
+Double injection 1 mm,N1,6000,220.0,222.0,0.0
+Double injection 1 mm,N1,6000,222.0,224.0,0.0
+Double injection 1 mm,N1,6000,224.0,226.0,0.0
+Double injection 1 mm,N1,6000,226.0,228.0,0.0
+Double injection 1 mm,N1,6000,228.0,230.0,0.0
+Double injection 1 mm,N1,6000,230.0,232.0,0.0
+Double injection 1 mm,N1,6000,232.0,234.0,0.0
+Double injection 1 mm,N1,6000,234.0,236.0,0.0
+Double injection 1 mm,N1,6000,236.0,238.0,0.0
+Double injection 1 mm,N1,6000,238.0,240.0,0.0
+Double injection 1 mm,N1,6000,240.0,242.0,0.0
+Double injection 1 mm,N1,6000,242.0,244.0,0.0
+Double injection 1 mm,N1,6000,244.0,246.0,0.0
+Double injection 1 mm,N1,6000,246.0,248.0,0.0
+Double injection 1 mm,N1,6000,248.0,250.0,0.0
+Double injection 1 mm,N1,6000,250.0,252.0,0.0
+Double injection 1 mm,N1,6000,252.0,254.0,0.0
+Double injection 1 mm,N1,6000,254.0,256.0,0.0
+Double injection 1 mm,N1,6000,256.0,258.0,0.0
+Double injection 1 mm,N1,6000,258.0,260.0,0.0
+Double injection 1 mm,N1,6000,260.0,262.0,0.0
+Double injection 1 mm,N1,6000,262.0,264.0,0.0
+Double injection 1 mm,N1,6000,264.0,266.0,0.0
+Double injection 1 mm,N1,6000,266.0,268.0,0.0
+Double injection 1 mm,N1,6000,268.0,270.0,0.0
+Double injection 1 mm,N1,6000,270.0,272.0,0.0
+Double injection 1 mm,N1,6000,272.0,274.0,0.0
+Double injection 1 mm,N1,6000,274.0,276.0,0.0
+Double injection 1 mm,N1,6000,276.0,278.0,0.0
+Double injection 1 mm,N1,6000,278.0,280.0,0.0
+Double injection 1 mm,N1,6000,280.0,282.0,0.0
+Double injection 1 mm,N1,6000,282.0,284.0,0.0
+Double injection 1 mm,N2,6000,0.0,2.0,0.0
+Double injection 1 mm,N2,6000,2.0,4.0,0.0
+Double injection 1 mm,N2,6000,4.0,6.0,0.0
+Double injection 1 mm,N2,6000,6.0,8.0,0.0
+Double injection 1 mm,N2,6000,8.0,10.0,0.0
+Double injection 1 mm,N2,6000,10.0,12.0,0.0
+Double injection 1 mm,N2,6000,12.0,14.0,0.0
+Double injection 1 mm,N2,6000,14.0,16.0,0.0
+Double injection 1 mm,N2,6000,16.0,18.0,0.0
+Double injection 1 mm,N2,6000,18.0,20.0,0.0
+Double injection 1 mm,N2,6000,20.0,22.0,0.04788349801266445
+Double injection 1 mm,N2,6000,22.0,24.0,0.06105680040553815
+Double injection 1 mm,N2,6000,24.0,26.0,0.07389974488232173
+Double injection 1 mm,N2,6000,26.0,28.0,0.09944577256521309
+Double injection 1 mm,N2,6000,28.0,30.0,0.1364484268801417
+Double injection 1 mm,N2,6000,30.0,32.0,0.1986084116745067
+Double injection 1 mm,N2,6000,32.0,34.0,0.3598608754739093
+Double injection 1 mm,N2,6000,34.0,36.0,0.9297754053453391
+Double injection 1 mm,N2,6000,36.0,38.0,1.5896868854108335
+Double injection 1 mm,N2,6000,38.0,40.0,1.9733244361440647
+Double injection 1 mm,N2,6000,40.0,42.0,2.1869921403155823
+Double injection 1 mm,N2,6000,42.0,44.0,2.1798712153027466
+Double injection 1 mm,N2,6000,44.0,46.0,2.194282175934715
+Double injection 1 mm,N2,6000,46.0,48.0,1.7369451266176252
+Double injection 1 mm,N2,6000,48.0,50.0,0.9065629710071708
+Double injection 1 mm,N2,6000,50.0,52.0,0.406360848982505
+Double injection 1 mm,N2,6000,52.0,54.0,0.15008147346307688
+Double injection 1 mm,N2,6000,54.0,56.0,0.05119240359242738
+Double injection 1 mm,N2,6000,56.0,58.0,0.01389647407626704
+Double injection 1 mm,N2,6000,58.0,60.0,0.0021009442682178303
+Double injection 1 mm,N2,6000,60.0,62.0,4.9761735695597054e-05
+Double injection 1 mm,N2,6000,62.0,64.0,0.0
+Double injection 1 mm,N2,6000,64.0,66.0,0.0
+Double injection 1 mm,N2,6000,66.0,68.0,0.0
+Double injection 1 mm,N2,6000,68.0,70.0,0.0
+Double injection 1 mm,N2,6000,70.0,72.0,0.0
+Double injection 1 mm,N2,6000,72.0,74.0,0.0
+Double injection 1 mm,N2,6000,74.0,76.0,0.0
+Double injection 1 mm,N2,6000,76.0,78.0,0.0
+Double injection 1 mm,N2,6000,78.0,80.0,0.0
+Double injection 1 mm,N2,6000,80.0,82.0,0.0
+Double injection 1 mm,N2,6000,82.0,84.0,0.0
+Double injection 1 mm,N2,6000,84.0,86.0,0.0
+Double injection 1 mm,N2,6000,86.0,88.0,0.0
+Double injection 1 mm,N2,6000,88.0,90.0,0.0
+Double injection 1 mm,N2,6000,90.0,92.0,0.0
+Double injection 1 mm,N2,6000,92.0,94.0,0.0
+Double injection 1 mm,N2,6000,94.0,96.0,0.0
+Double injection 1 mm,N2,6000,96.0,98.0,0.0
+Double injection 1 mm,N2,6000,98.0,100.0,0.0
+Double injection 1 mm,N2,6000,100.0,102.0,0.0
+Double injection 1 mm,N2,6000,102.0,104.0,0.0
+Double injection 1 mm,N2,6000,104.0,106.0,0.0
+Double injection 1 mm,N2,6000,106.0,108.0,0.0
+Double injection 1 mm,N2,6000,108.0,110.0,0.0
+Double injection 1 mm,N2,6000,110.0,112.0,0.0
+Double injection 1 mm,N2,6000,112.0,114.0,0.0
+Double injection 1 mm,N2,6000,114.0,116.0,0.0
+Double injection 1 mm,N2,6000,116.0,118.0,0.0
+Double injection 1 mm,N2,6000,118.0,120.0,0.0
+Double injection 1 mm,N2,6000,120.0,122.0,0.0
+Double injection 1 mm,N2,6000,122.0,124.0,0.0
+Double injection 1 mm,N2,6000,124.0,126.0,0.0
+Double injection 1 mm,N2,6000,126.0,128.0,0.0
+Double injection 1 mm,N2,6000,128.0,130.0,0.0
+Double injection 1 mm,N2,6000,130.0,132.0,0.0
+Double injection 1 mm,N2,6000,132.0,134.0,0.0
+Double injection 1 mm,N2,6000,134.0,136.0,0.0
+Double injection 1 mm,N2,6000,136.0,138.0,0.0
+Double injection 1 mm,N2,6000,138.0,140.0,0.0
+Double injection 1 mm,N2,6000,140.0,142.0,0.0
+Double injection 1 mm,N2,6000,142.0,144.0,0.0
+Double injection 1 mm,N2,6000,144.0,146.0,0.0
+Double injection 1 mm,N2,6000,146.0,148.0,0.0
+Double injection 1 mm,N2,6000,148.0,150.0,0.0
+Double injection 1 mm,N2,6000,150.0,152.0,0.0
+Double injection 1 mm,N2,6000,152.0,154.0,0.0
+Double injection 1 mm,N2,6000,154.0,156.0,0.0
+Double injection 1 mm,N2,6000,156.0,158.0,0.0
+Double injection 1 mm,N2,6000,158.0,160.0,0.0
+Double injection 1 mm,N2,6000,160.0,162.0,0.0
+Double injection 1 mm,N2,6000,162.0,164.0,0.0
+Double injection 1 mm,N2,6000,164.0,166.0,0.0
+Double injection 1 mm,N2,6000,166.0,168.0,0.0
+Double injection 1 mm,N2,6000,168.0,170.0,0.0
+Double injection 1 mm,N2,6000,170.0,172.0,0.0
+Double injection 1 mm,N2,6000,172.0,174.0,0.0
+Double injection 1 mm,N2,6000,174.0,176.0,0.0
+Double injection 1 mm,N2,6000,176.0,178.0,0.0
+Double injection 1 mm,N2,6000,178.0,180.0,0.0
+Double injection 1 mm,N2,6000,180.0,182.0,0.0
+Double injection 1 mm,N2,6000,182.0,184.0,0.0
+Double injection 1 mm,N2,6000,184.0,186.0,0.0
+Double injection 1 mm,N2,6000,186.0,188.0,0.0
+Double injection 1 mm,N2,6000,188.0,190.0,0.0
+Double injection 1 mm,N2,6000,190.0,192.0,0.0
+Double injection 1 mm,N2,6000,192.0,194.0,0.0
+Double injection 1 mm,N2,6000,194.0,196.0,0.0
+Double injection 1 mm,N2,6000,196.0,198.0,0.0
+Double injection 1 mm,N2,6000,198.0,200.0,0.0
+Double injection 1 mm,N2,6000,200.0,202.0,0.0
+Double injection 1 mm,N2,6000,202.0,204.0,0.0
+Double injection 1 mm,N2,6000,204.0,206.0,0.0
+Double injection 1 mm,N2,6000,206.0,208.0,0.0
+Double injection 1 mm,N2,6000,208.0,210.0,0.0
+Double injection 1 mm,N2,6000,210.0,212.0,0.0
+Double injection 1 mm,N2,6000,212.0,214.0,0.0
+Double injection 1 mm,N2,6000,214.0,216.0,0.0
+Double injection 1 mm,N2,6000,216.0,218.0,0.0
+Double injection 1 mm,N2,6000,218.0,220.0,0.0
+Double injection 1 mm,N2,6000,220.0,222.0,0.0
+Double injection 1 mm,N2,6000,222.0,224.0,0.0
+Double injection 1 mm,N2,6000,224.0,226.0,0.0
+Double injection 1 mm,N2,6000,226.0,228.0,0.0
+Double injection 1 mm,N2,6000,228.0,230.0,0.0
+Double injection 1 mm,N2,6000,230.0,232.0,0.0
+Double injection 1 mm,N2,6000,232.0,234.0,0.0
+Double injection 1 mm,N2,6000,234.0,236.0,0.0
+Double injection 1 mm,N2,6000,236.0,238.0,0.0
+Double injection 1 mm,N2,6000,238.0,240.0,0.0
+Double injection 1 mm,N2,6000,240.0,242.0,0.0
+Double injection 1 mm,N2,6000,242.0,244.0,0.0
+Double injection 1 mm,N2,6000,244.0,246.0,0.0
+Double injection 1 mm,N2,6000,246.0,248.0,0.0
+Double injection 1 mm,N2,6000,248.0,250.0,0.0
+Double injection 1 mm,N2,6000,250.0,252.0,0.0
+Double injection 1 mm,N2,6000,252.0,254.0,0.0
+Double injection 1 mm,N2,6000,254.0,256.0,0.0
+Double injection 1 mm,N2,6000,256.0,258.0,0.0
+Double injection 1 mm,N2,6000,258.0,260.0,0.0
+Double injection 1 mm,N2,6000,260.0,262.0,0.0
+Double injection 1 mm,N2,6000,262.0,264.0,0.0
+Double injection 1 mm,N2,6000,264.0,266.0,0.0
+Double injection 1 mm,N2,6000,266.0,268.0,0.0
+Double injection 1 mm,N2,6000,268.0,270.0,0.0
+Double injection 1 mm,N2,6000,270.0,272.0,0.0
+Double injection 1 mm,N2,6000,272.0,274.0,0.0
+Double injection 1 mm,N2,6000,274.0,276.0,0.0
+Double injection 1 mm,N2,6000,276.0,278.0,0.0
+Double injection 1 mm,N2,6000,278.0,280.0,0.0
+Double injection 1 mm,N2,6000,280.0,282.0,0.0
+Double injection 1 mm,N2,6000,282.0,284.0,0.0
+Restricted control,N1,6000,0.0,2.0,0.0
+Restricted control,N1,6000,2.0,4.0,0.0
+Restricted control,N1,6000,4.0,6.0,0.0
+Restricted control,N1,6000,6.0,8.0,0.0
+Restricted control,N1,6000,8.0,10.0,0.0
+Restricted control,N1,6000,10.0,12.0,0.0
+Restricted control,N1,6000,12.0,14.0,0.0
+Restricted control,N1,6000,14.0,16.0,0.0
+Restricted control,N1,6000,16.0,18.0,0.0
+Restricted control,N1,6000,18.0,20.0,0.0
+Restricted control,N1,6000,20.0,22.0,2.622440296256285
+Restricted control,N1,6000,22.0,24.0,2.3964818382708937
+Restricted control,N1,6000,24.0,26.0,2.118153645005094
+Restricted control,N1,6000,26.0,28.0,1.8744213948765438
+Restricted control,N1,6000,28.0,30.0,1.6336849991085476
+Restricted control,N1,6000,30.0,32.0,1.4165862375550677
+Restricted control,N1,6000,32.0,34.0,1.3578938870544484
+Restricted control,N1,6000,34.0,36.0,1.1269880772137846
+Restricted control,N1,6000,36.0,38.0,1.0066136486946977
+Restricted control,N1,6000,38.0,40.0,0.8635324476429869
+Restricted control,N1,6000,40.0,42.0,0.7477951219867549
+Restricted control,N1,6000,42.0,44.0,0.6572751730068802
+Restricted control,N1,6000,44.0,46.0,0.5806945333934301
+Restricted control,N1,6000,46.0,48.0,0.5144881684590779
+Restricted control,N1,6000,48.0,50.0,0.41596609450729716
+Restricted control,N1,6000,50.0,52.0,0.4097992030165756
+Restricted control,N1,6000,52.0,54.0,0.33983724997101916
+Restricted control,N1,6000,54.0,56.0,0.2588443226527275
+Restricted control,N1,6000,56.0,58.0,0.24612314353825582
+Restricted control,N1,6000,58.0,60.0,0.20336158510126623
+Restricted control,N1,6000,60.0,62.0,0.16585475749230838
+Restricted control,N1,6000,62.0,64.0,0.14707790440798973
+Restricted control,N1,6000,64.0,66.0,0.12211108479637289
+Restricted control,N1,6000,66.0,68.0,0.11190303601307505
+Restricted control,N1,6000,68.0,70.0,0.07232410559076285
+Restricted control,N1,6000,70.0,72.0,0.056272804124301246
+Restricted control,N1,6000,72.0,74.0,0.05386572746284557
+Restricted control,N1,6000,74.0,76.0,0.05661175023763221
+Restricted control,N1,6000,76.0,78.0,0.04995175124764373
+Restricted control,N1,6000,78.0,80.0,0.04115982634669635
+Restricted control,N1,6000,80.0,82.0,0.036252365595402125
+Restricted control,N1,6000,82.0,84.0,0.04991817246808594
+Restricted control,N1,6000,84.0,86.0,0.05185368148496039
+Restricted control,N1,6000,86.0,88.0,0.08986989357464736
+Restricted control,N1,6000,88.0,90.0,0.09109555385894552
+Restricted control,N1,6000,90.0,92.0,0.10693217562475255
+Restricted control,N1,6000,92.0,94.0,0.11528073921570936
+Restricted control,N1,6000,94.0,96.0,0.1606364400941871
+Restricted control,N1,6000,96.0,98.0,0.20288547812663182
+Restricted control,N1,6000,98.0,100.0,0.29217973259784813
+Restricted control,N1,6000,100.0,102.0,0.32103463289086775
+Restricted control,N1,6000,102.0,104.0,0.28876620922686413
+Restricted control,N1,6000,104.0,106.0,0.30963813157987374
+Restricted control,N1,6000,106.0,108.0,0.33716769167448035
+Restricted control,N1,6000,108.0,110.0,0.38889055797369565
+Restricted control,N1,6000,110.0,112.0,0.5515876527127723
+Restricted control,N1,6000,112.0,114.0,0.532773889245405
+Restricted control,N1,6000,114.0,116.0,0.5522652801016328
+Restricted control,N1,6000,116.0,118.0,0.5835156238742094
+Restricted control,N1,6000,118.0,120.0,0.7080789183101501
+Restricted control,N1,6000,120.0,122.0,0.8046452906360351
+Restricted control,N1,6000,122.0,124.0,0.9223687528216331
+Restricted control,N1,6000,124.0,126.0,1.0178966287484172
+Restricted control,N1,6000,126.0,128.0,1.1702657144478188
+Restricted control,N1,6000,128.0,130.0,1.2281500896229183
+Restricted control,N1,6000,130.0,132.0,1.3404276346029178
+Restricted control,N1,6000,132.0,134.0,1.3222156000160936
+Restricted control,N1,6000,134.0,136.0,1.345098031001342
+Restricted control,N1,6000,136.0,138.0,1.3065824502571317
+Restricted control,N1,6000,138.0,140.0,1.2973188447180704
+Restricted control,N1,6000,140.0,142.0,1.179734406128901
+Restricted control,N1,6000,142.0,144.0,0.9767093709402275
+Restricted control,N1,6000,144.0,146.0,0.7332872578004554
+Restricted control,N1,6000,146.0,148.0,0.4012831002658217
+Restricted control,N1,6000,148.0,150.0,0.13474874023145134
+Restricted control,N1,6000,150.0,152.0,0.0020259517734899646
+Restricted control,N1,6000,152.0,154.0,0.0
+Restricted control,N1,6000,154.0,156.0,0.0
+Restricted control,N1,6000,156.0,158.0,0.0
+Restricted control,N1,6000,158.0,160.0,0.0
+Restricted control,N1,6000,160.0,162.0,0.0
+Restricted control,N1,6000,162.0,164.0,0.0
+Restricted control,N1,6000,164.0,166.0,0.0
+Restricted control,N1,6000,166.0,168.0,0.0
+Restricted control,N1,6000,168.0,170.0,0.0
+Restricted control,N1,6000,170.0,172.0,0.0
+Restricted control,N1,6000,172.0,174.0,0.0
+Restricted control,N1,6000,174.0,176.0,0.0
+Restricted control,N1,6000,176.0,178.0,0.0
+Restricted control,N1,6000,178.0,180.0,0.0
+Restricted control,N1,6000,180.0,182.0,0.0
+Restricted control,N1,6000,182.0,184.0,0.0
+Restricted control,N1,6000,184.0,186.0,0.0
+Restricted control,N1,6000,186.0,188.0,0.0
+Restricted control,N1,6000,188.0,190.0,0.0
+Restricted control,N1,6000,190.0,192.0,0.0
+Restricted control,N1,6000,192.0,194.0,0.0
+Restricted control,N1,6000,194.0,196.0,0.0
+Restricted control,N1,6000,196.0,198.0,0.0
+Restricted control,N1,6000,198.0,200.0,0.0
+Restricted control,N1,6000,200.0,202.0,0.0
+Restricted control,N1,6000,202.0,204.0,0.0
+Restricted control,N1,6000,204.0,206.0,0.0
+Restricted control,N1,6000,206.0,208.0,0.0
+Restricted control,N1,6000,208.0,210.0,0.0
+Restricted control,N1,6000,210.0,212.0,0.0
+Restricted control,N1,6000,212.0,214.0,0.0
+Restricted control,N1,6000,214.0,216.0,0.0
+Restricted control,N1,6000,216.0,218.0,0.0
+Restricted control,N1,6000,218.0,220.0,0.0
+Restricted control,N1,6000,220.0,222.0,0.0
+Restricted control,N1,6000,222.0,224.0,0.0
+Restricted control,N1,6000,224.0,226.0,0.0
+Restricted control,N1,6000,226.0,228.0,0.0
+Restricted control,N1,6000,228.0,230.0,0.0
+Restricted control,N1,6000,230.0,232.0,0.0
+Restricted control,N1,6000,232.0,234.0,0.0
+Restricted control,N1,6000,234.0,236.0,0.0
+Restricted control,N1,6000,236.0,238.0,0.0
+Restricted control,N1,6000,238.0,240.0,0.0
+Restricted control,N1,6000,240.0,242.0,0.0
+Restricted control,N1,6000,242.0,244.0,0.0
+Restricted control,N1,6000,244.0,246.0,0.0
+Restricted control,N1,6000,246.0,248.0,0.0
+Restricted control,N1,6000,248.0,250.0,0.0
+Restricted control,N1,6000,250.0,252.0,0.0
+Restricted control,N1,6000,252.0,254.0,0.0
+Restricted control,N1,6000,254.0,256.0,0.0
+Restricted control,N1,6000,256.0,258.0,0.0
+Restricted control,N1,6000,258.0,260.0,0.0
+Restricted control,N1,6000,260.0,262.0,0.0
+Restricted control,N1,6000,262.0,264.0,0.0
+Restricted control,N1,6000,264.0,266.0,0.0
+Restricted control,N1,6000,266.0,268.0,0.0
+Restricted control,N1,6000,268.0,270.0,0.0
+Restricted control,N1,6000,270.0,272.0,0.0
+Restricted control,N1,6000,272.0,274.0,0.0
+Restricted control,N1,6000,274.0,276.0,0.0
+Restricted control,N1,6000,276.0,278.0,0.0
+Restricted control,N1,6000,278.0,280.0,0.0
+Restricted control,N1,6000,280.0,282.0,0.0
+Restricted control,N1,6000,282.0,284.0,0.0
+Flat pre-K,N1,6000,0.0,2.0,0.0
+Flat pre-K,N1,6000,2.0,4.0,0.0
+Flat pre-K,N1,6000,4.0,6.0,0.0
+Flat pre-K,N1,6000,6.0,8.0,0.0
+Flat pre-K,N1,6000,8.0,10.0,0.0
+Flat pre-K,N1,6000,10.0,12.0,0.0
+Flat pre-K,N1,6000,12.0,14.0,0.0
+Flat pre-K,N1,6000,14.0,16.0,0.0
+Flat pre-K,N1,6000,16.0,18.0,0.0
+Flat pre-K,N1,6000,18.0,20.0,0.0
+Flat pre-K,N1,6000,20.0,22.0,2.778509683315708
+Flat pre-K,N1,6000,22.0,24.0,2.671601747351692
+Flat pre-K,N1,6000,24.0,26.0,2.434904571747099
+Flat pre-K,N1,6000,26.0,28.0,2.393698831842883
+Flat pre-K,N1,6000,28.0,30.0,2.3668094262332655
+Flat pre-K,N1,6000,30.0,32.0,2.374873039503319
+Flat pre-K,N1,6000,32.0,34.0,2.2179743167364165
+Flat pre-K,N1,6000,34.0,36.0,2.148655253395752
+Flat pre-K,N1,6000,36.0,38.0,2.1299630693076743
+Flat pre-K,N1,6000,38.0,40.0,2.202854920171795
+Flat pre-K,N1,6000,40.0,42.0,2.1052261058154578
+Flat pre-K,N1,6000,42.0,44.0,2.0143214846566053
+Flat pre-K,N1,6000,44.0,46.0,2.1732136616817357
+Flat pre-K,N1,6000,46.0,48.0,2.098179380772592
+Flat pre-K,N1,6000,48.0,50.0,2.0899408233201697
+Flat pre-K,N1,6000,50.0,52.0,2.1655109713074623
+Flat pre-K,N1,6000,52.0,54.0,2.176983664554079
+Flat pre-K,N1,6000,54.0,56.0,2.047318052250027
+Flat pre-K,N1,6000,56.0,58.0,2.1046262092765033
+Flat pre-K,N1,6000,58.0,60.0,2.189868401757508
+Flat pre-K,N1,6000,60.0,62.0,2.18938983380383
+Flat pre-K,N1,6000,62.0,64.0,2.169538611184919
+Flat pre-K,N1,6000,64.0,66.0,2.160200837878925
+Flat pre-K,N1,6000,66.0,68.0,2.1999757044633697
+Flat pre-K,N1,6000,68.0,70.0,2.10383597339991
+Flat pre-K,N1,6000,70.0,72.0,2.1011588109116914
+Flat pre-K,N1,6000,72.0,74.0,2.0316131271567457
+Flat pre-K,N1,6000,74.0,76.0,2.097458799165409
+Flat pre-K,N1,6000,76.0,78.0,2.0687134829807476
+Flat pre-K,N1,6000,78.0,80.0,2.1498972074359273
+Flat pre-K,N1,6000,80.0,82.0,2.1013772622647764
+Flat pre-K,N1,6000,82.0,84.0,2.121501946754975
+Flat pre-K,N1,6000,84.0,86.0,2.1235849793718984
+Flat pre-K,N1,6000,86.0,88.0,2.0277440092811503
+Flat pre-K,N1,6000,88.0,90.0,1.8779793354992051
+Flat pre-K,N1,6000,90.0,92.0,1.9469502711049955
+Flat pre-K,N1,6000,92.0,94.0,1.6944150746841018
+Flat pre-K,N1,6000,94.0,96.0,1.7610919992941803
+Flat pre-K,N1,6000,96.0,98.0,1.4691361667426435
+Flat pre-K,N1,6000,98.0,100.0,1.2678606740727076
+Flat pre-K,N1,6000,100.0,102.0,1.0589511099329343
+Flat pre-K,N1,6000,102.0,104.0,0.6835077064333461
+Flat pre-K,N1,6000,104.0,106.0,0.32520423130063136
+Flat pre-K,N1,6000,106.0,108.0,0.03959560495664505
+Flat pre-K,N1,6000,108.0,110.0,2.426699902002838e-05
+Flat pre-K,N1,6000,110.0,112.0,0.0
+Flat pre-K,N1,6000,112.0,114.0,0.0
+Flat pre-K,N1,6000,114.0,116.0,0.0
+Flat pre-K,N1,6000,116.0,118.0,0.0
+Flat pre-K,N1,6000,118.0,120.0,0.0
+Flat pre-K,N1,6000,120.0,122.0,0.0
+Flat pre-K,N1,6000,122.0,124.0,0.0
+Flat pre-K,N1,6000,124.0,126.0,0.0
+Flat pre-K,N1,6000,126.0,128.0,0.0
+Flat pre-K,N1,6000,128.0,130.0,0.0
+Flat pre-K,N1,6000,130.0,132.0,0.0
+Flat pre-K,N1,6000,132.0,134.0,0.0
+Flat pre-K,N1,6000,134.0,136.0,0.0
+Flat pre-K,N1,6000,136.0,138.0,0.0
+Flat pre-K,N1,6000,138.0,140.0,0.0
+Flat pre-K,N1,6000,140.0,142.0,0.0
+Flat pre-K,N1,6000,142.0,144.0,0.0
+Flat pre-K,N1,6000,144.0,146.0,0.0
+Flat pre-K,N1,6000,146.0,148.0,0.0
+Flat pre-K,N1,6000,148.0,150.0,0.0
+Flat pre-K,N1,6000,150.0,152.0,0.0
+Flat pre-K,N1,6000,152.0,154.0,0.0
+Flat pre-K,N1,6000,154.0,156.0,0.0
+Flat pre-K,N1,6000,156.0,158.0,0.0
+Flat pre-K,N1,6000,158.0,160.0,0.0
+Flat pre-K,N1,6000,160.0,162.0,0.0
+Flat pre-K,N1,6000,162.0,164.0,0.0
+Flat pre-K,N1,6000,164.0,166.0,0.0
+Flat pre-K,N1,6000,166.0,168.0,0.0
+Flat pre-K,N1,6000,168.0,170.0,0.0
+Flat pre-K,N1,6000,170.0,172.0,0.0
+Flat pre-K,N1,6000,172.0,174.0,0.0
+Flat pre-K,N1,6000,174.0,176.0,0.0
+Flat pre-K,N1,6000,176.0,178.0,0.0
+Flat pre-K,N1,6000,178.0,180.0,0.0
+Flat pre-K,N1,6000,180.0,182.0,0.0
+Flat pre-K,N1,6000,182.0,184.0,0.0
+Flat pre-K,N1,6000,184.0,186.0,0.0
+Flat pre-K,N1,6000,186.0,188.0,0.0
+Flat pre-K,N1,6000,188.0,190.0,0.0
+Flat pre-K,N1,6000,190.0,192.0,0.0
+Flat pre-K,N1,6000,192.0,194.0,0.0
+Flat pre-K,N1,6000,194.0,196.0,0.0
+Flat pre-K,N1,6000,196.0,198.0,0.0
+Flat pre-K,N1,6000,198.0,200.0,0.0
+Flat pre-K,N1,6000,200.0,202.0,0.0
+Flat pre-K,N1,6000,202.0,204.0,0.0
+Flat pre-K,N1,6000,204.0,206.0,0.0
+Flat pre-K,N1,6000,206.0,208.0,0.0
+Flat pre-K,N1,6000,208.0,210.0,0.0
+Flat pre-K,N1,6000,210.0,212.0,0.0
+Flat pre-K,N1,6000,212.0,214.0,0.0
+Flat pre-K,N1,6000,214.0,216.0,0.0
+Flat pre-K,N1,6000,216.0,218.0,0.0
+Flat pre-K,N1,6000,218.0,220.0,0.0
+Flat pre-K,N1,6000,220.0,222.0,0.0
+Flat pre-K,N1,6000,222.0,224.0,0.0
+Flat pre-K,N1,6000,224.0,226.0,0.0
+Flat pre-K,N1,6000,226.0,228.0,0.0
+Flat pre-K,N1,6000,228.0,230.0,0.0
+Flat pre-K,N1,6000,230.0,232.0,0.0
+Flat pre-K,N1,6000,232.0,234.0,0.0
+Flat pre-K,N1,6000,234.0,236.0,0.0
+Flat pre-K,N1,6000,236.0,238.0,0.0
+Flat pre-K,N1,6000,238.0,240.0,0.0
+Flat pre-K,N1,6000,240.0,242.0,0.0
+Flat pre-K,N1,6000,242.0,244.0,0.0
+Flat pre-K,N1,6000,244.0,246.0,0.0
+Flat pre-K,N1,6000,246.0,248.0,0.0
+Flat pre-K,N1,6000,248.0,250.0,0.0
+Flat pre-K,N1,6000,250.0,252.0,0.0
+Flat pre-K,N1,6000,252.0,254.0,0.0
+Flat pre-K,N1,6000,254.0,256.0,0.0
+Flat pre-K,N1,6000,256.0,258.0,0.0
+Flat pre-K,N1,6000,258.0,260.0,0.0
+Flat pre-K,N1,6000,260.0,262.0,0.0
+Flat pre-K,N1,6000,262.0,264.0,0.0
+Flat pre-K,N1,6000,264.0,266.0,0.0
+Flat pre-K,N1,6000,266.0,268.0,0.0
+Flat pre-K,N1,6000,268.0,270.0,0.0
+Flat pre-K,N1,6000,270.0,272.0,0.0
+Flat pre-K,N1,6000,272.0,274.0,0.0
+Flat pre-K,N1,6000,274.0,276.0,0.0
+Flat pre-K,N1,6000,276.0,278.0,0.0
+Flat pre-K,N1,6000,278.0,280.0,0.0
+Flat pre-K,N1,6000,280.0,282.0,0.0
+Flat pre-K,N1,6000,282.0,284.0,0.0
+Double injection 1 mm,N1,10750,0.0,2.0,0.0
+Double injection 1 mm,N1,10750,2.0,4.0,0.0
+Double injection 1 mm,N1,10750,4.0,6.0,0.0
+Double injection 1 mm,N1,10750,6.0,8.0,0.0
+Double injection 1 mm,N1,10750,8.0,10.0,0.0
+Double injection 1 mm,N1,10750,10.0,12.0,0.0
+Double injection 1 mm,N1,10750,12.0,14.0,0.0
+Double injection 1 mm,N1,10750,14.0,16.0,0.0
+Double injection 1 mm,N1,10750,16.0,18.0,0.0
+Double injection 1 mm,N1,10750,18.0,20.0,0.0
+Double injection 1 mm,N1,10750,20.0,22.0,0.013694615270414054
+Double injection 1 mm,N1,10750,22.0,24.0,0.013529888622163795
+Double injection 1 mm,N1,10750,24.0,26.0,0.023742031999424373
+Double injection 1 mm,N1,10750,26.0,28.0,0.02121053506429444
+Double injection 1 mm,N1,10750,28.0,30.0,0.02109773822884327
+Double injection 1 mm,N1,10750,30.0,32.0,0.018760452444886305
+Double injection 1 mm,N1,10750,32.0,34.0,0.026408947590654444
+Double injection 1 mm,N1,10750,34.0,36.0,0.060961842767638164
+Double injection 1 mm,N1,10750,36.0,38.0,0.11972275167248053
+Double injection 1 mm,N1,10750,38.0,40.0,0.14254278580859103
+Double injection 1 mm,N1,10750,40.0,42.0,0.20202212786088153
+Double injection 1 mm,N1,10750,42.0,44.0,0.25862169423354286
+Double injection 1 mm,N1,10750,44.0,46.0,0.23890543632806494
+Double injection 1 mm,N1,10750,46.0,48.0,0.2401898328674823
+Double injection 1 mm,N1,10750,48.0,50.0,0.26784736563186007
+Double injection 1 mm,N1,10750,50.0,52.0,0.28546614051500674
+Double injection 1 mm,N1,10750,52.0,54.0,0.29686242418517805
+Double injection 1 mm,N1,10750,54.0,56.0,0.24458374703764285
+Double injection 1 mm,N1,10750,56.0,58.0,0.23282268569167508
+Double injection 1 mm,N1,10750,58.0,60.0,0.1901639043442498
+Double injection 1 mm,N1,10750,60.0,62.0,0.1852801071873733
+Double injection 1 mm,N1,10750,62.0,64.0,0.1294014044762246
+Double injection 1 mm,N1,10750,64.0,66.0,0.1194397387038153
+Double injection 1 mm,N1,10750,66.0,68.0,0.09234289216017944
+Double injection 1 mm,N1,10750,68.0,70.0,0.08029531348938779
+Double injection 1 mm,N1,10750,70.0,72.0,0.04892745692627276
+Double injection 1 mm,N1,10750,72.0,74.0,0.042985506920818484
+Double injection 1 mm,N1,10750,74.0,76.0,0.019793602754852202
+Double injection 1 mm,N1,10750,76.0,78.0,0.006967703461089325
+Double injection 1 mm,N1,10750,78.0,80.0,0.0033266633191639805
+Double injection 1 mm,N1,10750,80.0,82.0,0.00015140283730863402
+Double injection 1 mm,N1,10750,82.0,84.0,0.0
+Double injection 1 mm,N1,10750,84.0,86.0,0.0
+Double injection 1 mm,N1,10750,86.0,88.0,0.0
+Double injection 1 mm,N1,10750,88.0,90.0,0.0
+Double injection 1 mm,N1,10750,90.0,92.0,0.0
+Double injection 1 mm,N1,10750,92.0,94.0,0.0
+Double injection 1 mm,N1,10750,94.0,96.0,0.0
+Double injection 1 mm,N1,10750,96.0,98.0,0.00010813029311229627
+Double injection 1 mm,N1,10750,98.0,100.0,0.0
+Double injection 1 mm,N1,10750,100.0,102.0,0.0
+Double injection 1 mm,N1,10750,102.0,104.0,0.0
+Double injection 1 mm,N1,10750,104.0,106.0,0.000322103171343624
+Double injection 1 mm,N1,10750,106.0,108.0,0.0008202986145779967
+Double injection 1 mm,N1,10750,108.0,110.0,0.0
+Double injection 1 mm,N1,10750,110.0,112.0,0.0007701640847050939
+Double injection 1 mm,N1,10750,112.0,114.0,0.0004731122403787147
+Double injection 1 mm,N1,10750,114.0,116.0,0.0010955307168454276
+Double injection 1 mm,N1,10750,116.0,118.0,0.0012937401894044243
+Double injection 1 mm,N1,10750,118.0,120.0,0.003979667429184097
+Double injection 1 mm,N1,10750,120.0,122.0,0.0010361485303165274
+Double injection 1 mm,N1,10750,122.0,124.0,0.003233717125159963
+Double injection 1 mm,N1,10750,124.0,126.0,0.002821934844604357
+Double injection 1 mm,N1,10750,126.0,128.0,0.001254599140296353
+Double injection 1 mm,N1,10750,128.0,130.0,0.005442739764196958
+Double injection 1 mm,N1,10750,130.0,132.0,0.004520307244914701
+Double injection 1 mm,N1,10750,132.0,134.0,0.007965693015401065
+Double injection 1 mm,N1,10750,134.0,136.0,0.007557459264997846
+Double injection 1 mm,N1,10750,136.0,138.0,0.004915586025358909
+Double injection 1 mm,N1,10750,138.0,140.0,0.011137904402233278
+Double injection 1 mm,N1,10750,140.0,142.0,0.01065566457183209
+Double injection 1 mm,N1,10750,142.0,144.0,0.021563778845307358
+Double injection 1 mm,N1,10750,144.0,146.0,0.027848235129449783
+Double injection 1 mm,N1,10750,146.0,148.0,0.023494876198548287
+Double injection 1 mm,N1,10750,148.0,150.0,0.041103053580291427
+Double injection 1 mm,N1,10750,150.0,152.0,0.05002098548497491
+Double injection 1 mm,N1,10750,152.0,154.0,0.05987201514701734
+Double injection 1 mm,N1,10750,154.0,156.0,0.08275378536171774
+Double injection 1 mm,N1,10750,156.0,158.0,0.09188731508862524
+Double injection 1 mm,N1,10750,158.0,160.0,0.13484528489670478
+Double injection 1 mm,N1,10750,160.0,162.0,0.18295119572870888
+Double injection 1 mm,N1,10750,162.0,164.0,0.20719633185820197
+Double injection 1 mm,N1,10750,164.0,166.0,0.24242968235823703
+Double injection 1 mm,N1,10750,166.0,168.0,0.2824328470859303
+Double injection 1 mm,N1,10750,168.0,170.0,0.3447267829009295
+Double injection 1 mm,N1,10750,170.0,172.0,0.5045950808784321
+Double injection 1 mm,N1,10750,172.0,174.0,0.5357703149508408
+Double injection 1 mm,N1,10750,174.0,176.0,0.5470228554673877
+Double injection 1 mm,N1,10750,176.0,178.0,0.6296699782974384
+Double injection 1 mm,N1,10750,178.0,180.0,0.5774475944280235
+Double injection 1 mm,N1,10750,180.0,182.0,0.606373512963378
+Double injection 1 mm,N1,10750,182.0,184.0,0.6784000520979667
+Double injection 1 mm,N1,10750,184.0,186.0,0.7269482423557836
+Double injection 1 mm,N1,10750,186.0,188.0,0.7444559454648143
+Double injection 1 mm,N1,10750,188.0,190.0,0.8157229574560763
+Double injection 1 mm,N1,10750,190.0,192.0,0.87985590244487
+Double injection 1 mm,N1,10750,192.0,194.0,0.8484059762968723
+Double injection 1 mm,N1,10750,194.0,196.0,0.9536732417531866
+Double injection 1 mm,N1,10750,196.0,198.0,1.0010961444340705
+Double injection 1 mm,N1,10750,198.0,200.0,0.9977485105808057
+Double injection 1 mm,N1,10750,200.0,202.0,1.0299233796133969
+Double injection 1 mm,N1,10750,202.0,204.0,1.0245147247781397
+Double injection 1 mm,N1,10750,204.0,206.0,0.9798864324641379
+Double injection 1 mm,N1,10750,206.0,208.0,0.9408217324222115
+Double injection 1 mm,N1,10750,208.0,210.0,0.9012332885050434
+Double injection 1 mm,N1,10750,210.0,212.0,0.8496566398292593
+Double injection 1 mm,N1,10750,212.0,214.0,0.8047934608372955
+Double injection 1 mm,N1,10750,214.0,216.0,0.6693969358489582
+Double injection 1 mm,N1,10750,216.0,218.0,0.5281138156781928
+Double injection 1 mm,N1,10750,218.0,220.0,0.31953652942743815
+Double injection 1 mm,N1,10750,220.0,222.0,0.1388312228151527
+Double injection 1 mm,N1,10750,222.0,224.0,0.014723584173964355
+Double injection 1 mm,N1,10750,224.0,226.0,2.7656177408630356e-05
+Double injection 1 mm,N1,10750,226.0,228.0,0.0
+Double injection 1 mm,N1,10750,228.0,230.0,0.0
+Double injection 1 mm,N1,10750,230.0,232.0,0.0
+Double injection 1 mm,N1,10750,232.0,234.0,0.0
+Double injection 1 mm,N1,10750,234.0,236.0,0.0
+Double injection 1 mm,N1,10750,236.0,238.0,0.0
+Double injection 1 mm,N1,10750,238.0,240.0,0.0
+Double injection 1 mm,N1,10750,240.0,242.0,0.0
+Double injection 1 mm,N1,10750,242.0,244.0,0.0
+Double injection 1 mm,N1,10750,244.0,246.0,0.0
+Double injection 1 mm,N1,10750,246.0,248.0,0.0
+Double injection 1 mm,N1,10750,248.0,250.0,0.0
+Double injection 1 mm,N1,10750,250.0,252.0,0.0
+Double injection 1 mm,N1,10750,252.0,254.0,0.0
+Double injection 1 mm,N1,10750,254.0,256.0,0.0
+Double injection 1 mm,N1,10750,256.0,258.0,0.0
+Double injection 1 mm,N1,10750,258.0,260.0,0.0
+Double injection 1 mm,N1,10750,260.0,262.0,0.0
+Double injection 1 mm,N1,10750,262.0,264.0,0.0
+Double injection 1 mm,N1,10750,264.0,266.0,0.0
+Double injection 1 mm,N1,10750,266.0,268.0,0.0
+Double injection 1 mm,N1,10750,268.0,270.0,0.0
+Double injection 1 mm,N1,10750,270.0,272.0,0.0
+Double injection 1 mm,N1,10750,272.0,274.0,0.0
+Double injection 1 mm,N1,10750,274.0,276.0,0.0
+Double injection 1 mm,N1,10750,276.0,278.0,0.0
+Double injection 1 mm,N1,10750,278.0,280.0,0.0
+Double injection 1 mm,N1,10750,280.0,282.0,0.0
+Double injection 1 mm,N1,10750,282.0,284.0,0.0
+Double injection 1 mm,N2,10750,0.0,2.0,0.0
+Double injection 1 mm,N2,10750,2.0,4.0,0.0
+Double injection 1 mm,N2,10750,4.0,6.0,0.0
+Double injection 1 mm,N2,10750,6.0,8.0,0.0
+Double injection 1 mm,N2,10750,8.0,10.0,0.0
+Double injection 1 mm,N2,10750,10.0,12.0,0.0
+Double injection 1 mm,N2,10750,12.0,14.0,0.0
+Double injection 1 mm,N2,10750,14.0,16.0,0.0
+Double injection 1 mm,N2,10750,16.0,18.0,0.0
+Double injection 1 mm,N2,10750,18.0,20.0,0.0
+Double injection 1 mm,N2,10750,20.0,22.0,0.004942528414248119
+Double injection 1 mm,N2,10750,22.0,24.0,0.0029785014240505244
+Double injection 1 mm,N2,10750,24.0,26.0,0.0011405239669908269
+Double injection 1 mm,N2,10750,26.0,28.0,0.0
+Double injection 1 mm,N2,10750,28.0,30.0,0.0
+Double injection 1 mm,N2,10750,30.0,32.0,0.0
+Double injection 1 mm,N2,10750,32.0,34.0,0.0
+Double injection 1 mm,N2,10750,34.0,36.0,0.0
+Double injection 1 mm,N2,10750,36.0,38.0,0.0
+Double injection 1 mm,N2,10750,38.0,40.0,0.0
+Double injection 1 mm,N2,10750,40.0,42.0,0.0
+Double injection 1 mm,N2,10750,42.0,44.0,0.0
+Double injection 1 mm,N2,10750,44.0,46.0,0.0
+Double injection 1 mm,N2,10750,46.0,48.0,0.0
+Double injection 1 mm,N2,10750,48.0,50.0,0.0
+Double injection 1 mm,N2,10750,50.0,52.0,0.0
+Double injection 1 mm,N2,10750,52.0,54.0,0.0
+Double injection 1 mm,N2,10750,54.0,56.0,0.0
+Double injection 1 mm,N2,10750,56.0,58.0,0.0
+Double injection 1 mm,N2,10750,58.0,60.0,0.0
+Double injection 1 mm,N2,10750,60.0,62.0,0.0
+Double injection 1 mm,N2,10750,62.0,64.0,0.0
+Double injection 1 mm,N2,10750,64.0,66.0,0.00012557931120333807
+Double injection 1 mm,N2,10750,66.0,68.0,5.662559636018458e-05
+Double injection 1 mm,N2,10750,68.0,70.0,0.000641756758748762
+Double injection 1 mm,N2,10750,70.0,72.0,0.0010918487755528072
+Double injection 1 mm,N2,10750,72.0,74.0,0.004109346018976848
+Double injection 1 mm,N2,10750,74.0,76.0,0.008095185467793463
+Double injection 1 mm,N2,10750,76.0,78.0,0.013810498335200636
+Double injection 1 mm,N2,10750,78.0,80.0,0.02243810964842751
+Double injection 1 mm,N2,10750,80.0,82.0,0.03654857627700749
+Double injection 1 mm,N2,10750,82.0,84.0,0.047911841870865
+Double injection 1 mm,N2,10750,84.0,86.0,0.06432955687962821
+Double injection 1 mm,N2,10750,86.0,88.0,0.08042802664013521
+Double injection 1 mm,N2,10750,88.0,90.0,0.1137897588650319
+Double injection 1 mm,N2,10750,90.0,92.0,0.16874683321446055
+Double injection 1 mm,N2,10750,92.0,94.0,0.333750849841443
+Double injection 1 mm,N2,10750,94.0,96.0,0.8980606237300551
+Double injection 1 mm,N2,10750,96.0,98.0,1.508245938875306
+Double injection 1 mm,N2,10750,98.0,100.0,1.8116784527100673
+Double injection 1 mm,N2,10750,100.0,102.0,1.9575106939811082
+Double injection 1 mm,N2,10750,102.0,104.0,1.9773522310455274
+Double injection 1 mm,N2,10750,104.0,106.0,2.003011212448527
+Double injection 1 mm,N2,10750,106.0,108.0,1.6824367080908544
+Double injection 1 mm,N2,10750,108.0,110.0,1.0335083337902944
+Double injection 1 mm,N2,10750,110.0,112.0,0.5193742789742153
+Double injection 1 mm,N2,10750,112.0,114.0,0.3138375547216228
+Double injection 1 mm,N2,10750,114.0,116.0,0.2232936375277248
+Double injection 1 mm,N2,10750,116.0,118.0,0.190610375801743
+Double injection 1 mm,N2,10750,118.0,120.0,0.1514755079118224
+Double injection 1 mm,N2,10750,120.0,122.0,0.10549868235202986
+Double injection 1 mm,N2,10750,122.0,124.0,0.06242920059195356
+Double injection 1 mm,N2,10750,124.0,126.0,0.013715449169231064
+Double injection 1 mm,N2,10750,126.0,128.0,0.0002482649398203307
+Double injection 1 mm,N2,10750,128.0,130.0,0.0
+Double injection 1 mm,N2,10750,130.0,132.0,0.0
+Double injection 1 mm,N2,10750,132.0,134.0,0.0
+Double injection 1 mm,N2,10750,134.0,136.0,0.0
+Double injection 1 mm,N2,10750,136.0,138.0,0.0
+Double injection 1 mm,N2,10750,138.0,140.0,0.0
+Double injection 1 mm,N2,10750,140.0,142.0,0.0
+Double injection 1 mm,N2,10750,142.0,144.0,0.0
+Double injection 1 mm,N2,10750,144.0,146.0,0.0
+Double injection 1 mm,N2,10750,146.0,148.0,0.0
+Double injection 1 mm,N2,10750,148.0,150.0,0.0
+Double injection 1 mm,N2,10750,150.0,152.0,0.0
+Double injection 1 mm,N2,10750,152.0,154.0,0.0
+Double injection 1 mm,N2,10750,154.0,156.0,0.0
+Double injection 1 mm,N2,10750,156.0,158.0,0.0
+Double injection 1 mm,N2,10750,158.0,160.0,0.0
+Double injection 1 mm,N2,10750,160.0,162.0,0.0
+Double injection 1 mm,N2,10750,162.0,164.0,0.0
+Double injection 1 mm,N2,10750,164.0,166.0,0.0
+Double injection 1 mm,N2,10750,166.0,168.0,0.0
+Double injection 1 mm,N2,10750,168.0,170.0,0.0
+Double injection 1 mm,N2,10750,170.0,172.0,0.0
+Double injection 1 mm,N2,10750,172.0,174.0,0.0
+Double injection 1 mm,N2,10750,174.0,176.0,0.0
+Double injection 1 mm,N2,10750,176.0,178.0,0.0
+Double injection 1 mm,N2,10750,178.0,180.0,0.0
+Double injection 1 mm,N2,10750,180.0,182.0,0.0
+Double injection 1 mm,N2,10750,182.0,184.0,0.0
+Double injection 1 mm,N2,10750,184.0,186.0,0.0
+Double injection 1 mm,N2,10750,186.0,188.0,0.0
+Double injection 1 mm,N2,10750,188.0,190.0,0.0
+Double injection 1 mm,N2,10750,190.0,192.0,0.0
+Double injection 1 mm,N2,10750,192.0,194.0,0.0
+Double injection 1 mm,N2,10750,194.0,196.0,0.0
+Double injection 1 mm,N2,10750,196.0,198.0,0.0
+Double injection 1 mm,N2,10750,198.0,200.0,0.0
+Double injection 1 mm,N2,10750,200.0,202.0,0.0
+Double injection 1 mm,N2,10750,202.0,204.0,0.0
+Double injection 1 mm,N2,10750,204.0,206.0,0.0
+Double injection 1 mm,N2,10750,206.0,208.0,0.0
+Double injection 1 mm,N2,10750,208.0,210.0,0.0
+Double injection 1 mm,N2,10750,210.0,212.0,0.0
+Double injection 1 mm,N2,10750,212.0,214.0,0.0
+Double injection 1 mm,N2,10750,214.0,216.0,0.0
+Double injection 1 mm,N2,10750,216.0,218.0,0.0
+Double injection 1 mm,N2,10750,218.0,220.0,0.0
+Double injection 1 mm,N2,10750,220.0,222.0,0.0
+Double injection 1 mm,N2,10750,222.0,224.0,0.0
+Double injection 1 mm,N2,10750,224.0,226.0,0.0
+Double injection 1 mm,N2,10750,226.0,228.0,0.0
+Double injection 1 mm,N2,10750,228.0,230.0,0.0
+Double injection 1 mm,N2,10750,230.0,232.0,0.0
+Double injection 1 mm,N2,10750,232.0,234.0,0.0
+Double injection 1 mm,N2,10750,234.0,236.0,0.0
+Double injection 1 mm,N2,10750,236.0,238.0,0.0
+Double injection 1 mm,N2,10750,238.0,240.0,0.0
+Double injection 1 mm,N2,10750,240.0,242.0,0.0
+Double injection 1 mm,N2,10750,242.0,244.0,0.0
+Double injection 1 mm,N2,10750,244.0,246.0,0.0
+Double injection 1 mm,N2,10750,246.0,248.0,0.0
+Double injection 1 mm,N2,10750,248.0,250.0,0.0
+Double injection 1 mm,N2,10750,250.0,252.0,0.0
+Double injection 1 mm,N2,10750,252.0,254.0,0.0
+Double injection 1 mm,N2,10750,254.0,256.0,0.0
+Double injection 1 mm,N2,10750,256.0,258.0,0.0
+Double injection 1 mm,N2,10750,258.0,260.0,0.0
+Double injection 1 mm,N2,10750,260.0,262.0,0.0
+Double injection 1 mm,N2,10750,262.0,264.0,0.0
+Double injection 1 mm,N2,10750,264.0,266.0,0.0
+Double injection 1 mm,N2,10750,266.0,268.0,0.0
+Double injection 1 mm,N2,10750,268.0,270.0,0.0
+Double injection 1 mm,N2,10750,270.0,272.0,0.0
+Double injection 1 mm,N2,10750,272.0,274.0,0.0
+Double injection 1 mm,N2,10750,274.0,276.0,0.0
+Double injection 1 mm,N2,10750,276.0,278.0,0.0
+Double injection 1 mm,N2,10750,278.0,280.0,0.0
+Double injection 1 mm,N2,10750,280.0,282.0,0.0
+Double injection 1 mm,N2,10750,282.0,284.0,0.0
+Restricted control,N1,10750,0.0,2.0,0.0
+Restricted control,N1,10750,2.0,4.0,0.0
+Restricted control,N1,10750,4.0,6.0,0.0
+Restricted control,N1,10750,6.0,8.0,0.0
+Restricted control,N1,10750,8.0,10.0,0.0
+Restricted control,N1,10750,10.0,12.0,0.0
+Restricted control,N1,10750,12.0,14.0,0.0
+Restricted control,N1,10750,14.0,16.0,0.0
+Restricted control,N1,10750,16.0,18.0,0.0
+Restricted control,N1,10750,18.0,20.0,0.0
+Restricted control,N1,10750,20.0,22.0,0.019920644224628022
+Restricted control,N1,10750,22.0,24.0,0.016660202037250067
+Restricted control,N1,10750,24.0,26.0,0.02295329777204652
+Restricted control,N1,10750,26.0,28.0,0.018274168248918102
+Restricted control,N1,10750,28.0,30.0,0.028258707186777213
+Restricted control,N1,10750,30.0,32.0,0.026622960772794788
+Restricted control,N1,10750,32.0,34.0,0.02750096882015829
+Restricted control,N1,10750,34.0,36.0,0.04526430530080211
+Restricted control,N1,10750,36.0,38.0,0.09545476035512371
+Restricted control,N1,10750,38.0,40.0,0.1686368454976641
+Restricted control,N1,10750,40.0,42.0,0.2532090193045084
+Restricted control,N1,10750,42.0,44.0,0.2455629058161396
+Restricted control,N1,10750,44.0,46.0,0.26534727115129586
+Restricted control,N1,10750,46.0,48.0,0.27805810320949575
+Restricted control,N1,10750,48.0,50.0,0.2766784340682431
+Restricted control,N1,10750,50.0,52.0,0.30920678643632304
+Restricted control,N1,10750,52.0,54.0,0.28527912936715527
+Restricted control,N1,10750,54.0,56.0,0.2559760505652058
+Restricted control,N1,10750,56.0,58.0,0.22011045896428616
+Restricted control,N1,10750,58.0,60.0,0.1962055421757447
+Restricted control,N1,10750,60.0,62.0,0.1680445528236767
+Restricted control,N1,10750,62.0,64.0,0.14157545046647746
+Restricted control,N1,10750,64.0,66.0,0.11548170871469399
+Restricted control,N1,10750,66.0,68.0,0.1034788344994868
+Restricted control,N1,10750,68.0,70.0,0.07480831442698976
+Restricted control,N1,10750,70.0,72.0,0.0584977838614793
+Restricted control,N1,10750,72.0,74.0,0.04070748167681604
+Restricted control,N1,10750,74.0,76.0,0.031322394200094195
+Restricted control,N1,10750,76.0,78.0,0.011739064935185173
+Restricted control,N1,10750,78.0,80.0,0.0008286441379343756
+Restricted control,N1,10750,80.0,82.0,0.0009710060372145612
+Restricted control,N1,10750,82.0,84.0,0.00011129032053691645
+Restricted control,N1,10750,84.0,86.0,0.0
+Restricted control,N1,10750,86.0,88.0,0.0
+Restricted control,N1,10750,88.0,90.0,0.0
+Restricted control,N1,10750,90.0,92.0,0.0
+Restricted control,N1,10750,92.0,94.0,0.0
+Restricted control,N1,10750,94.0,96.0,0.0
+Restricted control,N1,10750,96.0,98.0,0.0
+Restricted control,N1,10750,98.0,100.0,0.0
+Restricted control,N1,10750,100.0,102.0,0.0
+Restricted control,N1,10750,102.0,104.0,1.1290739765357216e-07
+Restricted control,N1,10750,104.0,106.0,4.5925216277442615e-05
+Restricted control,N1,10750,106.0,108.0,0.0002683371734635287
+Restricted control,N1,10750,108.0,110.0,0.0003439680477894669
+Restricted control,N1,10750,110.0,112.0,1.0598258043614806e-05
+Restricted control,N1,10750,112.0,114.0,0.00045077686356131963
+Restricted control,N1,10750,114.0,116.0,0.0012670725366916713
+Restricted control,N1,10750,116.0,118.0,9.337812171494875e-06
+Restricted control,N1,10750,118.0,120.0,0.0016114976147192372
+Restricted control,N1,10750,120.0,122.0,0.002001733225211577
+Restricted control,N1,10750,122.0,124.0,0.00033263472563538343
+Restricted control,N1,10750,124.0,126.0,0.0020945737124677954
+Restricted control,N1,10750,126.0,128.0,0.0022493337716391615
+Restricted control,N1,10750,128.0,130.0,0.004545340954721144
+Restricted control,N1,10750,130.0,132.0,0.008711028459593262
+Restricted control,N1,10750,132.0,134.0,0.003129178968241053
+Restricted control,N1,10750,134.0,136.0,0.0035154625348945423
+Restricted control,N1,10750,136.0,138.0,0.0019548878264941116
+Restricted control,N1,10750,138.0,140.0,0.008181351144933569
+Restricted control,N1,10750,140.0,142.0,0.0039813710964775595
+Restricted control,N1,10750,142.0,144.0,0.00657200940668945
+Restricted control,N1,10750,144.0,146.0,0.017211272698385294
+Restricted control,N1,10750,146.0,148.0,0.0298481213778099
+Restricted control,N1,10750,148.0,150.0,0.02479842958888634
+Restricted control,N1,10750,150.0,152.0,0.028463375197162577
+Restricted control,N1,10750,152.0,154.0,0.03673946602060463
+Restricted control,N1,10750,154.0,156.0,0.04385253515072618
+Restricted control,N1,10750,156.0,158.0,0.0378037229322965
+Restricted control,N1,10750,158.0,160.0,0.07334975865183857
+Restricted control,N1,10750,160.0,162.0,0.09270388758638326
+Restricted control,N1,10750,162.0,164.0,0.13141888275761193
+Restricted control,N1,10750,164.0,166.0,0.16824240135637147
+Restricted control,N1,10750,166.0,168.0,0.20408339753319105
+Restricted control,N1,10750,168.0,170.0,0.21652426296755856
+Restricted control,N1,10750,170.0,172.0,0.30422564892630355
+Restricted control,N1,10750,172.0,174.0,0.3924544939433048
+Restricted control,N1,10750,174.0,176.0,0.3970332453402161
+Restricted control,N1,10750,176.0,178.0,0.4485416204654751
+Restricted control,N1,10750,178.0,180.0,0.5069895352529832
+Restricted control,N1,10750,180.0,182.0,0.5454863802762269
+Restricted control,N1,10750,182.0,184.0,0.592297014822714
+Restricted control,N1,10750,184.0,186.0,0.6373916773106956
+Restricted control,N1,10750,186.0,188.0,0.6511377560886
+Restricted control,N1,10750,188.0,190.0,0.8201865313690959
+Restricted control,N1,10750,190.0,192.0,0.8248428643115986
+Restricted control,N1,10750,192.0,194.0,0.9185585202481601
+Restricted control,N1,10750,194.0,196.0,1.0026901530548002
+Restricted control,N1,10750,196.0,198.0,1.083646198611829
+Restricted control,N1,10750,198.0,200.0,1.0913677309070753
+Restricted control,N1,10750,200.0,202.0,1.1465987266176967
+Restricted control,N1,10750,202.0,204.0,1.1583036779055895
+Restricted control,N1,10750,204.0,206.0,1.1073440167432977
+Restricted control,N1,10750,206.0,208.0,1.0830031445675843
+Restricted control,N1,10750,208.0,210.0,1.0536755251898526
+Restricted control,N1,10750,210.0,212.0,1.0055152211032556
+Restricted control,N1,10750,212.0,214.0,0.8940133401804147
+Restricted control,N1,10750,214.0,216.0,0.8410868632243265
+Restricted control,N1,10750,216.0,218.0,0.6117131116102819
+Restricted control,N1,10750,218.0,220.0,0.4820458141415571
+Restricted control,N1,10750,220.0,222.0,0.2729649473936746
+Restricted control,N1,10750,222.0,224.0,0.061784548358719604
+Restricted control,N1,10750,224.0,226.0,0.0
+Restricted control,N1,10750,226.0,228.0,0.0
+Restricted control,N1,10750,228.0,230.0,0.0
+Restricted control,N1,10750,230.0,232.0,0.0
+Restricted control,N1,10750,232.0,234.0,0.0
+Restricted control,N1,10750,234.0,236.0,0.0
+Restricted control,N1,10750,236.0,238.0,0.0
+Restricted control,N1,10750,238.0,240.0,0.0
+Restricted control,N1,10750,240.0,242.0,0.0
+Restricted control,N1,10750,242.0,244.0,0.0
+Restricted control,N1,10750,244.0,246.0,0.0
+Restricted control,N1,10750,246.0,248.0,0.0
+Restricted control,N1,10750,248.0,250.0,0.0
+Restricted control,N1,10750,250.0,252.0,0.0
+Restricted control,N1,10750,252.0,254.0,0.0
+Restricted control,N1,10750,254.0,256.0,0.0
+Restricted control,N1,10750,256.0,258.0,0.0
+Restricted control,N1,10750,258.0,260.0,0.0
+Restricted control,N1,10750,260.0,262.0,0.0
+Restricted control,N1,10750,262.0,264.0,0.0
+Restricted control,N1,10750,264.0,266.0,0.0
+Restricted control,N1,10750,266.0,268.0,0.0
+Restricted control,N1,10750,268.0,270.0,0.0
+Restricted control,N1,10750,270.0,272.0,0.0
+Restricted control,N1,10750,272.0,274.0,0.0
+Restricted control,N1,10750,274.0,276.0,0.0
+Restricted control,N1,10750,276.0,278.0,0.0
+Restricted control,N1,10750,278.0,280.0,0.0
+Restricted control,N1,10750,280.0,282.0,0.0
+Restricted control,N1,10750,282.0,284.0,0.0
+Flat pre-K,N1,10750,0.0,2.0,0.0
+Flat pre-K,N1,10750,2.0,4.0,0.0
+Flat pre-K,N1,10750,4.0,6.0,0.0
+Flat pre-K,N1,10750,6.0,8.0,0.0
+Flat pre-K,N1,10750,8.0,10.0,0.0
+Flat pre-K,N1,10750,10.0,12.0,0.0
+Flat pre-K,N1,10750,12.0,14.0,0.0
+Flat pre-K,N1,10750,14.0,16.0,0.0
+Flat pre-K,N1,10750,16.0,18.0,0.0
+Flat pre-K,N1,10750,18.0,20.0,0.0
+Flat pre-K,N1,10750,20.0,22.0,1.4739865416039502
+Flat pre-K,N1,10750,22.0,24.0,1.511465541139322
+Flat pre-K,N1,10750,24.0,26.0,1.4544622168271406
+Flat pre-K,N1,10750,26.0,28.0,1.3454760465182618
+Flat pre-K,N1,10750,28.0,30.0,1.2277977600479124
+Flat pre-K,N1,10750,30.0,32.0,1.2840117259652342
+Flat pre-K,N1,10750,32.0,34.0,1.2246568480691256
+Flat pre-K,N1,10750,34.0,36.0,1.1968130197361528
+Flat pre-K,N1,10750,36.0,38.0,1.2039204095464946
+Flat pre-K,N1,10750,38.0,40.0,1.1931329790501177
+Flat pre-K,N1,10750,40.0,42.0,1.1549312109580807
+Flat pre-K,N1,10750,42.0,44.0,1.1567230684466594
+Flat pre-K,N1,10750,44.0,46.0,1.075760065009625
+Flat pre-K,N1,10750,46.0,48.0,1.1085730884077698
+Flat pre-K,N1,10750,48.0,50.0,1.1031176402531102
+Flat pre-K,N1,10750,50.0,52.0,1.1038323238140961
+Flat pre-K,N1,10750,52.0,54.0,1.0836754111969604
+Flat pre-K,N1,10750,54.0,56.0,1.1294619381724722
+Flat pre-K,N1,10750,56.0,58.0,1.0799339719871597
+Flat pre-K,N1,10750,58.0,60.0,1.1237974938236803
+Flat pre-K,N1,10750,60.0,62.0,1.0924191813955701
+Flat pre-K,N1,10750,62.0,64.0,1.0607480453475233
+Flat pre-K,N1,10750,64.0,66.0,1.0272036679753
+Flat pre-K,N1,10750,66.0,68.0,1.0685561167380762
+Flat pre-K,N1,10750,68.0,70.0,0.9942732557329244
+Flat pre-K,N1,10750,70.0,72.0,1.0234703026931022
+Flat pre-K,N1,10750,72.0,74.0,1.0269084399916686
+Flat pre-K,N1,10750,74.0,76.0,0.9962185069422773
+Flat pre-K,N1,10750,76.0,78.0,1.0090225064669625
+Flat pre-K,N1,10750,78.0,80.0,1.051134925213951
+Flat pre-K,N1,10750,80.0,82.0,1.086276635798093
+Flat pre-K,N1,10750,82.0,84.0,1.0358965133760876
+Flat pre-K,N1,10750,84.0,86.0,1.0044921250390715
+Flat pre-K,N1,10750,86.0,88.0,1.0129808231113486
+Flat pre-K,N1,10750,88.0,90.0,0.9783234508061582
+Flat pre-K,N1,10750,90.0,92.0,0.9947312818772431
+Flat pre-K,N1,10750,92.0,94.0,0.9839762209931493
+Flat pre-K,N1,10750,94.0,96.0,1.0221629486428867
+Flat pre-K,N1,10750,96.0,98.0,0.9747854636372821
+Flat pre-K,N1,10750,98.0,100.0,1.0297256678915474
+Flat pre-K,N1,10750,100.0,102.0,0.9798954067550127
+Flat pre-K,N1,10750,102.0,104.0,0.9651760475701963
+Flat pre-K,N1,10750,104.0,106.0,0.9920414473378756
+Flat pre-K,N1,10750,106.0,108.0,0.9479238076219971
+Flat pre-K,N1,10750,108.0,110.0,1.038889363535894
+Flat pre-K,N1,10750,110.0,112.0,1.0332868895785552
+Flat pre-K,N1,10750,112.0,114.0,1.0207298332100478
+Flat pre-K,N1,10750,114.0,116.0,1.0112771936385272
+Flat pre-K,N1,10750,116.0,118.0,1.0951641543988728
+Flat pre-K,N1,10750,118.0,120.0,1.1023340733427958
+Flat pre-K,N1,10750,120.0,122.0,1.0417907017841586
+Flat pre-K,N1,10750,122.0,124.0,1.0406823883106497
+Flat pre-K,N1,10750,124.0,126.0,1.1727432798153927
+Flat pre-K,N1,10750,126.0,128.0,1.114352310760502
+Flat pre-K,N1,10750,128.0,130.0,1.1084777331714122
+Flat pre-K,N1,10750,130.0,132.0,1.076977330098373
+Flat pre-K,N1,10750,132.0,134.0,1.0853633857583702
+Flat pre-K,N1,10750,134.0,136.0,1.0803125213055367
+Flat pre-K,N1,10750,136.0,138.0,1.2118897388869172
+Flat pre-K,N1,10750,138.0,140.0,1.2045159143082884
+Flat pre-K,N1,10750,140.0,142.0,1.0929414167363234
+Flat pre-K,N1,10750,142.0,144.0,1.1760323886457655
+Flat pre-K,N1,10750,144.0,146.0,1.1291493967314494
+Flat pre-K,N1,10750,146.0,148.0,1.0650592061052322
+Flat pre-K,N1,10750,148.0,150.0,1.0096662133543646
+Flat pre-K,N1,10750,150.0,152.0,1.048784172659623
+Flat pre-K,N1,10750,152.0,154.0,0.9824366434509528
+Flat pre-K,N1,10750,154.0,156.0,0.9167366014602862
+Flat pre-K,N1,10750,156.0,158.0,0.75074363794117
+Flat pre-K,N1,10750,158.0,160.0,0.6235269983541087
+Flat pre-K,N1,10750,160.0,162.0,0.4387841448811116
+Flat pre-K,N1,10750,162.0,164.0,0.23631898488152103
+Flat pre-K,N1,10750,164.0,166.0,0.03514284881455865
+Flat pre-K,N1,10750,166.0,168.0,0.0
+Flat pre-K,N1,10750,168.0,170.0,0.0
+Flat pre-K,N1,10750,170.0,172.0,0.0
+Flat pre-K,N1,10750,172.0,174.0,0.0
+Flat pre-K,N1,10750,174.0,176.0,0.0
+Flat pre-K,N1,10750,176.0,178.0,0.0
+Flat pre-K,N1,10750,178.0,180.0,0.0
+Flat pre-K,N1,10750,180.0,182.0,0.0
+Flat pre-K,N1,10750,182.0,184.0,0.0
+Flat pre-K,N1,10750,184.0,186.0,0.0
+Flat pre-K,N1,10750,186.0,188.0,0.0
+Flat pre-K,N1,10750,188.0,190.0,0.0
+Flat pre-K,N1,10750,190.0,192.0,0.0
+Flat pre-K,N1,10750,192.0,194.0,0.0
+Flat pre-K,N1,10750,194.0,196.0,0.0
+Flat pre-K,N1,10750,196.0,198.0,0.0
+Flat pre-K,N1,10750,198.0,200.0,0.0
+Flat pre-K,N1,10750,200.0,202.0,0.0
+Flat pre-K,N1,10750,202.0,204.0,0.0
+Flat pre-K,N1,10750,204.0,206.0,0.0
+Flat pre-K,N1,10750,206.0,208.0,0.0
+Flat pre-K,N1,10750,208.0,210.0,0.0
+Flat pre-K,N1,10750,210.0,212.0,0.0
+Flat pre-K,N1,10750,212.0,214.0,0.0
+Flat pre-K,N1,10750,214.0,216.0,0.0
+Flat pre-K,N1,10750,216.0,218.0,0.0
+Flat pre-K,N1,10750,218.0,220.0,0.0
+Flat pre-K,N1,10750,220.0,222.0,0.0
+Flat pre-K,N1,10750,222.0,224.0,0.0
+Flat pre-K,N1,10750,224.0,226.0,0.0
+Flat pre-K,N1,10750,226.0,228.0,0.0
+Flat pre-K,N1,10750,228.0,230.0,0.0
+Flat pre-K,N1,10750,230.0,232.0,0.0
+Flat pre-K,N1,10750,232.0,234.0,0.0
+Flat pre-K,N1,10750,234.0,236.0,0.0
+Flat pre-K,N1,10750,236.0,238.0,0.0
+Flat pre-K,N1,10750,238.0,240.0,0.0
+Flat pre-K,N1,10750,240.0,242.0,0.0
+Flat pre-K,N1,10750,242.0,244.0,0.0
+Flat pre-K,N1,10750,244.0,246.0,0.0
+Flat pre-K,N1,10750,246.0,248.0,0.0
+Flat pre-K,N1,10750,248.0,250.0,0.0
+Flat pre-K,N1,10750,250.0,252.0,0.0
+Flat pre-K,N1,10750,252.0,254.0,0.0
+Flat pre-K,N1,10750,254.0,256.0,0.0
+Flat pre-K,N1,10750,256.0,258.0,0.0
+Flat pre-K,N1,10750,258.0,260.0,0.0
+Flat pre-K,N1,10750,260.0,262.0,0.0
+Flat pre-K,N1,10750,262.0,264.0,0.0
+Flat pre-K,N1,10750,264.0,266.0,0.0
+Flat pre-K,N1,10750,266.0,268.0,0.0
+Flat pre-K,N1,10750,268.0,270.0,0.0
+Flat pre-K,N1,10750,270.0,272.0,0.0
+Flat pre-K,N1,10750,272.0,274.0,0.0
+Flat pre-K,N1,10750,274.0,276.0,0.0
+Flat pre-K,N1,10750,276.0,278.0,0.0
+Flat pre-K,N1,10750,278.0,280.0,0.0
+Flat pre-K,N1,10750,280.0,282.0,0.0
+Flat pre-K,N1,10750,282.0,284.0,0.0
+Double injection 1 mm,N1,14000,0.0,2.0,0.0
+Double injection 1 mm,N1,14000,2.0,4.0,0.0
+Double injection 1 mm,N1,14000,4.0,6.0,0.0
+Double injection 1 mm,N1,14000,6.0,8.0,0.0
+Double injection 1 mm,N1,14000,8.0,10.0,0.0
+Double injection 1 mm,N1,14000,10.0,12.0,0.0
+Double injection 1 mm,N1,14000,12.0,14.0,0.0
+Double injection 1 mm,N1,14000,14.0,16.0,0.0
+Double injection 1 mm,N1,14000,16.0,18.0,0.0
+Double injection 1 mm,N1,14000,18.0,20.0,0.0
+Double injection 1 mm,N1,14000,20.0,22.0,0.002001231228032043
+Double injection 1 mm,N1,14000,22.0,24.0,0.0016312304011249714
+Double injection 1 mm,N1,14000,24.0,26.0,0.00487210926903787
+Double injection 1 mm,N1,14000,26.0,28.0,0.0022344061587692976
+Double injection 1 mm,N1,14000,28.0,30.0,0.0032481777818061715
+Double injection 1 mm,N1,14000,30.0,32.0,0.005417274722542848
+Double injection 1 mm,N1,14000,32.0,34.0,0.006065355238828875
+Double injection 1 mm,N1,14000,34.0,36.0,0.0065126272096674535
+Double injection 1 mm,N1,14000,36.0,38.0,0.013573068593353645
+Double injection 1 mm,N1,14000,38.0,40.0,0.009060095417629747
+Double injection 1 mm,N1,14000,40.0,42.0,0.007581538179336017
+Double injection 1 mm,N1,14000,42.0,44.0,0.022776073202652597
+Double injection 1 mm,N1,14000,44.0,46.0,0.031081160668813182
+Double injection 1 mm,N1,14000,46.0,48.0,0.031773251290993246
+Double injection 1 mm,N1,14000,48.0,50.0,0.06298054824969512
+Double injection 1 mm,N1,14000,50.0,52.0,0.07297079857544034
+Double injection 1 mm,N1,14000,52.0,54.0,0.073223992933587
+Double injection 1 mm,N1,14000,54.0,56.0,0.06169377063986914
+Double injection 1 mm,N1,14000,56.0,58.0,0.06573120723825376
+Double injection 1 mm,N1,14000,58.0,60.0,0.08315228840273581
+Double injection 1 mm,N1,14000,60.0,62.0,0.09160900306342412
+Double injection 1 mm,N1,14000,62.0,64.0,0.08441310572459093
+Double injection 1 mm,N1,14000,64.0,66.0,0.08052835534228864
+Double injection 1 mm,N1,14000,66.0,68.0,0.0804111823327398
+Double injection 1 mm,N1,14000,68.0,70.0,0.073976374569247
+Double injection 1 mm,N1,14000,70.0,72.0,0.049938996826963455
+Double injection 1 mm,N1,14000,72.0,74.0,0.040116010006543634
+Double injection 1 mm,N1,14000,74.0,76.0,0.01893708423356144
+Double injection 1 mm,N1,14000,76.0,78.0,0.006967703461089769
+Double injection 1 mm,N1,14000,78.0,80.0,0.0033266633191639805
+Double injection 1 mm,N1,14000,80.0,82.0,0.00015140283730930015
+Double injection 1 mm,N1,14000,82.0,84.0,0.0
+Double injection 1 mm,N1,14000,84.0,86.0,0.0
+Double injection 1 mm,N1,14000,86.0,88.0,0.0
+Double injection 1 mm,N1,14000,88.0,90.0,0.0
+Double injection 1 mm,N1,14000,90.0,92.0,0.0
+Double injection 1 mm,N1,14000,92.0,94.0,0.0
+Double injection 1 mm,N1,14000,94.0,96.0,0.0
+Double injection 1 mm,N1,14000,96.0,98.0,0.0
+Double injection 1 mm,N1,14000,98.0,100.0,0.0
+Double injection 1 mm,N1,14000,100.0,102.0,0.0
+Double injection 1 mm,N1,14000,102.0,104.0,0.0
+Double injection 1 mm,N1,14000,104.0,106.0,0.0
+Double injection 1 mm,N1,14000,106.0,108.0,0.0
+Double injection 1 mm,N1,14000,108.0,110.0,0.0
+Double injection 1 mm,N1,14000,110.0,112.0,0.0
+Double injection 1 mm,N1,14000,112.0,114.0,0.0
+Double injection 1 mm,N1,14000,114.0,116.0,0.0
+Double injection 1 mm,N1,14000,116.0,118.0,0.0
+Double injection 1 mm,N1,14000,118.0,120.0,0.0
+Double injection 1 mm,N1,14000,120.0,122.0,0.0
+Double injection 1 mm,N1,14000,122.0,124.0,0.0
+Double injection 1 mm,N1,14000,124.0,126.0,0.0
+Double injection 1 mm,N1,14000,126.0,128.0,0.0
+Double injection 1 mm,N1,14000,128.0,130.0,0.0
+Double injection 1 mm,N1,14000,130.0,132.0,0.00010813029311229627
+Double injection 1 mm,N1,14000,132.0,134.0,0.0
+Double injection 1 mm,N1,14000,134.0,136.0,0.0
+Double injection 1 mm,N1,14000,136.0,138.0,0.00013034333344741356
+Double injection 1 mm,N1,14000,138.0,140.0,0.00034483216431402397
+Double injection 1 mm,N1,14000,140.0,142.0,0.0004948125725181551
+Double injection 1 mm,N1,14000,142.0,144.0,0.000942577800347788
+Double injection 1 mm,N1,14000,144.0,146.0,0.0
+Double injection 1 mm,N1,14000,146.0,148.0,0.00038474855107994976
+Double injection 1 mm,N1,14000,148.0,150.0,0.0011954169484114097
+Double injection 1 mm,N1,14000,150.0,152.0,0.0033484148678346592
+Double injection 1 mm,N1,14000,152.0,154.0,0.002600990902097644
+Double injection 1 mm,N1,14000,154.0,156.0,0.0012587667533703328
+Double injection 1 mm,N1,14000,156.0,158.0,0.002871764952811162
+Double injection 1 mm,N1,14000,158.0,160.0,0.0022856340696677524
+Double injection 1 mm,N1,14000,160.0,162.0,0.003928894717843523
+Double injection 1 mm,N1,14000,162.0,164.0,0.0009214978290499332
+Double injection 1 mm,N1,14000,164.0,166.0,0.005528999005826929
+Double injection 1 mm,N1,14000,166.0,168.0,0.012477087002978893
+Double injection 1 mm,N1,14000,168.0,170.0,0.004837561763177289
+Double injection 1 mm,N1,14000,170.0,172.0,0.010856471934522993
+Double injection 1 mm,N1,14000,172.0,174.0,0.00772051059087886
+Double injection 1 mm,N1,14000,174.0,176.0,0.012531245811549185
+Double injection 1 mm,N1,14000,176.0,178.0,0.01908820640101716
+Double injection 1 mm,N1,14000,178.0,180.0,0.02774519937551756
+Double injection 1 mm,N1,14000,180.0,182.0,0.026981386160306098
+Double injection 1 mm,N1,14000,182.0,184.0,0.04876613164020016
+Double injection 1 mm,N1,14000,184.0,186.0,0.06047853909993828
+Double injection 1 mm,N1,14000,186.0,188.0,0.07993724256361423
+Double injection 1 mm,N1,14000,188.0,190.0,0.092579055928248
+Double injection 1 mm,N1,14000,190.0,192.0,0.13902494028263956
+Double injection 1 mm,N1,14000,192.0,194.0,0.15071613181221521
+Double injection 1 mm,N1,14000,194.0,196.0,0.1920229098495514
+Double injection 1 mm,N1,14000,196.0,198.0,0.21499251960710053
+Double injection 1 mm,N1,14000,198.0,200.0,0.2712876730771048
+Double injection 1 mm,N1,14000,200.0,202.0,0.3216510050152688
+Double injection 1 mm,N1,14000,202.0,204.0,0.4004360098715458
+Double injection 1 mm,N1,14000,204.0,206.0,0.44526092830612374
+Double injection 1 mm,N1,14000,206.0,208.0,0.5314930559027453
+Double injection 1 mm,N1,14000,208.0,210.0,0.596444045371106
+Double injection 1 mm,N1,14000,210.0,212.0,0.6332148511031725
+Double injection 1 mm,N1,14000,212.0,214.0,0.6851838154534668
+Double injection 1 mm,N1,14000,214.0,216.0,0.7041372820299294
+Double injection 1 mm,N1,14000,216.0,218.0,0.6727093403311102
+Double injection 1 mm,N1,14000,218.0,220.0,0.7200094598715507
+Double injection 1 mm,N1,14000,220.0,222.0,0.738368201828596
+Double injection 1 mm,N1,14000,222.0,224.0,0.7125549508429394
+Double injection 1 mm,N1,14000,224.0,226.0,0.8015617709552636
+Double injection 1 mm,N1,14000,226.0,228.0,0.7930994127184601
+Double injection 1 mm,N1,14000,228.0,230.0,0.8108813684614411
+Double injection 1 mm,N1,14000,230.0,232.0,0.8838203916158598
+Double injection 1 mm,N1,14000,232.0,234.0,0.8920081256790162
+Double injection 1 mm,N1,14000,234.0,236.0,0.9117229926133881
+Double injection 1 mm,N1,14000,236.0,238.0,0.9279988445180862
+Double injection 1 mm,N1,14000,238.0,240.0,0.8848005374525272
+Double injection 1 mm,N1,14000,240.0,242.0,0.8677467526738312
+Double injection 1 mm,N1,14000,242.0,244.0,0.8369060207410399
+Double injection 1 mm,N1,14000,244.0,246.0,0.792723829545313
+Double injection 1 mm,N1,14000,246.0,248.0,0.7599513728450304
+Double injection 1 mm,N1,14000,248.0,250.0,0.750971358914363
+Double injection 1 mm,N1,14000,250.0,252.0,0.6012430526575052
+Double injection 1 mm,N1,14000,252.0,254.0,0.5050746721087478
+Double injection 1 mm,N1,14000,254.0,256.0,0.3349121898812619
+Double injection 1 mm,N1,14000,256.0,258.0,0.15974147233587743
+Double injection 1 mm,N1,14000,258.0,260.0,0.03613297729030407
+Double injection 1 mm,N1,14000,260.0,262.0,2.7656177408630356e-05
+Double injection 1 mm,N1,14000,262.0,264.0,0.0
+Double injection 1 mm,N1,14000,264.0,266.0,0.0
+Double injection 1 mm,N1,14000,266.0,268.0,0.0
+Double injection 1 mm,N1,14000,268.0,270.0,0.0
+Double injection 1 mm,N1,14000,270.0,272.0,0.0
+Double injection 1 mm,N1,14000,272.0,274.0,0.0
+Double injection 1 mm,N1,14000,274.0,276.0,0.0
+Double injection 1 mm,N1,14000,276.0,278.0,0.0
+Double injection 1 mm,N1,14000,278.0,280.0,0.0
+Double injection 1 mm,N1,14000,280.0,282.0,0.0
+Double injection 1 mm,N1,14000,282.0,284.0,0.0
+Double injection 1 mm,N2,14000,0.0,2.0,0.0
+Double injection 1 mm,N2,14000,2.0,4.0,0.0
+Double injection 1 mm,N2,14000,4.0,6.0,0.0
+Double injection 1 mm,N2,14000,6.0,8.0,0.0
+Double injection 1 mm,N2,14000,8.0,10.0,0.0
+Double injection 1 mm,N2,14000,10.0,12.0,0.0
+Double injection 1 mm,N2,14000,12.0,14.0,0.0
+Double injection 1 mm,N2,14000,14.0,16.0,0.0
+Double injection 1 mm,N2,14000,16.0,18.0,0.0
+Double injection 1 mm,N2,14000,18.0,20.0,0.0
+Double injection 1 mm,N2,14000,20.0,22.0,0.0
+Double injection 1 mm,N2,14000,22.0,24.0,0.0
+Double injection 1 mm,N2,14000,24.0,26.0,0.0
+Double injection 1 mm,N2,14000,26.0,28.0,0.0
+Double injection 1 mm,N2,14000,28.0,30.0,0.0
+Double injection 1 mm,N2,14000,30.0,32.0,0.0
+Double injection 1 mm,N2,14000,32.0,34.0,0.0
+Double injection 1 mm,N2,14000,34.0,36.0,0.0
+Double injection 1 mm,N2,14000,36.0,38.0,0.0
+Double injection 1 mm,N2,14000,38.0,40.0,0.0
+Double injection 1 mm,N2,14000,40.0,42.0,0.0
+Double injection 1 mm,N2,14000,42.0,44.0,0.0
+Double injection 1 mm,N2,14000,44.0,46.0,0.0
+Double injection 1 mm,N2,14000,46.0,48.0,0.0
+Double injection 1 mm,N2,14000,48.0,50.0,0.0
+Double injection 1 mm,N2,14000,50.0,52.0,0.0
+Double injection 1 mm,N2,14000,52.0,54.0,0.0
+Double injection 1 mm,N2,14000,54.0,56.0,0.0
+Double injection 1 mm,N2,14000,56.0,58.0,0.0
+Double injection 1 mm,N2,14000,58.0,60.0,0.0
+Double injection 1 mm,N2,14000,60.0,62.0,0.0
+Double injection 1 mm,N2,14000,62.0,64.0,0.0
+Double injection 1 mm,N2,14000,64.0,66.0,0.0
+Double injection 1 mm,N2,14000,66.0,68.0,0.0
+Double injection 1 mm,N2,14000,68.0,70.0,0.0
+Double injection 1 mm,N2,14000,70.0,72.0,0.0
+Double injection 1 mm,N2,14000,72.0,74.0,0.0
+Double injection 1 mm,N2,14000,74.0,76.0,0.0
+Double injection 1 mm,N2,14000,76.0,78.0,0.0
+Double injection 1 mm,N2,14000,78.0,80.0,0.0
+Double injection 1 mm,N2,14000,80.0,82.0,0.0
+Double injection 1 mm,N2,14000,82.0,84.0,0.0
+Double injection 1 mm,N2,14000,84.0,86.0,0.0
+Double injection 1 mm,N2,14000,86.0,88.0,0.0
+Double injection 1 mm,N2,14000,88.0,90.0,0.0
+Double injection 1 mm,N2,14000,90.0,92.0,0.0
+Double injection 1 mm,N2,14000,92.0,94.0,0.0
+Double injection 1 mm,N2,14000,94.0,96.0,0.0
+Double injection 1 mm,N2,14000,96.0,98.0,0.0
+Double injection 1 mm,N2,14000,98.0,100.0,0.0
+Double injection 1 mm,N2,14000,100.0,102.0,0.0
+Double injection 1 mm,N2,14000,102.0,104.0,0.0
+Double injection 1 mm,N2,14000,104.0,106.0,0.0001255793112033379
+Double injection 1 mm,N2,14000,106.0,108.0,0.0006238140597579118
+Double injection 1 mm,N2,14000,108.0,110.0,0.0028125455150865425
+Double injection 1 mm,N2,14000,110.0,112.0,0.01427050894155027
+Double injection 1 mm,N2,14000,112.0,114.0,0.04082945458660987
+Double injection 1 mm,N2,14000,114.0,116.0,0.0710841315198534
+Double injection 1 mm,N2,14000,116.0,118.0,0.0901459056646289
+Double injection 1 mm,N2,14000,118.0,120.0,0.12171889777983902
+Double injection 1 mm,N2,14000,120.0,122.0,0.19136611614621513
+Double injection 1 mm,N2,14000,122.0,124.0,0.4371732533829794
+Double injection 1 mm,N2,14000,124.0,126.0,1.0091221291005699
+Double injection 1 mm,N2,14000,126.0,128.0,1.5469861784699015
+Double injection 1 mm,N2,14000,128.0,130.0,1.7506085616682117
+Double injection 1 mm,N2,14000,130.0,132.0,1.8654545603753494
+Double injection 1 mm,N2,14000,132.0,134.0,1.9293687874415353
+Double injection 1 mm,N2,14000,134.0,136.0,1.8795908275905244
+Double injection 1 mm,N2,14000,136.0,138.0,1.6082860319565402
+Double injection 1 mm,N2,14000,138.0,140.0,0.97889719812785
+Double injection 1 mm,N2,14000,140.0,142.0,0.45401635947985497
+Double injection 1 mm,N2,14000,142.0,144.0,0.25458516443968726
+Double injection 1 mm,N2,14000,144.0,146.0,0.20910337168627535
+Double injection 1 mm,N2,14000,146.0,148.0,0.18100485503420316
+Double injection 1 mm,N2,14000,148.0,150.0,0.15002829820257624
+Double injection 1 mm,N2,14000,150.0,152.0,0.14319554687279812
+Double injection 1 mm,N2,14000,152.0,154.0,0.1343406213034939
+Double injection 1 mm,N2,14000,154.0,156.0,0.11476933733033334
+Double injection 1 mm,N2,14000,156.0,158.0,0.08880430454185095
+Double injection 1 mm,N2,14000,158.0,160.0,0.05548846280155395
+Double injection 1 mm,N2,14000,160.0,162.0,0.02340924599846872
+Double injection 1 mm,N2,14000,162.0,164.0,0.0009514908334047334
+Double injection 1 mm,N2,14000,164.0,166.0,0.0
+Double injection 1 mm,N2,14000,166.0,168.0,0.0
+Double injection 1 mm,N2,14000,168.0,170.0,0.0
+Double injection 1 mm,N2,14000,170.0,172.0,0.0
+Double injection 1 mm,N2,14000,172.0,174.0,0.0
+Double injection 1 mm,N2,14000,174.0,176.0,0.0
+Double injection 1 mm,N2,14000,176.0,178.0,0.0
+Double injection 1 mm,N2,14000,178.0,180.0,0.0
+Double injection 1 mm,N2,14000,180.0,182.0,0.0
+Double injection 1 mm,N2,14000,182.0,184.0,0.0
+Double injection 1 mm,N2,14000,184.0,186.0,0.0
+Double injection 1 mm,N2,14000,186.0,188.0,0.0
+Double injection 1 mm,N2,14000,188.0,190.0,0.0
+Double injection 1 mm,N2,14000,190.0,192.0,0.0
+Double injection 1 mm,N2,14000,192.0,194.0,0.0
+Double injection 1 mm,N2,14000,194.0,196.0,0.0
+Double injection 1 mm,N2,14000,196.0,198.0,0.0
+Double injection 1 mm,N2,14000,198.0,200.0,0.0
+Double injection 1 mm,N2,14000,200.0,202.0,0.0
+Double injection 1 mm,N2,14000,202.0,204.0,0.0
+Double injection 1 mm,N2,14000,204.0,206.0,0.0
+Double injection 1 mm,N2,14000,206.0,208.0,0.0
+Double injection 1 mm,N2,14000,208.0,210.0,0.0
+Double injection 1 mm,N2,14000,210.0,212.0,0.0
+Double injection 1 mm,N2,14000,212.0,214.0,0.0
+Double injection 1 mm,N2,14000,214.0,216.0,0.0
+Double injection 1 mm,N2,14000,216.0,218.0,0.0
+Double injection 1 mm,N2,14000,218.0,220.0,0.0
+Double injection 1 mm,N2,14000,220.0,222.0,0.0
+Double injection 1 mm,N2,14000,222.0,224.0,0.0
+Double injection 1 mm,N2,14000,224.0,226.0,0.0
+Double injection 1 mm,N2,14000,226.0,228.0,0.0
+Double injection 1 mm,N2,14000,228.0,230.0,0.0
+Double injection 1 mm,N2,14000,230.0,232.0,0.0
+Double injection 1 mm,N2,14000,232.0,234.0,0.0
+Double injection 1 mm,N2,14000,234.0,236.0,0.0
+Double injection 1 mm,N2,14000,236.0,238.0,0.0
+Double injection 1 mm,N2,14000,238.0,240.0,0.0
+Double injection 1 mm,N2,14000,240.0,242.0,0.0
+Double injection 1 mm,N2,14000,242.0,244.0,0.0
+Double injection 1 mm,N2,14000,244.0,246.0,0.0
+Double injection 1 mm,N2,14000,246.0,248.0,0.0
+Double injection 1 mm,N2,14000,248.0,250.0,0.0
+Double injection 1 mm,N2,14000,250.0,252.0,0.0
+Double injection 1 mm,N2,14000,252.0,254.0,0.0
+Double injection 1 mm,N2,14000,254.0,256.0,0.0
+Double injection 1 mm,N2,14000,256.0,258.0,0.0
+Double injection 1 mm,N2,14000,258.0,260.0,0.0
+Double injection 1 mm,N2,14000,260.0,262.0,0.0
+Double injection 1 mm,N2,14000,262.0,264.0,0.0
+Double injection 1 mm,N2,14000,264.0,266.0,0.0
+Double injection 1 mm,N2,14000,266.0,268.0,0.0
+Double injection 1 mm,N2,14000,268.0,270.0,0.0
+Double injection 1 mm,N2,14000,270.0,272.0,0.0
+Double injection 1 mm,N2,14000,272.0,274.0,0.0
+Double injection 1 mm,N2,14000,274.0,276.0,0.0
+Double injection 1 mm,N2,14000,276.0,278.0,0.0
+Double injection 1 mm,N2,14000,278.0,280.0,0.0
+Double injection 1 mm,N2,14000,280.0,282.0,0.0
+Double injection 1 mm,N2,14000,282.0,284.0,0.0
+Restricted control,N1,14000,0.0,2.0,0.0
+Restricted control,N1,14000,2.0,4.0,0.0
+Restricted control,N1,14000,4.0,6.0,0.0
+Restricted control,N1,14000,6.0,8.0,0.0
+Restricted control,N1,14000,8.0,10.0,0.0
+Restricted control,N1,14000,10.0,12.0,0.0
+Restricted control,N1,14000,12.0,14.0,0.0
+Restricted control,N1,14000,14.0,16.0,0.0
+Restricted control,N1,14000,16.0,18.0,0.0
+Restricted control,N1,14000,18.0,20.0,0.0
+Restricted control,N1,14000,20.0,22.0,0.005189314225079246
+Restricted control,N1,14000,22.0,24.0,0.006813911002505155
+Restricted control,N1,14000,24.0,26.0,0.0030495343836482135
+Restricted control,N1,14000,26.0,28.0,0.0036608271075518287
+Restricted control,N1,14000,28.0,30.0,0.007605918140850595
+Restricted control,N1,14000,30.0,32.0,0.0024791092330424744
+Restricted control,N1,14000,32.0,34.0,0.002453240362757625
+Restricted control,N1,14000,34.0,36.0,0.006271024133521645
+Restricted control,N1,14000,36.0,38.0,0.0053165143249285715
+Restricted control,N1,14000,38.0,40.0,0.013338473809288251
+Restricted control,N1,14000,40.0,42.0,0.012300337876018204
+Restricted control,N1,14000,42.0,44.0,0.024321970625638248
+Restricted control,N1,14000,44.0,46.0,0.04356144463277853
+Restricted control,N1,14000,46.0,48.0,0.06376671323449837
+Restricted control,N1,14000,48.0,50.0,0.05112081500056617
+Restricted control,N1,14000,50.0,52.0,0.060388336257578834
+Restricted control,N1,14000,52.0,54.0,0.05092949791491247
+Restricted control,N1,14000,54.0,56.0,0.05382597935968475
+Restricted control,N1,14000,56.0,58.0,0.06443876323975323
+Restricted control,N1,14000,58.0,60.0,0.06605554990861146
+Restricted control,N1,14000,60.0,62.0,0.07781429064593348
+Restricted control,N1,14000,62.0,64.0,0.09697873110155764
+Restricted control,N1,14000,64.0,66.0,0.08657217148319662
+Restricted control,N1,14000,66.0,68.0,0.0956244173047337
+Restricted control,N1,14000,68.0,70.0,0.07006762990778248
+Restricted control,N1,14000,70.0,72.0,0.056371090352070774
+Restricted control,N1,14000,72.0,74.0,0.041022723019294105
+Restricted control,N1,14000,74.0,76.0,0.030996430969471467
+Restricted control,N1,14000,76.0,78.0,0.01077456821935141
+Restricted control,N1,14000,78.0,80.0,0.0017996494171304
+Restricted control,N1,14000,80.0,82.0,7.580187588729359e-10
+Restricted control,N1,14000,82.0,84.0,0.00011129032053691645
+Restricted control,N1,14000,84.0,86.0,0.0
+Restricted control,N1,14000,86.0,88.0,0.0
+Restricted control,N1,14000,88.0,90.0,0.0
+Restricted control,N1,14000,90.0,92.0,0.0
+Restricted control,N1,14000,92.0,94.0,0.0
+Restricted control,N1,14000,94.0,96.0,0.0
+Restricted control,N1,14000,96.0,98.0,0.0
+Restricted control,N1,14000,98.0,100.0,0.0
+Restricted control,N1,14000,100.0,102.0,0.0
+Restricted control,N1,14000,102.0,104.0,0.0
+Restricted control,N1,14000,104.0,106.0,0.0
+Restricted control,N1,14000,106.0,108.0,0.0
+Restricted control,N1,14000,108.0,110.0,0.0
+Restricted control,N1,14000,110.0,112.0,0.0
+Restricted control,N1,14000,112.0,114.0,0.0
+Restricted control,N1,14000,114.0,116.0,0.0
+Restricted control,N1,14000,116.0,118.0,0.0
+Restricted control,N1,14000,118.0,120.0,0.0
+Restricted control,N1,14000,120.0,122.0,0.0
+Restricted control,N1,14000,122.0,124.0,0.0
+Restricted control,N1,14000,124.0,126.0,0.0
+Restricted control,N1,14000,126.0,128.0,0.0
+Restricted control,N1,14000,128.0,130.0,0.0
+Restricted control,N1,14000,130.0,132.0,0.0
+Restricted control,N1,14000,132.0,134.0,0.0
+Restricted control,N1,14000,134.0,136.0,0.0
+Restricted control,N1,14000,136.0,138.0,0.0
+Restricted control,N1,14000,138.0,140.0,0.0
+Restricted control,N1,14000,140.0,142.0,0.0
+Restricted control,N1,14000,142.0,144.0,0.0002642485062254174
+Restricted control,N1,14000,144.0,146.0,4.603812367509619e-05
+Restricted control,N1,14000,146.0,148.0,5.254022148326598e-05
+Restricted control,N1,14000,148.0,150.0,9.84422412253494e-06
+Restricted control,N1,14000,150.0,152.0,0.0003145335435283947
+Restricted control,N1,14000,152.0,154.0,0.0004606210876836325
+Restricted control,N1,14000,154.0,156.0,0.0009402738418238243
+Restricted control,N1,14000,156.0,158.0,0.0016778178008034494
+Restricted control,N1,14000,158.0,160.0,0.0015675093131362061
+Restricted control,N1,14000,160.0,162.0,0.0038548544195147194
+Restricted control,N1,14000,162.0,164.0,0.00026015431079540186
+Restricted control,N1,14000,164.0,166.0,0.002532045946178174
+Restricted control,N1,14000,166.0,168.0,0.006765952555278121
+Restricted control,N1,14000,168.0,170.0,0.0039302487286287935
+Restricted control,N1,14000,170.0,172.0,0.007136520442796668
+Restricted control,N1,14000,172.0,174.0,0.006897592163340516
+Restricted control,N1,14000,174.0,176.0,0.00412027193803155
+Restricted control,N1,14000,176.0,178.0,0.004577204300350246
+Restricted control,N1,14000,178.0,180.0,0.012331788915782571
+Restricted control,N1,14000,180.0,182.0,0.014771469099917667
+Restricted control,N1,14000,182.0,184.0,0.01800306891801373
+Restricted control,N1,14000,184.0,186.0,0.03148504737679736
+Restricted control,N1,14000,186.0,188.0,0.02851557789083392
+Restricted control,N1,14000,188.0,190.0,0.033926229724869916
+Restricted control,N1,14000,190.0,192.0,0.05476110571242332
+Restricted control,N1,14000,192.0,194.0,0.057884923318860526
+Restricted control,N1,14000,194.0,196.0,0.08605128864214961
+Restricted control,N1,14000,196.0,198.0,0.11631963302037929
+Restricted control,N1,14000,198.0,200.0,0.17398991840430966
+Restricted control,N1,14000,200.0,202.0,0.18582762146148157
+Restricted control,N1,14000,202.0,204.0,0.23185172513147734
+Restricted control,N1,14000,204.0,206.0,0.2774013538314808
+Restricted control,N1,14000,206.0,208.0,0.35597421799106455
+Restricted control,N1,14000,208.0,210.0,0.4229675842332168
+Restricted control,N1,14000,210.0,212.0,0.5140430810589982
+Restricted control,N1,14000,212.0,214.0,0.5587176868152426
+Restricted control,N1,14000,214.0,216.0,0.6185718058723362
+Restricted control,N1,14000,216.0,218.0,0.6479577496506304
+Restricted control,N1,14000,218.0,220.0,0.6345719095545244
+Restricted control,N1,14000,220.0,222.0,0.7164770737178214
+Restricted control,N1,14000,222.0,224.0,0.7747148177789738
+Restricted control,N1,14000,224.0,226.0,0.8547145545089201
+Restricted control,N1,14000,226.0,228.0,0.8224966388245729
+Restricted control,N1,14000,228.0,230.0,0.9291297860412921
+Restricted control,N1,14000,230.0,232.0,1.0080605798052726
+Restricted control,N1,14000,232.0,234.0,0.971033753975524
+Restricted control,N1,14000,234.0,236.0,1.054204095453068
+Restricted control,N1,14000,236.0,238.0,1.0351120891963497
+Restricted control,N1,14000,238.0,240.0,1.0139501784928378
+Restricted control,N1,14000,240.0,242.0,1.0117160033394708
+Restricted control,N1,14000,242.0,244.0,0.9650857295512232
+Restricted control,N1,14000,244.0,246.0,0.9147395137052214
+Restricted control,N1,14000,246.0,248.0,0.9284077572803042
+Restricted control,N1,14000,248.0,250.0,0.7844593496959327
+Restricted control,N1,14000,250.0,252.0,0.7321548919453917
+Restricted control,N1,14000,252.0,254.0,0.6003881130836675
+Restricted control,N1,14000,254.0,256.0,0.46487141743699567
+Restricted control,N1,14000,256.0,258.0,0.27352755482301916
+Restricted control,N1,14000,258.0,260.0,0.11163659044620644
+Restricted control,N1,14000,260.0,262.0,0.003000806847484938
+Restricted control,N1,14000,262.0,264.0,0.0
+Restricted control,N1,14000,264.0,266.0,0.0
+Restricted control,N1,14000,266.0,268.0,0.0
+Restricted control,N1,14000,268.0,270.0,0.0
+Restricted control,N1,14000,270.0,272.0,0.0
+Restricted control,N1,14000,272.0,274.0,0.0
+Restricted control,N1,14000,274.0,276.0,0.0
+Restricted control,N1,14000,276.0,278.0,0.0
+Restricted control,N1,14000,278.0,280.0,0.0
+Restricted control,N1,14000,280.0,282.0,0.0
+Restricted control,N1,14000,282.0,284.0,0.0
+Flat pre-K,N1,14000,0.0,2.0,0.0
+Flat pre-K,N1,14000,2.0,4.0,0.0
+Flat pre-K,N1,14000,4.0,6.0,0.0
+Flat pre-K,N1,14000,6.0,8.0,0.0
+Flat pre-K,N1,14000,8.0,10.0,0.0
+Flat pre-K,N1,14000,10.0,12.0,0.0
+Flat pre-K,N1,14000,12.0,14.0,0.0
+Flat pre-K,N1,14000,14.0,16.0,0.0
+Flat pre-K,N1,14000,16.0,18.0,0.0
+Flat pre-K,N1,14000,18.0,20.0,0.0
+Flat pre-K,N1,14000,20.0,22.0,1.5231383442953603
+Flat pre-K,N1,14000,22.0,24.0,1.2941153124212657
+Flat pre-K,N1,14000,24.0,26.0,1.2132209249334656
+Flat pre-K,N1,14000,26.0,28.0,1.1873379030493414
+Flat pre-K,N1,14000,28.0,30.0,1.097256556246763
+Flat pre-K,N1,14000,30.0,32.0,1.035087138720912
+Flat pre-K,N1,14000,32.0,34.0,1.0443863286147543
+Flat pre-K,N1,14000,34.0,36.0,1.0325850638391145
+Flat pre-K,N1,14000,36.0,38.0,0.9936069468501181
+Flat pre-K,N1,14000,38.0,40.0,0.9740541381373671
+Flat pre-K,N1,14000,40.0,42.0,0.9886879424861821
+Flat pre-K,N1,14000,42.0,44.0,0.879066309920832
+Flat pre-K,N1,14000,44.0,46.0,0.8744987467385084
+Flat pre-K,N1,14000,46.0,48.0,0.9257927214576362
+Flat pre-K,N1,14000,48.0,50.0,0.886853349773391
+Flat pre-K,N1,14000,50.0,52.0,0.9101127002227809
+Flat pre-K,N1,14000,52.0,54.0,0.9285717356428655
+Flat pre-K,N1,14000,54.0,56.0,0.9137451561604983
+Flat pre-K,N1,14000,56.0,58.0,0.847318148970789
+Flat pre-K,N1,14000,58.0,60.0,0.8676865602886004
+Flat pre-K,N1,14000,60.0,62.0,0.8430493730721267
+Flat pre-K,N1,14000,62.0,64.0,0.8617762959128221
+Flat pre-K,N1,14000,64.0,66.0,0.8384423397324277
+Flat pre-K,N1,14000,66.0,68.0,0.7753973768178568
+Flat pre-K,N1,14000,68.0,70.0,0.8338234184493025
+Flat pre-K,N1,14000,70.0,72.0,0.8034286938232214
+Flat pre-K,N1,14000,72.0,74.0,0.7772210543035492
+Flat pre-K,N1,14000,74.0,76.0,0.8296097335753458
+Flat pre-K,N1,14000,76.0,78.0,0.7698050283288644
+Flat pre-K,N1,14000,78.0,80.0,0.8111255037011418
+Flat pre-K,N1,14000,80.0,82.0,0.7008209885379486
+Flat pre-K,N1,14000,82.0,84.0,0.794777004499732
+Flat pre-K,N1,14000,84.0,86.0,0.789551100863136
+Flat pre-K,N1,14000,86.0,88.0,0.7739178045457216
+Flat pre-K,N1,14000,88.0,90.0,0.7604062416754829
+Flat pre-K,N1,14000,90.0,92.0,0.8030740010794446
+Flat pre-K,N1,14000,92.0,94.0,0.7520295605931366
+Flat pre-K,N1,14000,94.0,96.0,0.7619862974281872
+Flat pre-K,N1,14000,96.0,98.0,0.7486250182968135
+Flat pre-K,N1,14000,98.0,100.0,0.751520118136753
+Flat pre-K,N1,14000,100.0,102.0,0.7208596007359844
+Flat pre-K,N1,14000,102.0,104.0,0.795943579293457
+Flat pre-K,N1,14000,104.0,106.0,0.7667203364766095
+Flat pre-K,N1,14000,106.0,108.0,0.7491832064243269
+Flat pre-K,N1,14000,108.0,110.0,0.7717998144372373
+Flat pre-K,N1,14000,110.0,112.0,0.7367591882883531
+Flat pre-K,N1,14000,112.0,114.0,0.7281089082229713
+Flat pre-K,N1,14000,114.0,116.0,0.7436113581828749
+Flat pre-K,N1,14000,116.0,118.0,0.7142717595417025
+Flat pre-K,N1,14000,118.0,120.0,0.7081386809533115
+Flat pre-K,N1,14000,120.0,122.0,0.7124721700049506
+Flat pre-K,N1,14000,122.0,124.0,0.7573769171953231
+Flat pre-K,N1,14000,124.0,126.0,0.7469655313689216
+Flat pre-K,N1,14000,126.0,128.0,0.7247963885742266
+Flat pre-K,N1,14000,128.0,130.0,0.7352923094325234
+Flat pre-K,N1,14000,130.0,132.0,0.7584745699729751
+Flat pre-K,N1,14000,132.0,134.0,0.7355663205312979
+Flat pre-K,N1,14000,134.0,136.0,0.8167223081014185
+Flat pre-K,N1,14000,136.0,138.0,0.8028030129436416
+Flat pre-K,N1,14000,138.0,140.0,0.7946632200206736
+Flat pre-K,N1,14000,140.0,142.0,0.7235464710064008
+Flat pre-K,N1,14000,142.0,144.0,0.7943899999631725
+Flat pre-K,N1,14000,144.0,146.0,0.7942216410172094
+Flat pre-K,N1,14000,146.0,148.0,0.762834759274341
+Flat pre-K,N1,14000,148.0,150.0,0.8024153193993513
+Flat pre-K,N1,14000,150.0,152.0,0.778100605655645
+Flat pre-K,N1,14000,152.0,154.0,0.8130999914960313
+Flat pre-K,N1,14000,154.0,156.0,0.7971090910506788
+Flat pre-K,N1,14000,156.0,158.0,0.8154255568556437
+Flat pre-K,N1,14000,158.0,160.0,0.8668358405893599
+Flat pre-K,N1,14000,160.0,162.0,0.8545525880374498
+Flat pre-K,N1,14000,162.0,164.0,0.8585183555303786
+Flat pre-K,N1,14000,164.0,166.0,0.8599109163648393
+Flat pre-K,N1,14000,166.0,168.0,0.839070924270203
+Flat pre-K,N1,14000,168.0,170.0,0.8733942249702125
+Flat pre-K,N1,14000,170.0,172.0,0.839536090006618
+Flat pre-K,N1,14000,172.0,174.0,0.9022579982139547
+Flat pre-K,N1,14000,174.0,176.0,0.8513884498351842
+Flat pre-K,N1,14000,176.0,178.0,0.8819936127977286
+Flat pre-K,N1,14000,178.0,180.0,0.8638080294011274
+Flat pre-K,N1,14000,180.0,182.0,0.8500805383173287
+Flat pre-K,N1,14000,182.0,184.0,0.8518398813593819
+Flat pre-K,N1,14000,184.0,186.0,0.7768264276393495
+Flat pre-K,N1,14000,186.0,188.0,0.7681168174360238
+Flat pre-K,N1,14000,188.0,190.0,0.6460607395806761
+Flat pre-K,N1,14000,190.0,192.0,0.5567090711329996
+Flat pre-K,N1,14000,192.0,194.0,0.3900627908454055
+Flat pre-K,N1,14000,194.0,196.0,0.2573559570864603
+Flat pre-K,N1,14000,196.0,198.0,0.06054048907108722
+Flat pre-K,N1,14000,198.0,200.0,2.426699902002838e-05
+Flat pre-K,N1,14000,200.0,202.0,0.0
+Flat pre-K,N1,14000,202.0,204.0,0.0
+Flat pre-K,N1,14000,204.0,206.0,0.0
+Flat pre-K,N1,14000,206.0,208.0,0.0
+Flat pre-K,N1,14000,208.0,210.0,0.0
+Flat pre-K,N1,14000,210.0,212.0,0.0
+Flat pre-K,N1,14000,212.0,214.0,0.0
+Flat pre-K,N1,14000,214.0,216.0,0.0
+Flat pre-K,N1,14000,216.0,218.0,0.0
+Flat pre-K,N1,14000,218.0,220.0,0.0
+Flat pre-K,N1,14000,220.0,222.0,0.0
+Flat pre-K,N1,14000,222.0,224.0,0.0
+Flat pre-K,N1,14000,224.0,226.0,0.0
+Flat pre-K,N1,14000,226.0,228.0,0.0
+Flat pre-K,N1,14000,228.0,230.0,0.0
+Flat pre-K,N1,14000,230.0,232.0,0.0
+Flat pre-K,N1,14000,232.0,234.0,0.0
+Flat pre-K,N1,14000,234.0,236.0,0.0
+Flat pre-K,N1,14000,236.0,238.0,0.0
+Flat pre-K,N1,14000,238.0,240.0,0.0
+Flat pre-K,N1,14000,240.0,242.0,0.0
+Flat pre-K,N1,14000,242.0,244.0,0.0
+Flat pre-K,N1,14000,244.0,246.0,0.0
+Flat pre-K,N1,14000,246.0,248.0,0.0
+Flat pre-K,N1,14000,248.0,250.0,0.0
+Flat pre-K,N1,14000,250.0,252.0,0.0
+Flat pre-K,N1,14000,252.0,254.0,0.0
+Flat pre-K,N1,14000,254.0,256.0,0.0
+Flat pre-K,N1,14000,256.0,258.0,0.0
+Flat pre-K,N1,14000,258.0,260.0,0.0
+Flat pre-K,N1,14000,260.0,262.0,0.0
+Flat pre-K,N1,14000,262.0,264.0,0.0
+Flat pre-K,N1,14000,264.0,266.0,0.0
+Flat pre-K,N1,14000,266.0,268.0,0.0
+Flat pre-K,N1,14000,268.0,270.0,0.0
+Flat pre-K,N1,14000,270.0,272.0,0.0
+Flat pre-K,N1,14000,272.0,274.0,0.0
+Flat pre-K,N1,14000,274.0,276.0,0.0
+Flat pre-K,N1,14000,276.0,278.0,0.0
+Flat pre-K,N1,14000,278.0,280.0,0.0
+Flat pre-K,N1,14000,280.0,282.0,0.0
+Flat pre-K,N1,14000,282.0,284.0,0.0
+Double injection 1 mm,N1,18000,0.0,2.0,0.0
+Double injection 1 mm,N1,18000,2.0,4.0,0.0
+Double injection 1 mm,N1,18000,4.0,6.0,0.0
+Double injection 1 mm,N1,18000,6.0,8.0,0.0
+Double injection 1 mm,N1,18000,8.0,10.0,0.0
+Double injection 1 mm,N1,18000,10.0,12.0,0.0
+Double injection 1 mm,N1,18000,12.0,14.0,0.0
+Double injection 1 mm,N1,18000,14.0,16.0,0.0
+Double injection 1 mm,N1,18000,16.0,18.0,0.0
+Double injection 1 mm,N1,18000,18.0,20.0,0.0
+Double injection 1 mm,N1,18000,20.0,22.0,0.0002549765636146032
+Double injection 1 mm,N1,18000,22.0,24.0,0.0004440599675239879
+Double injection 1 mm,N1,18000,24.0,26.0,0.0016027599094115613
+Double injection 1 mm,N1,18000,26.0,28.0,0.00017487488916456857
+Double injection 1 mm,N1,18000,28.0,30.0,0.0
+Double injection 1 mm,N1,18000,30.0,32.0,0.0
+Double injection 1 mm,N1,18000,32.0,34.0,0.0
+Double injection 1 mm,N1,18000,34.0,36.0,0.0
+Double injection 1 mm,N1,18000,36.0,38.0,0.0
+Double injection 1 mm,N1,18000,38.0,40.0,0.0
+Double injection 1 mm,N1,18000,40.0,42.0,0.0
+Double injection 1 mm,N1,18000,42.0,44.0,0.0
+Double injection 1 mm,N1,18000,44.0,46.0,0.0
+Double injection 1 mm,N1,18000,46.0,48.0,0.0
+Double injection 1 mm,N1,18000,48.0,50.0,0.0
+Double injection 1 mm,N1,18000,50.0,52.0,0.0
+Double injection 1 mm,N1,18000,52.0,54.0,0.0
+Double injection 1 mm,N1,18000,54.0,56.0,0.0
+Double injection 1 mm,N1,18000,56.0,58.0,0.0
+Double injection 1 mm,N1,18000,58.0,60.0,0.0010381359332700727
+Double injection 1 mm,N1,18000,60.0,62.0,0.0
+Double injection 1 mm,N1,18000,62.0,64.0,0.0
+Double injection 1 mm,N1,18000,64.0,66.0,0.0
+Double injection 1 mm,N1,18000,66.0,68.0,0.0
+Double injection 1 mm,N1,18000,68.0,70.0,0.0
+Double injection 1 mm,N1,18000,70.0,72.0,0.0
+Double injection 1 mm,N1,18000,72.0,74.0,0.0
+Double injection 1 mm,N1,18000,74.0,76.0,0.0
+Double injection 1 mm,N1,18000,76.0,78.0,0.0
+Double injection 1 mm,N1,18000,78.0,80.0,0.0
+Double injection 1 mm,N1,18000,80.0,82.0,0.0
+Double injection 1 mm,N1,18000,82.0,84.0,0.0
+Double injection 1 mm,N1,18000,84.0,86.0,0.0
+Double injection 1 mm,N1,18000,86.0,88.0,0.0
+Double injection 1 mm,N1,18000,88.0,90.0,0.0
+Double injection 1 mm,N1,18000,90.0,92.0,0.0
+Double injection 1 mm,N1,18000,92.0,94.0,0.0
+Double injection 1 mm,N1,18000,94.0,96.0,0.0
+Double injection 1 mm,N1,18000,96.0,98.0,0.0
+Double injection 1 mm,N1,18000,98.0,100.0,0.0
+Double injection 1 mm,N1,18000,100.0,102.0,0.0
+Double injection 1 mm,N1,18000,102.0,104.0,0.0
+Double injection 1 mm,N1,18000,104.0,106.0,0.0
+Double injection 1 mm,N1,18000,106.0,108.0,0.0
+Double injection 1 mm,N1,18000,108.0,110.0,0.0
+Double injection 1 mm,N1,18000,110.0,112.0,0.0
+Double injection 1 mm,N1,18000,112.0,114.0,0.0
+Double injection 1 mm,N1,18000,114.0,116.0,0.0
+Double injection 1 mm,N1,18000,116.0,118.0,0.0
+Double injection 1 mm,N1,18000,118.0,120.0,0.0
+Double injection 1 mm,N1,18000,120.0,122.0,0.0
+Double injection 1 mm,N1,18000,122.0,124.0,0.0
+Double injection 1 mm,N1,18000,124.0,126.0,0.0
+Double injection 1 mm,N1,18000,126.0,128.0,0.0
+Double injection 1 mm,N1,18000,128.0,130.0,0.0
+Double injection 1 mm,N1,18000,130.0,132.0,0.0
+Double injection 1 mm,N1,18000,132.0,134.0,0.0
+Double injection 1 mm,N1,18000,134.0,136.0,0.0
+Double injection 1 mm,N1,18000,136.0,138.0,0.0
+Double injection 1 mm,N1,18000,138.0,140.0,0.0
+Double injection 1 mm,N1,18000,140.0,142.0,0.0
+Double injection 1 mm,N1,18000,142.0,144.0,0.0
+Double injection 1 mm,N1,18000,144.0,146.0,0.0
+Double injection 1 mm,N1,18000,146.0,148.0,0.0
+Double injection 1 mm,N1,18000,148.0,150.0,0.0
+Double injection 1 mm,N1,18000,150.0,152.0,0.0
+Double injection 1 mm,N1,18000,152.0,154.0,0.0
+Double injection 1 mm,N1,18000,154.0,156.0,0.0
+Double injection 1 mm,N1,18000,156.0,158.0,0.0
+Double injection 1 mm,N1,18000,158.0,160.0,0.0004302334644558977
+Double injection 1 mm,N1,18000,160.0,162.0,0.0010625591733785964
+Double injection 1 mm,N1,18000,162.0,164.0,8.57358900687756e-06
+Double injection 1 mm,N1,18000,164.0,166.0,0.00033576410601894764
+Double injection 1 mm,N1,18000,166.0,168.0,0.0009788789966540682
+Double injection 1 mm,N1,18000,168.0,170.0,0.0003421864487522979
+Double injection 1 mm,N1,18000,170.0,172.0,0.0020154206673732846
+Double injection 1 mm,N1,18000,172.0,174.0,0.0022389155925953592
+Double injection 1 mm,N1,18000,174.0,176.0,0.0034442445917564
+Double injection 1 mm,N1,18000,176.0,178.0,0.0047717825704487425
+Double injection 1 mm,N1,18000,178.0,180.0,0.001254460678942925
+Double injection 1 mm,N1,18000,180.0,182.0,0.0015495944442884754
+Double injection 1 mm,N1,18000,182.0,184.0,0.00553700066547581
+Double injection 1 mm,N1,18000,184.0,186.0,0.006063439186209864
+Double injection 1 mm,N1,18000,186.0,188.0,0.0054643943849990995
+Double injection 1 mm,N1,18000,188.0,190.0,0.01302398645353351
+Double injection 1 mm,N1,18000,190.0,192.0,0.013697322636214967
+Double injection 1 mm,N1,18000,192.0,194.0,0.010320298391412824
+Double injection 1 mm,N1,18000,194.0,196.0,0.018787590524403416
+Double injection 1 mm,N1,18000,196.0,198.0,0.02720469226014141
+Double injection 1 mm,N1,18000,198.0,200.0,0.03967466245452128
+Double injection 1 mm,N1,18000,200.0,202.0,0.04178461485920704
+Double injection 1 mm,N1,18000,202.0,204.0,0.07701579236390937
+Double injection 1 mm,N1,18000,204.0,206.0,0.0998874063592306
+Double injection 1 mm,N1,18000,206.0,208.0,0.12177666958459388
+Double injection 1 mm,N1,18000,208.0,210.0,0.14376681263186541
+Double injection 1 mm,N1,18000,210.0,212.0,0.18659711451587158
+Double injection 1 mm,N1,18000,212.0,214.0,0.206540644198549
+Double injection 1 mm,N1,18000,214.0,216.0,0.24299303337679423
+Double injection 1 mm,N1,18000,216.0,218.0,0.3405999798176116
+Double injection 1 mm,N1,18000,218.0,220.0,0.3676774197287336
+Double injection 1 mm,N1,18000,220.0,222.0,0.3840589771647114
+Double injection 1 mm,N1,18000,222.0,224.0,0.5016892834493536
+Double injection 1 mm,N1,18000,224.0,226.0,0.5512883063579572
+Double injection 1 mm,N1,18000,226.0,228.0,0.6251292989657737
+Double injection 1 mm,N1,18000,228.0,230.0,0.6784964176954702
+Double injection 1 mm,N1,18000,230.0,232.0,0.7822963094778341
+Double injection 1 mm,N1,18000,232.0,234.0,0.6949599056246791
+Double injection 1 mm,N1,18000,234.0,236.0,0.7087253643665967
+Double injection 1 mm,N1,18000,236.0,238.0,0.7402550242959665
+Double injection 1 mm,N1,18000,238.0,240.0,0.6466882900535769
+Double injection 1 mm,N1,18000,240.0,242.0,0.7348354432010478
+Double injection 1 mm,N1,18000,242.0,244.0,0.7726692007924694
+Double injection 1 mm,N1,18000,244.0,246.0,0.7210745024321792
+Double injection 1 mm,N1,18000,246.0,248.0,0.8060716996934314
+Double injection 1 mm,N1,18000,248.0,250.0,0.8256768000765522
+Double injection 1 mm,N1,18000,250.0,252.0,0.8397305940558546
+Double injection 1 mm,N1,18000,252.0,254.0,0.841544945785623
+Double injection 1 mm,N1,18000,254.0,256.0,0.8623136003805669
+Double injection 1 mm,N1,18000,256.0,258.0,0.8370172161819802
+Double injection 1 mm,N1,18000,258.0,260.0,0.8207884621838346
+Double injection 1 mm,N1,18000,260.0,262.0,0.7740437780730112
+Double injection 1 mm,N1,18000,262.0,264.0,0.7633756262461198
+Double injection 1 mm,N1,18000,264.0,266.0,0.7189054421103869
+Double injection 1 mm,N1,18000,266.0,268.0,0.6981729330950408
+Double injection 1 mm,N1,18000,268.0,270.0,0.6256696033690119
+Double injection 1 mm,N1,18000,270.0,272.0,0.4887600220969581
+Double injection 1 mm,N1,18000,272.0,274.0,0.4063333720170199
+Double injection 1 mm,N1,18000,274.0,276.0,0.20553816296273908
+Double injection 1 mm,N1,18000,276.0,278.0,0.06538406069813618
+Double injection 1 mm,N1,18000,278.0,280.0,0.002810594976569547
+Double injection 1 mm,N1,18000,280.0,282.0,2.7656177408630356e-05
+Double injection 1 mm,N1,18000,282.0,284.0,0.0
+Double injection 1 mm,N2,18000,0.0,2.0,0.0
+Double injection 1 mm,N2,18000,2.0,4.0,0.0
+Double injection 1 mm,N2,18000,4.0,6.0,0.0
+Double injection 1 mm,N2,18000,6.0,8.0,0.0
+Double injection 1 mm,N2,18000,8.0,10.0,0.0
+Double injection 1 mm,N2,18000,10.0,12.0,0.0
+Double injection 1 mm,N2,18000,12.0,14.0,0.0
+Double injection 1 mm,N2,18000,14.0,16.0,0.0
+Double injection 1 mm,N2,18000,16.0,18.0,0.0
+Double injection 1 mm,N2,18000,18.0,20.0,0.0
+Double injection 1 mm,N2,18000,20.0,22.0,0.0
+Double injection 1 mm,N2,18000,22.0,24.0,0.0
+Double injection 1 mm,N2,18000,24.0,26.0,0.0
+Double injection 1 mm,N2,18000,26.0,28.0,0.0
+Double injection 1 mm,N2,18000,28.0,30.0,0.0
+Double injection 1 mm,N2,18000,30.0,32.0,0.0
+Double injection 1 mm,N2,18000,32.0,34.0,0.0
+Double injection 1 mm,N2,18000,34.0,36.0,0.0
+Double injection 1 mm,N2,18000,36.0,38.0,0.0
+Double injection 1 mm,N2,18000,38.0,40.0,0.0
+Double injection 1 mm,N2,18000,40.0,42.0,0.0
+Double injection 1 mm,N2,18000,42.0,44.0,0.0
+Double injection 1 mm,N2,18000,44.0,46.0,0.0
+Double injection 1 mm,N2,18000,46.0,48.0,0.0
+Double injection 1 mm,N2,18000,48.0,50.0,0.0
+Double injection 1 mm,N2,18000,50.0,52.0,0.0
+Double injection 1 mm,N2,18000,52.0,54.0,0.0
+Double injection 1 mm,N2,18000,54.0,56.0,0.0
+Double injection 1 mm,N2,18000,56.0,58.0,0.0
+Double injection 1 mm,N2,18000,58.0,60.0,0.0
+Double injection 1 mm,N2,18000,60.0,62.0,0.0
+Double injection 1 mm,N2,18000,62.0,64.0,0.0
+Double injection 1 mm,N2,18000,64.0,66.0,0.0
+Double injection 1 mm,N2,18000,66.0,68.0,0.0
+Double injection 1 mm,N2,18000,68.0,70.0,0.0
+Double injection 1 mm,N2,18000,70.0,72.0,0.0
+Double injection 1 mm,N2,18000,72.0,74.0,0.0
+Double injection 1 mm,N2,18000,74.0,76.0,0.0
+Double injection 1 mm,N2,18000,76.0,78.0,0.0
+Double injection 1 mm,N2,18000,78.0,80.0,0.0
+Double injection 1 mm,N2,18000,80.0,82.0,0.0
+Double injection 1 mm,N2,18000,82.0,84.0,0.0
+Double injection 1 mm,N2,18000,84.0,86.0,0.0
+Double injection 1 mm,N2,18000,86.0,88.0,0.0
+Double injection 1 mm,N2,18000,88.0,90.0,0.0
+Double injection 1 mm,N2,18000,90.0,92.0,0.0
+Double injection 1 mm,N2,18000,92.0,94.0,0.0
+Double injection 1 mm,N2,18000,94.0,96.0,0.0
+Double injection 1 mm,N2,18000,96.0,98.0,0.0
+Double injection 1 mm,N2,18000,98.0,100.0,0.0
+Double injection 1 mm,N2,18000,100.0,102.0,0.0
+Double injection 1 mm,N2,18000,102.0,104.0,0.0
+Double injection 1 mm,N2,18000,104.0,106.0,0.0
+Double injection 1 mm,N2,18000,106.0,108.0,0.0
+Double injection 1 mm,N2,18000,108.0,110.0,0.0
+Double injection 1 mm,N2,18000,110.0,112.0,0.0
+Double injection 1 mm,N2,18000,112.0,114.0,0.0
+Double injection 1 mm,N2,18000,114.0,116.0,0.0
+Double injection 1 mm,N2,18000,116.0,118.0,0.0
+Double injection 1 mm,N2,18000,118.0,120.0,0.0
+Double injection 1 mm,N2,18000,120.0,122.0,0.0
+Double injection 1 mm,N2,18000,122.0,124.0,0.0
+Double injection 1 mm,N2,18000,124.0,126.0,0.0
+Double injection 1 mm,N2,18000,126.0,128.0,0.0
+Double injection 1 mm,N2,18000,128.0,130.0,0.0
+Double injection 1 mm,N2,18000,130.0,132.0,7.224232724786929e-06
+Double injection 1 mm,N2,18000,132.0,134.0,0.00039750538997416866
+Double injection 1 mm,N2,18000,134.0,136.0,0.008505002880193947
+Double injection 1 mm,N2,18000,136.0,138.0,0.07739346759997365
+Double injection 1 mm,N2,18000,138.0,140.0,0.257988400372711
+Double injection 1 mm,N2,18000,140.0,142.0,0.6544682957571099
+Double injection 1 mm,N2,18000,142.0,144.0,1.2718016853261038
+Double injection 1 mm,N2,18000,144.0,146.0,1.6801772939485522
+Double injection 1 mm,N2,18000,146.0,148.0,1.8537300332567277
+Double injection 1 mm,N2,18000,148.0,150.0,2.079706899820919
+Double injection 1 mm,N2,18000,150.0,152.0,2.013522007093435
+Double injection 1 mm,N2,18000,152.0,154.0,1.8725632091934852
+Double injection 1 mm,N2,18000,154.0,156.0,1.4510228529664104
+Double injection 1 mm,N2,18000,156.0,158.0,0.6673697112087087
+Double injection 1 mm,N2,18000,158.0,160.0,0.30240680205391435
+Double injection 1 mm,N2,18000,160.0,162.0,0.1992583545497819
+Double injection 1 mm,N2,18000,162.0,164.0,0.16142221646438415
+Double injection 1 mm,N2,18000,164.0,166.0,0.145673413882081
+Double injection 1 mm,N2,18000,166.0,168.0,0.12683889301986895
+Double injection 1 mm,N2,18000,168.0,170.0,0.11984032615578499
+Double injection 1 mm,N2,18000,170.0,172.0,0.12609655328221336
+Double injection 1 mm,N2,18000,172.0,174.0,0.10640996982878903
+Double injection 1 mm,N2,18000,174.0,176.0,0.08167582961543651
+Double injection 1 mm,N2,18000,176.0,178.0,0.056644335317541206
+Double injection 1 mm,N2,18000,178.0,180.0,0.03011105304786099
+Double injection 1 mm,N2,18000,180.0,182.0,0.0031302038980136615
+Double injection 1 mm,N2,18000,182.0,184.0,0.0
+Double injection 1 mm,N2,18000,184.0,186.0,0.0
+Double injection 1 mm,N2,18000,186.0,188.0,0.0
+Double injection 1 mm,N2,18000,188.0,190.0,0.0
+Double injection 1 mm,N2,18000,190.0,192.0,0.0
+Double injection 1 mm,N2,18000,192.0,194.0,0.0
+Double injection 1 mm,N2,18000,194.0,196.0,0.0
+Double injection 1 mm,N2,18000,196.0,198.0,0.0
+Double injection 1 mm,N2,18000,198.0,200.0,0.0
+Double injection 1 mm,N2,18000,200.0,202.0,0.0
+Double injection 1 mm,N2,18000,202.0,204.0,0.0
+Double injection 1 mm,N2,18000,204.0,206.0,0.0
+Double injection 1 mm,N2,18000,206.0,208.0,0.0
+Double injection 1 mm,N2,18000,208.0,210.0,0.0
+Double injection 1 mm,N2,18000,210.0,212.0,0.0
+Double injection 1 mm,N2,18000,212.0,214.0,0.0
+Double injection 1 mm,N2,18000,214.0,216.0,0.0
+Double injection 1 mm,N2,18000,216.0,218.0,0.0
+Double injection 1 mm,N2,18000,218.0,220.0,0.0
+Double injection 1 mm,N2,18000,220.0,222.0,0.0
+Double injection 1 mm,N2,18000,222.0,224.0,0.0
+Double injection 1 mm,N2,18000,224.0,226.0,0.0
+Double injection 1 mm,N2,18000,226.0,228.0,0.0
+Double injection 1 mm,N2,18000,228.0,230.0,0.0
+Double injection 1 mm,N2,18000,230.0,232.0,0.0
+Double injection 1 mm,N2,18000,232.0,234.0,0.0
+Double injection 1 mm,N2,18000,234.0,236.0,0.0
+Double injection 1 mm,N2,18000,236.0,238.0,0.0
+Double injection 1 mm,N2,18000,238.0,240.0,0.0
+Double injection 1 mm,N2,18000,240.0,242.0,0.0
+Double injection 1 mm,N2,18000,242.0,244.0,0.0
+Double injection 1 mm,N2,18000,244.0,246.0,0.0
+Double injection 1 mm,N2,18000,246.0,248.0,0.0
+Double injection 1 mm,N2,18000,248.0,250.0,0.0
+Double injection 1 mm,N2,18000,250.0,252.0,0.0
+Double injection 1 mm,N2,18000,252.0,254.0,0.0
+Double injection 1 mm,N2,18000,254.0,256.0,0.0
+Double injection 1 mm,N2,18000,256.0,258.0,0.0
+Double injection 1 mm,N2,18000,258.0,260.0,0.0
+Double injection 1 mm,N2,18000,260.0,262.0,0.0
+Double injection 1 mm,N2,18000,262.0,264.0,0.0
+Double injection 1 mm,N2,18000,264.0,266.0,0.0
+Double injection 1 mm,N2,18000,266.0,268.0,0.0
+Double injection 1 mm,N2,18000,268.0,270.0,0.0
+Double injection 1 mm,N2,18000,270.0,272.0,0.0
+Double injection 1 mm,N2,18000,272.0,274.0,0.0
+Double injection 1 mm,N2,18000,274.0,276.0,0.0
+Double injection 1 mm,N2,18000,276.0,278.0,0.0
+Double injection 1 mm,N2,18000,278.0,280.0,0.0
+Double injection 1 mm,N2,18000,280.0,282.0,0.0
+Double injection 1 mm,N2,18000,282.0,284.0,0.0
+Restricted control,N1,18000,0.0,2.0,0.0
+Restricted control,N1,18000,2.0,4.0,0.0
+Restricted control,N1,18000,4.0,6.0,0.0
+Restricted control,N1,18000,6.0,8.0,0.0
+Restricted control,N1,18000,8.0,10.0,0.0
+Restricted control,N1,18000,10.0,12.0,0.0
+Restricted control,N1,18000,12.0,14.0,0.0
+Restricted control,N1,18000,14.0,16.0,0.0
+Restricted control,N1,18000,16.0,18.0,0.0
+Restricted control,N1,18000,18.0,20.0,0.0
+Restricted control,N1,18000,20.0,22.0,0.0010639253858173191
+Restricted control,N1,18000,22.0,24.0,0.001832439966727783
+Restricted control,N1,18000,24.0,26.0,0.0006136521055780707
+Restricted control,N1,18000,26.0,28.0,0.0003275823198105672
+Restricted control,N1,18000,28.0,30.0,0.0011639705918482682
+Restricted control,N1,18000,30.0,32.0,0.0010381359332700775
+Restricted control,N1,18000,32.0,34.0,0.0
+Restricted control,N1,18000,34.0,36.0,0.0
+Restricted control,N1,18000,36.0,38.0,0.0
+Restricted control,N1,18000,38.0,40.0,0.0010381359332700775
+Restricted control,N1,18000,40.0,42.0,0.0011010532625591726
+Restricted control,N1,18000,42.0,44.0,6.734018469187024e-05
+Restricted control,N1,18000,44.0,46.0,0.0
+Restricted control,N1,18000,46.0,48.0,0.0
+Restricted control,N1,18000,48.0,50.0,0.0010381359332700783
+Restricted control,N1,18000,50.0,52.0,0.0
+Restricted control,N1,18000,52.0,54.0,0.0
+Restricted control,N1,18000,54.0,56.0,0.0
+Restricted control,N1,18000,56.0,58.0,0.0
+Restricted control,N1,18000,58.0,60.0,0.0
+Restricted control,N1,18000,60.0,62.0,0.0
+Restricted control,N1,18000,62.0,64.0,5.9344666617673625e-06
+Restricted control,N1,18000,64.0,66.0,0.0001191297786532191
+Restricted control,N1,18000,66.0,68.0,0.0
+Restricted control,N1,18000,68.0,70.0,0.0
+Restricted control,N1,18000,70.0,72.0,0.0
+Restricted control,N1,18000,72.0,74.0,0.0
+Restricted control,N1,18000,74.0,76.0,0.0
+Restricted control,N1,18000,76.0,78.0,0.0
+Restricted control,N1,18000,78.0,80.0,0.0
+Restricted control,N1,18000,80.0,82.0,0.0
+Restricted control,N1,18000,82.0,84.0,0.0
+Restricted control,N1,18000,84.0,86.0,0.0
+Restricted control,N1,18000,86.0,88.0,0.0
+Restricted control,N1,18000,88.0,90.0,0.0
+Restricted control,N1,18000,90.0,92.0,0.0
+Restricted control,N1,18000,92.0,94.0,0.0
+Restricted control,N1,18000,94.0,96.0,0.0
+Restricted control,N1,18000,96.0,98.0,0.0
+Restricted control,N1,18000,98.0,100.0,0.0
+Restricted control,N1,18000,100.0,102.0,0.0
+Restricted control,N1,18000,102.0,104.0,0.0
+Restricted control,N1,18000,104.0,106.0,0.0
+Restricted control,N1,18000,106.0,108.0,0.0
+Restricted control,N1,18000,108.0,110.0,0.0
+Restricted control,N1,18000,110.0,112.0,0.0
+Restricted control,N1,18000,112.0,114.0,0.0
+Restricted control,N1,18000,114.0,116.0,0.0
+Restricted control,N1,18000,116.0,118.0,0.0
+Restricted control,N1,18000,118.0,120.0,0.0
+Restricted control,N1,18000,120.0,122.0,0.0
+Restricted control,N1,18000,122.0,124.0,0.0
+Restricted control,N1,18000,124.0,126.0,0.0
+Restricted control,N1,18000,126.0,128.0,0.0
+Restricted control,N1,18000,128.0,130.0,0.0
+Restricted control,N1,18000,130.0,132.0,0.0
+Restricted control,N1,18000,132.0,134.0,0.0
+Restricted control,N1,18000,134.0,136.0,0.0
+Restricted control,N1,18000,136.0,138.0,0.0
+Restricted control,N1,18000,138.0,140.0,0.0
+Restricted control,N1,18000,140.0,142.0,0.0
+Restricted control,N1,18000,142.0,144.0,0.0
+Restricted control,N1,18000,144.0,146.0,0.0
+Restricted control,N1,18000,146.0,148.0,0.0
+Restricted control,N1,18000,148.0,150.0,0.0
+Restricted control,N1,18000,150.0,152.0,0.0
+Restricted control,N1,18000,152.0,154.0,0.0
+Restricted control,N1,18000,154.0,156.0,0.0
+Restricted control,N1,18000,156.0,158.0,0.0
+Restricted control,N1,18000,158.0,160.0,4.722591240908375e-05
+Restricted control,N1,18000,160.0,162.0,0.0
+Restricted control,N1,18000,162.0,164.0,0.0
+Restricted control,N1,18000,164.0,166.0,0.0
+Restricted control,N1,18000,166.0,168.0,0.00041115178024301625
+Restricted control,N1,18000,168.0,170.0,2.044248216620352e-05
+Restricted control,N1,18000,170.0,172.0,6.244209541339703e-05
+Restricted control,N1,18000,172.0,174.0,0.00012106858455329834
+Restricted control,N1,18000,174.0,176.0,0.0006205728685518448
+Restricted control,N1,18000,176.0,178.0,0.0006171341024124796
+Restricted control,N1,18000,178.0,180.0,0.0018942536808458782
+Restricted control,N1,18000,180.0,182.0,0.0016276810575230546
+Restricted control,N1,18000,182.0,184.0,0.0026641693163443874
+Restricted control,N1,18000,184.0,186.0,0.0046172665250256185
+Restricted control,N1,18000,186.0,188.0,0.0044804717382027695
+Restricted control,N1,18000,188.0,190.0,0.003784529181920449
+Restricted control,N1,18000,190.0,192.0,0.005926853293484961
+Restricted control,N1,18000,192.0,194.0,0.0079300617052162
+Restricted control,N1,18000,194.0,196.0,0.0072086727507726656
+Restricted control,N1,18000,196.0,198.0,0.00955955385516366
+Restricted control,N1,18000,198.0,200.0,0.015826474897050684
+Restricted control,N1,18000,200.0,202.0,0.01849709417126541
+Restricted control,N1,18000,202.0,204.0,0.024587135430999815
+Restricted control,N1,18000,204.0,206.0,0.026433621438448476
+Restricted control,N1,18000,206.0,208.0,0.042994422500049506
+Restricted control,N1,18000,208.0,210.0,0.05336659366638516
+Restricted control,N1,18000,210.0,212.0,0.06123441724230169
+Restricted control,N1,18000,212.0,214.0,0.08925820087093811
+Restricted control,N1,18000,214.0,216.0,0.10921972247660905
+Restricted control,N1,18000,216.0,218.0,0.1625046161244309
+Restricted control,N1,18000,218.0,220.0,0.17073773162144634
+Restricted control,N1,18000,220.0,222.0,0.23178093642551
+Restricted control,N1,18000,222.0,224.0,0.2981231706775265
+Restricted control,N1,18000,224.0,226.0,0.36726075299741323
+Restricted control,N1,18000,226.0,228.0,0.4575452218809357
+Restricted control,N1,18000,228.0,230.0,0.5382399178758419
+Restricted control,N1,18000,230.0,232.0,0.6515180546902464
+Restricted control,N1,18000,232.0,234.0,0.6702727229174026
+Restricted control,N1,18000,234.0,236.0,0.6870769525503491
+Restricted control,N1,18000,236.0,238.0,0.7448508322804059
+Restricted control,N1,18000,238.0,240.0,0.7112166064842125
+Restricted control,N1,18000,240.0,242.0,0.8298465491865805
+Restricted control,N1,18000,242.0,244.0,0.8536463022637797
+Restricted control,N1,18000,244.0,246.0,0.8339953754129628
+Restricted control,N1,18000,246.0,248.0,0.9306099497647988
+Restricted control,N1,18000,248.0,250.0,0.9064604283025801
+Restricted control,N1,18000,250.0,252.0,1.0110445166763693
+Restricted control,N1,18000,252.0,254.0,0.9756683870580325
+Restricted control,N1,18000,254.0,256.0,0.9723827134365575
+Restricted control,N1,18000,256.0,258.0,0.9899579759178234
+Restricted control,N1,18000,258.0,260.0,0.921509896418856
+Restricted control,N1,18000,260.0,262.0,0.8894705511239849
+Restricted control,N1,18000,262.0,264.0,0.8453595395894027
+Restricted control,N1,18000,264.0,266.0,0.8782553251999907
+Restricted control,N1,18000,266.0,268.0,0.7827256912549565
+Restricted control,N1,18000,268.0,270.0,0.6871492250070794
+Restricted control,N1,18000,270.0,272.0,0.6065120233741581
+Restricted control,N1,18000,272.0,274.0,0.4900908803471502
+Restricted control,N1,18000,274.0,276.0,0.3253751665834983
+Restricted control,N1,18000,276.0,278.0,0.15586498355307654
+Restricted control,N1,18000,278.0,280.0,0.021150123420163425
+Restricted control,N1,18000,280.0,282.0,0.0
+Restricted control,N1,18000,282.0,284.0,0.0
+Flat pre-K,N1,18000,0.0,2.0,0.0
+Flat pre-K,N1,18000,2.0,4.0,0.0
+Flat pre-K,N1,18000,4.0,6.0,0.0
+Flat pre-K,N1,18000,6.0,8.0,0.0
+Flat pre-K,N1,18000,8.0,10.0,0.0
+Flat pre-K,N1,18000,10.0,12.0,0.0
+Flat pre-K,N1,18000,12.0,14.0,0.0
+Flat pre-K,N1,18000,14.0,16.0,0.0
+Flat pre-K,N1,18000,16.0,18.0,0.0
+Flat pre-K,N1,18000,18.0,20.0,0.0
+Flat pre-K,N1,18000,20.0,22.0,1.9028794562463096
+Flat pre-K,N1,18000,22.0,24.0,1.724154361431843
+Flat pre-K,N1,18000,24.0,26.0,1.5215148558953713
+Flat pre-K,N1,18000,26.0,28.0,1.2839358867455566
+Flat pre-K,N1,18000,28.0,30.0,1.2250175214932018
+Flat pre-K,N1,18000,30.0,32.0,1.1172787365806691
+Flat pre-K,N1,18000,32.0,34.0,0.9911500250549619
+Flat pre-K,N1,18000,34.0,36.0,0.9925387437681703
+Flat pre-K,N1,18000,36.0,38.0,0.9581795888175488
+Flat pre-K,N1,18000,38.0,40.0,0.8347632920123349
+Flat pre-K,N1,18000,40.0,42.0,0.8299515194261993
+Flat pre-K,N1,18000,42.0,44.0,0.8631382670586856
+Flat pre-K,N1,18000,44.0,46.0,0.7828504379322947
+Flat pre-K,N1,18000,46.0,48.0,0.8194078318873661
+Flat pre-K,N1,18000,48.0,50.0,0.8316498911982091
+Flat pre-K,N1,18000,50.0,52.0,0.8172961547781767
+Flat pre-K,N1,18000,52.0,54.0,0.780715507606871
+Flat pre-K,N1,18000,54.0,56.0,0.7179062244200871
+Flat pre-K,N1,18000,56.0,58.0,0.734722839513406
+Flat pre-K,N1,18000,58.0,60.0,0.7318147356604747
+Flat pre-K,N1,18000,60.0,62.0,0.7572994194437612
+Flat pre-K,N1,18000,62.0,64.0,0.684282099464145
+Flat pre-K,N1,18000,64.0,66.0,0.6454291750779326
+Flat pre-K,N1,18000,66.0,68.0,0.6819527497628854
+Flat pre-K,N1,18000,68.0,70.0,0.6779216034162907
+Flat pre-K,N1,18000,70.0,72.0,0.6578377905107899
+Flat pre-K,N1,18000,72.0,74.0,0.7142277464669533
+Flat pre-K,N1,18000,74.0,76.0,0.615127492006863
+Flat pre-K,N1,18000,76.0,78.0,0.6375872557366655
+Flat pre-K,N1,18000,78.0,80.0,0.6800202374973168
+Flat pre-K,N1,18000,80.0,82.0,0.5809897968446762
+Flat pre-K,N1,18000,82.0,84.0,0.6094445108895385
+Flat pre-K,N1,18000,84.0,86.0,0.6194247791023031
+Flat pre-K,N1,18000,86.0,88.0,0.6246639341698987
+Flat pre-K,N1,18000,88.0,90.0,0.6575129547497731
+Flat pre-K,N1,18000,90.0,92.0,0.6102230590754125
+Flat pre-K,N1,18000,92.0,94.0,0.6207548288128315
+Flat pre-K,N1,18000,94.0,96.0,0.5969353813485796
+Flat pre-K,N1,18000,96.0,98.0,0.6316122181786099
+Flat pre-K,N1,18000,98.0,100.0,0.6089216489974021
+Flat pre-K,N1,18000,100.0,102.0,0.598178069206206
+Flat pre-K,N1,18000,102.0,104.0,0.6155881607938554
+Flat pre-K,N1,18000,104.0,106.0,0.5767652873028766
+Flat pre-K,N1,18000,106.0,108.0,0.5724258163015321
+Flat pre-K,N1,18000,108.0,110.0,0.6326886943787642
+Flat pre-K,N1,18000,110.0,112.0,0.5558404776840504
+Flat pre-K,N1,18000,112.0,114.0,0.6310935456612015
+Flat pre-K,N1,18000,114.0,116.0,0.5829149550466042
+Flat pre-K,N1,18000,116.0,118.0,0.6027872430752907
+Flat pre-K,N1,18000,118.0,120.0,0.6065938150687487
+Flat pre-K,N1,18000,120.0,122.0,0.6250666444548756
+Flat pre-K,N1,18000,122.0,124.0,0.5739874685031836
+Flat pre-K,N1,18000,124.0,126.0,0.5884099519184716
+Flat pre-K,N1,18000,126.0,128.0,0.5776106857657481
+Flat pre-K,N1,18000,128.0,130.0,0.5926612773989035
+Flat pre-K,N1,18000,130.0,132.0,0.5500148344306197
+Flat pre-K,N1,18000,132.0,134.0,0.5973505887995714
+Flat pre-K,N1,18000,134.0,136.0,0.5322933291109493
+Flat pre-K,N1,18000,136.0,138.0,0.6066830879731171
+Flat pre-K,N1,18000,138.0,140.0,0.5883361360901702
+Flat pre-K,N1,18000,140.0,142.0,0.5197710125728747
+Flat pre-K,N1,18000,142.0,144.0,0.6076759514198429
+Flat pre-K,N1,18000,144.0,146.0,0.5635759246434517
+Flat pre-K,N1,18000,146.0,148.0,0.5562275207344172
+Flat pre-K,N1,18000,148.0,150.0,0.6118100853569075
+Flat pre-K,N1,18000,150.0,152.0,0.6268093359670104
+Flat pre-K,N1,18000,152.0,154.0,0.6108553434643653
+Flat pre-K,N1,18000,154.0,156.0,0.5956550289295137
+Flat pre-K,N1,18000,156.0,158.0,0.5839256578888836
+Flat pre-K,N1,18000,158.0,160.0,0.5941523750381137
+Flat pre-K,N1,18000,160.0,162.0,0.5584874732083449
+Flat pre-K,N1,18000,162.0,164.0,0.6058495656685636
+Flat pre-K,N1,18000,164.0,166.0,0.6128402951741876
+Flat pre-K,N1,18000,166.0,168.0,0.6423952436927323
+Flat pre-K,N1,18000,168.0,170.0,0.5942698018571662
+Flat pre-K,N1,18000,170.0,172.0,0.5439817009574881
+Flat pre-K,N1,18000,172.0,174.0,0.6454728956745868
+Flat pre-K,N1,18000,174.0,176.0,0.6243623877276576
+Flat pre-K,N1,18000,176.0,178.0,0.5972785742380964
+Flat pre-K,N1,18000,178.0,180.0,0.6087645742474024
+Flat pre-K,N1,18000,180.0,182.0,0.6154915486253287
+Flat pre-K,N1,18000,182.0,184.0,0.6444156351720736
+Flat pre-K,N1,18000,184.0,186.0,0.6750669814321384
+Flat pre-K,N1,18000,186.0,188.0,0.6546678352721784
+Flat pre-K,N1,18000,188.0,190.0,0.6733802039182208
+Flat pre-K,N1,18000,190.0,192.0,0.6807087184692264
+Flat pre-K,N1,18000,192.0,194.0,0.6862321774680353
+Flat pre-K,N1,18000,194.0,196.0,0.638492371774511
+Flat pre-K,N1,18000,196.0,198.0,0.6457404037164025
+Flat pre-K,N1,18000,198.0,200.0,0.6515946590016028
+Flat pre-K,N1,18000,200.0,202.0,0.701776562705632
+Flat pre-K,N1,18000,202.0,204.0,0.7193458519874412
+Flat pre-K,N1,18000,204.0,206.0,0.7264605820761574
+Flat pre-K,N1,18000,206.0,208.0,0.7670820035173307
+Flat pre-K,N1,18000,208.0,210.0,0.7065216363078406
+Flat pre-K,N1,18000,210.0,212.0,0.7210625934007027
+Flat pre-K,N1,18000,212.0,214.0,0.7064553912359912
+Flat pre-K,N1,18000,214.0,216.0,0.6954269087449916
+Flat pre-K,N1,18000,216.0,218.0,0.6873482572174225
+Flat pre-K,N1,18000,218.0,220.0,0.594194279452168
+Flat pre-K,N1,18000,220.0,222.0,0.4907696114744624
+Flat pre-K,N1,18000,222.0,224.0,0.42797712638558494
+Flat pre-K,N1,18000,224.0,226.0,0.26572946486101046
+Flat pre-K,N1,18000,226.0,228.0,0.12995230052001716
+Flat pre-K,N1,18000,228.0,230.0,0.011759580117455926
+Flat pre-K,N1,18000,230.0,232.0,0.0
+Flat pre-K,N1,18000,232.0,234.0,0.0
+Flat pre-K,N1,18000,234.0,236.0,0.0
+Flat pre-K,N1,18000,236.0,238.0,0.0
+Flat pre-K,N1,18000,238.0,240.0,0.0
+Flat pre-K,N1,18000,240.0,242.0,0.0
+Flat pre-K,N1,18000,242.0,244.0,0.0
+Flat pre-K,N1,18000,244.0,246.0,0.0
+Flat pre-K,N1,18000,246.0,248.0,0.0
+Flat pre-K,N1,18000,248.0,250.0,0.0
+Flat pre-K,N1,18000,250.0,252.0,0.0
+Flat pre-K,N1,18000,252.0,254.0,0.0
+Flat pre-K,N1,18000,254.0,256.0,0.0
+Flat pre-K,N1,18000,256.0,258.0,0.0
+Flat pre-K,N1,18000,258.0,260.0,0.0
+Flat pre-K,N1,18000,260.0,262.0,0.0
+Flat pre-K,N1,18000,262.0,264.0,0.0
+Flat pre-K,N1,18000,264.0,266.0,0.0
+Flat pre-K,N1,18000,266.0,268.0,0.0
+Flat pre-K,N1,18000,268.0,270.0,0.0
+Flat pre-K,N1,18000,270.0,272.0,0.0
+Flat pre-K,N1,18000,272.0,274.0,0.0
+Flat pre-K,N1,18000,274.0,276.0,0.0
+Flat pre-K,N1,18000,276.0,278.0,0.0
+Flat pre-K,N1,18000,278.0,280.0,0.0
+Flat pre-K,N1,18000,280.0,282.0,0.0
+Flat pre-K,N1,18000,282.0,284.0,0.0
+Double injection 1 mm,N1,19950,0.0,2.0,0.0
+Double injection 1 mm,N1,19950,2.0,4.0,0.0
+Double injection 1 mm,N1,19950,4.0,6.0,0.0
+Double injection 1 mm,N1,19950,6.0,8.0,0.0
+Double injection 1 mm,N1,19950,8.0,10.0,0.0
+Double injection 1 mm,N1,19950,10.0,12.0,0.0
+Double injection 1 mm,N1,19950,12.0,14.0,0.0
+Double injection 1 mm,N1,19950,14.0,16.0,0.0
+Double injection 1 mm,N1,19950,16.0,18.0,0.0
+Double injection 1 mm,N1,19950,18.0,20.0,0.0
+Double injection 1 mm,N1,19950,20.0,22.0,0.0002549765636146032
+Double injection 1 mm,N1,19950,22.0,24.0,0.0003898637840656846
+Double injection 1 mm,N1,19950,24.0,26.0,0.0011470970858920007
+Double injection 1 mm,N1,19950,26.0,28.0,0.0
+Double injection 1 mm,N1,19950,28.0,30.0,0.0
+Double injection 1 mm,N1,19950,30.0,32.0,0.0
+Double injection 1 mm,N1,19950,32.0,34.0,0.0
+Double injection 1 mm,N1,19950,34.0,36.0,0.0
+Double injection 1 mm,N1,19950,36.0,38.0,0.0
+Double injection 1 mm,N1,19950,38.0,40.0,0.0
+Double injection 1 mm,N1,19950,40.0,42.0,0.0
+Double injection 1 mm,N1,19950,42.0,44.0,0.0
+Double injection 1 mm,N1,19950,44.0,46.0,0.0
+Double injection 1 mm,N1,19950,46.0,48.0,0.0
+Double injection 1 mm,N1,19950,48.0,50.0,0.0
+Double injection 1 mm,N1,19950,50.0,52.0,0.0
+Double injection 1 mm,N1,19950,52.0,54.0,0.0
+Double injection 1 mm,N1,19950,54.0,56.0,0.0
+Double injection 1 mm,N1,19950,56.0,58.0,0.0
+Double injection 1 mm,N1,19950,58.0,60.0,0.0
+Double injection 1 mm,N1,19950,60.0,62.0,0.0
+Double injection 1 mm,N1,19950,62.0,64.0,0.0
+Double injection 1 mm,N1,19950,64.0,66.0,0.0
+Double injection 1 mm,N1,19950,66.0,68.0,0.0
+Double injection 1 mm,N1,19950,68.0,70.0,0.0
+Double injection 1 mm,N1,19950,70.0,72.0,0.0
+Double injection 1 mm,N1,19950,72.0,74.0,0.0
+Double injection 1 mm,N1,19950,74.0,76.0,0.0
+Double injection 1 mm,N1,19950,76.0,78.0,0.0
+Double injection 1 mm,N1,19950,78.0,80.0,0.0
+Double injection 1 mm,N1,19950,80.0,82.0,0.0
+Double injection 1 mm,N1,19950,82.0,84.0,0.0
+Double injection 1 mm,N1,19950,84.0,86.0,0.0
+Double injection 1 mm,N1,19950,86.0,88.0,0.0
+Double injection 1 mm,N1,19950,88.0,90.0,0.0
+Double injection 1 mm,N1,19950,90.0,92.0,0.0
+Double injection 1 mm,N1,19950,92.0,94.0,0.0
+Double injection 1 mm,N1,19950,94.0,96.0,0.0
+Double injection 1 mm,N1,19950,96.0,98.0,0.0
+Double injection 1 mm,N1,19950,98.0,100.0,0.0
+Double injection 1 mm,N1,19950,100.0,102.0,0.0
+Double injection 1 mm,N1,19950,102.0,104.0,0.0
+Double injection 1 mm,N1,19950,104.0,106.0,0.0
+Double injection 1 mm,N1,19950,106.0,108.0,0.0
+Double injection 1 mm,N1,19950,108.0,110.0,0.0
+Double injection 1 mm,N1,19950,110.0,112.0,0.0
+Double injection 1 mm,N1,19950,112.0,114.0,0.0
+Double injection 1 mm,N1,19950,114.0,116.0,0.0
+Double injection 1 mm,N1,19950,116.0,118.0,0.0
+Double injection 1 mm,N1,19950,118.0,120.0,0.0
+Double injection 1 mm,N1,19950,120.0,122.0,0.0
+Double injection 1 mm,N1,19950,122.0,124.0,0.0
+Double injection 1 mm,N1,19950,124.0,126.0,0.0
+Double injection 1 mm,N1,19950,126.0,128.0,0.0
+Double injection 1 mm,N1,19950,128.0,130.0,0.0
+Double injection 1 mm,N1,19950,130.0,132.0,0.0
+Double injection 1 mm,N1,19950,132.0,134.0,0.0
+Double injection 1 mm,N1,19950,134.0,136.0,0.0
+Double injection 1 mm,N1,19950,136.0,138.0,0.0
+Double injection 1 mm,N1,19950,138.0,140.0,0.0
+Double injection 1 mm,N1,19950,140.0,142.0,0.0
+Double injection 1 mm,N1,19950,142.0,144.0,0.0
+Double injection 1 mm,N1,19950,144.0,146.0,0.0
+Double injection 1 mm,N1,19950,146.0,148.0,0.0
+Double injection 1 mm,N1,19950,148.0,150.0,0.0
+Double injection 1 mm,N1,19950,150.0,152.0,0.0
+Double injection 1 mm,N1,19950,152.0,154.0,0.0
+Double injection 1 mm,N1,19950,154.0,156.0,0.001053579744570316
+Double injection 1 mm,N1,19950,156.0,158.0,0.0006506631884104783
+Double injection 1 mm,N1,19950,158.0,160.0,0.0002474530553679484
+Double injection 1 mm,N1,19950,160.0,162.0,0.0008907420002407375
+Double injection 1 mm,N1,19950,162.0,164.0,8.57358900687756e-06
+Double injection 1 mm,N1,19950,164.0,166.0,0.001912482480379945
+Double injection 1 mm,N1,19950,166.0,168.0,0.001220302758166262
+Double injection 1 mm,N1,19950,168.0,170.0,0.0013652797587169153
+Double injection 1 mm,N1,19950,170.0,172.0,0.0049004137167739294
+Double injection 1 mm,N1,19950,172.0,174.0,0.001641299206847661
+Double injection 1 mm,N1,19950,174.0,176.0,0.0044852066518098685
+Double injection 1 mm,N1,19950,176.0,178.0,0.004921707978567367
+Double injection 1 mm,N1,19950,178.0,180.0,0.0051790935460976385
+Double injection 1 mm,N1,19950,180.0,182.0,0.007942314620073186
+Double injection 1 mm,N1,19950,182.0,184.0,0.00792308033764521
+Double injection 1 mm,N1,19950,184.0,186.0,0.007377552904296807
+Double injection 1 mm,N1,19950,186.0,188.0,0.010777374007720032
+Double injection 1 mm,N1,19950,188.0,190.0,0.024759014648390087
+Double injection 1 mm,N1,19950,190.0,192.0,0.026909089639718026
+Double injection 1 mm,N1,19950,192.0,194.0,0.03225793465518546
+Double injection 1 mm,N1,19950,194.0,196.0,0.05798663182967331
+Double injection 1 mm,N1,19950,196.0,198.0,0.06850841602242852
+Double injection 1 mm,N1,19950,198.0,200.0,0.09980335218427944
+Double injection 1 mm,N1,19950,200.0,202.0,0.11856048731692503
+Double injection 1 mm,N1,19950,202.0,204.0,0.15563121982747036
+Double injection 1 mm,N1,19950,204.0,206.0,0.2020171110530561
+Double injection 1 mm,N1,19950,206.0,208.0,0.19857000345738773
+Double injection 1 mm,N1,19950,208.0,210.0,0.26440271292287165
+Double injection 1 mm,N1,19950,210.0,212.0,0.3413264051387461
+Double injection 1 mm,N1,19950,212.0,214.0,0.3890277566144751
+Double injection 1 mm,N1,19950,214.0,216.0,0.42999771367594786
+Double injection 1 mm,N1,19950,216.0,218.0,0.5041932639747229
+Double injection 1 mm,N1,19950,218.0,220.0,0.5808601323142444
+Double injection 1 mm,N1,19950,220.0,222.0,0.6302985900334805
+Double injection 1 mm,N1,19950,222.0,224.0,0.7473760054567116
+Double injection 1 mm,N1,19950,224.0,226.0,0.7558167236151263
+Double injection 1 mm,N1,19950,226.0,228.0,0.714879214960205
+Double injection 1 mm,N1,19950,228.0,230.0,0.6829817965834053
+Double injection 1 mm,N1,19950,230.0,232.0,0.7429152769494438
+Double injection 1 mm,N1,19950,232.0,234.0,0.6087819739806362
+Double injection 1 mm,N1,19950,234.0,236.0,0.7577453544016102
+Double injection 1 mm,N1,19950,236.0,238.0,0.7160833626221486
+Double injection 1 mm,N1,19950,238.0,240.0,0.7436237350127755
+Double injection 1 mm,N1,19950,240.0,242.0,0.784664781834973
+Double injection 1 mm,N1,19950,242.0,244.0,0.8170200915898249
+Double injection 1 mm,N1,19950,244.0,246.0,0.8125905989245208
+Double injection 1 mm,N1,19950,246.0,248.0,0.7755178819281241
+Double injection 1 mm,N1,19950,248.0,250.0,0.8712240962405318
+Double injection 1 mm,N1,19950,250.0,252.0,0.8143659853637768
+Double injection 1 mm,N1,19950,252.0,254.0,0.7941159186151108
+Double injection 1 mm,N1,19950,254.0,256.0,0.750057518185745
+Double injection 1 mm,N1,19950,256.0,258.0,0.7809764062313214
+Double injection 1 mm,N1,19950,258.0,260.0,0.7074845637225842
+Double injection 1 mm,N1,19950,260.0,262.0,0.6959755409908226
+Double injection 1 mm,N1,19950,262.0,264.0,0.651064457568733
+Double injection 1 mm,N1,19950,264.0,266.0,0.4832608038908539
+Double injection 1 mm,N1,19950,266.0,268.0,0.4215848304104952
+Double injection 1 mm,N1,19950,268.0,270.0,0.2138861792043869
+Double injection 1 mm,N1,19950,270.0,272.0,0.07493942632125439
+Double injection 1 mm,N1,19950,272.0,274.0,0.004609247138581907
+Double injection 1 mm,N1,19950,274.0,276.0,2.7656177408630356e-05
+Double injection 1 mm,N1,19950,276.0,278.0,0.0
+Double injection 1 mm,N1,19950,278.0,280.0,0.0
+Double injection 1 mm,N1,19950,280.0,282.0,0.0
+Double injection 1 mm,N1,19950,282.0,284.0,0.0
+Double injection 1 mm,N2,19950,0.0,2.0,0.0
+Double injection 1 mm,N2,19950,2.0,4.0,0.0
+Double injection 1 mm,N2,19950,4.0,6.0,0.0
+Double injection 1 mm,N2,19950,6.0,8.0,0.0
+Double injection 1 mm,N2,19950,8.0,10.0,0.0
+Double injection 1 mm,N2,19950,10.0,12.0,0.0
+Double injection 1 mm,N2,19950,12.0,14.0,0.0
+Double injection 1 mm,N2,19950,14.0,16.0,0.0
+Double injection 1 mm,N2,19950,16.0,18.0,0.0
+Double injection 1 mm,N2,19950,18.0,20.0,0.0
+Double injection 1 mm,N2,19950,20.0,22.0,0.0
+Double injection 1 mm,N2,19950,22.0,24.0,0.0
+Double injection 1 mm,N2,19950,24.0,26.0,0.0
+Double injection 1 mm,N2,19950,26.0,28.0,0.0
+Double injection 1 mm,N2,19950,28.0,30.0,0.0
+Double injection 1 mm,N2,19950,30.0,32.0,0.0
+Double injection 1 mm,N2,19950,32.0,34.0,0.0
+Double injection 1 mm,N2,19950,34.0,36.0,0.0
+Double injection 1 mm,N2,19950,36.0,38.0,0.0
+Double injection 1 mm,N2,19950,38.0,40.0,0.0
+Double injection 1 mm,N2,19950,40.0,42.0,0.0
+Double injection 1 mm,N2,19950,42.0,44.0,0.0
+Double injection 1 mm,N2,19950,44.0,46.0,0.0
+Double injection 1 mm,N2,19950,46.0,48.0,0.0
+Double injection 1 mm,N2,19950,48.0,50.0,0.0
+Double injection 1 mm,N2,19950,50.0,52.0,0.0
+Double injection 1 mm,N2,19950,52.0,54.0,0.0
+Double injection 1 mm,N2,19950,54.0,56.0,0.0
+Double injection 1 mm,N2,19950,56.0,58.0,0.0
+Double injection 1 mm,N2,19950,58.0,60.0,0.0
+Double injection 1 mm,N2,19950,60.0,62.0,0.0
+Double injection 1 mm,N2,19950,62.0,64.0,0.0
+Double injection 1 mm,N2,19950,64.0,66.0,0.0
+Double injection 1 mm,N2,19950,66.0,68.0,0.0
+Double injection 1 mm,N2,19950,68.0,70.0,0.0
+Double injection 1 mm,N2,19950,70.0,72.0,0.0
+Double injection 1 mm,N2,19950,72.0,74.0,0.0
+Double injection 1 mm,N2,19950,74.0,76.0,0.0
+Double injection 1 mm,N2,19950,76.0,78.0,0.0
+Double injection 1 mm,N2,19950,78.0,80.0,0.0
+Double injection 1 mm,N2,19950,80.0,82.0,0.0
+Double injection 1 mm,N2,19950,82.0,84.0,0.0
+Double injection 1 mm,N2,19950,84.0,86.0,0.0
+Double injection 1 mm,N2,19950,86.0,88.0,0.0
+Double injection 1 mm,N2,19950,88.0,90.0,0.0
+Double injection 1 mm,N2,19950,90.0,92.0,0.0
+Double injection 1 mm,N2,19950,92.0,94.0,0.0
+Double injection 1 mm,N2,19950,94.0,96.0,0.0
+Double injection 1 mm,N2,19950,96.0,98.0,0.0
+Double injection 1 mm,N2,19950,98.0,100.0,0.0
+Double injection 1 mm,N2,19950,100.0,102.0,0.0
+Double injection 1 mm,N2,19950,102.0,104.0,0.0
+Double injection 1 mm,N2,19950,104.0,106.0,0.0
+Double injection 1 mm,N2,19950,106.0,108.0,0.0
+Double injection 1 mm,N2,19950,108.0,110.0,0.0
+Double injection 1 mm,N2,19950,110.0,112.0,0.0
+Double injection 1 mm,N2,19950,112.0,114.0,0.0
+Double injection 1 mm,N2,19950,114.0,116.0,0.0
+Double injection 1 mm,N2,19950,116.0,118.0,0.0
+Double injection 1 mm,N2,19950,118.0,120.0,0.0
+Double injection 1 mm,N2,19950,120.0,122.0,0.0
+Double injection 1 mm,N2,19950,122.0,124.0,0.0
+Double injection 1 mm,N2,19950,124.0,126.0,0.0
+Double injection 1 mm,N2,19950,126.0,128.0,0.0
+Double injection 1 mm,N2,19950,128.0,130.0,0.0004011024793249021
+Double injection 1 mm,N2,19950,130.0,132.0,0.004890986572745727
+Double injection 1 mm,N2,19950,132.0,134.0,0.04698404520534527
+Double injection 1 mm,N2,19950,134.0,136.0,0.3072317017560903
+Double injection 1 mm,N2,19950,136.0,138.0,1.1240465600027343
+Double injection 1 mm,N2,19950,138.0,140.0,1.7231437427785976
+Double injection 1 mm,N2,19950,140.0,142.0,1.9045858634483892
+Double injection 1 mm,N2,19950,142.0,144.0,2.1501129963748298
+Double injection 1 mm,N2,19950,144.0,146.0,2.0922737916089
+Double injection 1 mm,N2,19950,146.0,148.0,1.9879924588253317
+Double injection 1 mm,N2,19950,148.0,150.0,1.6245690315965788
+Double injection 1 mm,N2,19950,150.0,152.0,0.8190644570064585
+Double injection 1 mm,N2,19950,152.0,154.0,0.37084677745211536
+Double injection 1 mm,N2,19950,154.0,156.0,0.2236080261710356
+Double injection 1 mm,N2,19950,156.0,158.0,0.16684054161287776
+Double injection 1 mm,N2,19950,158.0,160.0,0.1381003911869083
+Double injection 1 mm,N2,19950,160.0,162.0,0.1286957461147864
+Double injection 1 mm,N2,19950,162.0,164.0,0.12510619369587594
+Double injection 1 mm,N2,19950,164.0,166.0,0.11941231495509541
+Double injection 1 mm,N2,19950,166.0,168.0,0.11097845174497856
+Double injection 1 mm,N2,19950,168.0,170.0,0.08161847436243441
+Double injection 1 mm,N2,19950,170.0,172.0,0.06107458372538588
+Double injection 1 mm,N2,19950,172.0,174.0,0.032250244751580226
+Double injection 1 mm,N2,19950,174.0,176.0,0.004333056734239449
+Double injection 1 mm,N2,19950,176.0,178.0,0.0
+Double injection 1 mm,N2,19950,178.0,180.0,0.0
+Double injection 1 mm,N2,19950,180.0,182.0,0.0
+Double injection 1 mm,N2,19950,182.0,184.0,0.0
+Double injection 1 mm,N2,19950,184.0,186.0,0.0
+Double injection 1 mm,N2,19950,186.0,188.0,0.0
+Double injection 1 mm,N2,19950,188.0,190.0,0.0
+Double injection 1 mm,N2,19950,190.0,192.0,0.0
+Double injection 1 mm,N2,19950,192.0,194.0,0.0
+Double injection 1 mm,N2,19950,194.0,196.0,0.0
+Double injection 1 mm,N2,19950,196.0,198.0,0.0
+Double injection 1 mm,N2,19950,198.0,200.0,0.0
+Double injection 1 mm,N2,19950,200.0,202.0,0.0
+Double injection 1 mm,N2,19950,202.0,204.0,0.0
+Double injection 1 mm,N2,19950,204.0,206.0,0.0
+Double injection 1 mm,N2,19950,206.0,208.0,0.0
+Double injection 1 mm,N2,19950,208.0,210.0,0.0
+Double injection 1 mm,N2,19950,210.0,212.0,0.0
+Double injection 1 mm,N2,19950,212.0,214.0,0.0
+Double injection 1 mm,N2,19950,214.0,216.0,0.0
+Double injection 1 mm,N2,19950,216.0,218.0,0.0
+Double injection 1 mm,N2,19950,218.0,220.0,0.0
+Double injection 1 mm,N2,19950,220.0,222.0,0.0
+Double injection 1 mm,N2,19950,222.0,224.0,0.0
+Double injection 1 mm,N2,19950,224.0,226.0,0.0
+Double injection 1 mm,N2,19950,226.0,228.0,0.0
+Double injection 1 mm,N2,19950,228.0,230.0,0.0
+Double injection 1 mm,N2,19950,230.0,232.0,0.0
+Double injection 1 mm,N2,19950,232.0,234.0,0.0
+Double injection 1 mm,N2,19950,234.0,236.0,0.0
+Double injection 1 mm,N2,19950,236.0,238.0,0.0
+Double injection 1 mm,N2,19950,238.0,240.0,0.0
+Double injection 1 mm,N2,19950,240.0,242.0,0.0
+Double injection 1 mm,N2,19950,242.0,244.0,0.0
+Double injection 1 mm,N2,19950,244.0,246.0,0.0
+Double injection 1 mm,N2,19950,246.0,248.0,0.0
+Double injection 1 mm,N2,19950,248.0,250.0,0.0
+Double injection 1 mm,N2,19950,250.0,252.0,0.0
+Double injection 1 mm,N2,19950,252.0,254.0,0.0
+Double injection 1 mm,N2,19950,254.0,256.0,0.0
+Double injection 1 mm,N2,19950,256.0,258.0,0.0
+Double injection 1 mm,N2,19950,258.0,260.0,0.0
+Double injection 1 mm,N2,19950,260.0,262.0,0.0
+Double injection 1 mm,N2,19950,262.0,264.0,0.0
+Double injection 1 mm,N2,19950,264.0,266.0,0.0
+Double injection 1 mm,N2,19950,266.0,268.0,0.0
+Double injection 1 mm,N2,19950,268.0,270.0,0.0
+Double injection 1 mm,N2,19950,270.0,272.0,0.0
+Double injection 1 mm,N2,19950,272.0,274.0,0.0
+Double injection 1 mm,N2,19950,274.0,276.0,0.0
+Double injection 1 mm,N2,19950,276.0,278.0,0.0
+Double injection 1 mm,N2,19950,278.0,280.0,0.0
+Double injection 1 mm,N2,19950,280.0,282.0,0.0
+Double injection 1 mm,N2,19950,282.0,284.0,0.0
+Restricted control,N1,19950,0.0,2.0,0.0
+Restricted control,N1,19950,2.0,4.0,0.0
+Restricted control,N1,19950,4.0,6.0,0.0
+Restricted control,N1,19950,6.0,8.0,0.0
+Restricted control,N1,19950,8.0,10.0,0.0
+Restricted control,N1,19950,10.0,12.0,0.0
+Restricted control,N1,19950,12.0,14.0,0.0
+Restricted control,N1,19950,14.0,16.0,0.0
+Restricted control,N1,19950,16.0,18.0,0.0
+Restricted control,N1,19950,18.0,20.0,0.0
+Restricted control,N1,19950,20.0,22.0,0.0010638010746981754
+Restricted control,N1,19950,22.0,24.0,0.0010021869991574254
+Restricted control,N1,19950,24.0,26.0,9.868302017903554e-05
+Restricted control,N1,19950,26.0,28.0,0.0003275823198105672
+Restricted control,N1,19950,28.0,30.0,0.0
+Restricted control,N1,19950,30.0,32.0,0.0
+Restricted control,N1,19950,32.0,34.0,0.0
+Restricted control,N1,19950,34.0,36.0,0.0
+Restricted control,N1,19950,36.0,38.0,0.0
+Restricted control,N1,19950,38.0,40.0,0.0010381359332700775
+Restricted control,N1,19950,40.0,42.0,0.0
+Restricted control,N1,19950,42.0,44.0,6.73401846918711e-05
+Restricted control,N1,19950,44.0,46.0,0.0
+Restricted control,N1,19950,46.0,48.0,0.0
+Restricted control,N1,19950,48.0,50.0,0.0
+Restricted control,N1,19950,50.0,52.0,0.0
+Restricted control,N1,19950,52.0,54.0,0.0
+Restricted control,N1,19950,54.0,56.0,0.0
+Restricted control,N1,19950,56.0,58.0,0.0
+Restricted control,N1,19950,58.0,60.0,0.0
+Restricted control,N1,19950,60.0,62.0,0.0
+Restricted control,N1,19950,62.0,64.0,0.0
+Restricted control,N1,19950,64.0,66.0,0.0
+Restricted control,N1,19950,66.0,68.0,0.0
+Restricted control,N1,19950,68.0,70.0,0.0
+Restricted control,N1,19950,70.0,72.0,0.0
+Restricted control,N1,19950,72.0,74.0,0.0
+Restricted control,N1,19950,74.0,76.0,0.0
+Restricted control,N1,19950,76.0,78.0,0.0
+Restricted control,N1,19950,78.0,80.0,0.0
+Restricted control,N1,19950,80.0,82.0,0.0
+Restricted control,N1,19950,82.0,84.0,0.0
+Restricted control,N1,19950,84.0,86.0,0.0
+Restricted control,N1,19950,86.0,88.0,0.0
+Restricted control,N1,19950,88.0,90.0,0.0
+Restricted control,N1,19950,90.0,92.0,0.0
+Restricted control,N1,19950,92.0,94.0,0.0
+Restricted control,N1,19950,94.0,96.0,0.0
+Restricted control,N1,19950,96.0,98.0,0.0
+Restricted control,N1,19950,98.0,100.0,0.0
+Restricted control,N1,19950,100.0,102.0,0.0
+Restricted control,N1,19950,102.0,104.0,0.0
+Restricted control,N1,19950,104.0,106.0,0.0
+Restricted control,N1,19950,106.0,108.0,0.0
+Restricted control,N1,19950,108.0,110.0,0.0
+Restricted control,N1,19950,110.0,112.0,0.0
+Restricted control,N1,19950,112.0,114.0,0.0
+Restricted control,N1,19950,114.0,116.0,0.0
+Restricted control,N1,19950,116.0,118.0,0.0
+Restricted control,N1,19950,118.0,120.0,0.0
+Restricted control,N1,19950,120.0,122.0,0.0
+Restricted control,N1,19950,122.0,124.0,0.0
+Restricted control,N1,19950,124.0,126.0,0.0
+Restricted control,N1,19950,126.0,128.0,0.0
+Restricted control,N1,19950,128.0,130.0,0.0
+Restricted control,N1,19950,130.0,132.0,0.0
+Restricted control,N1,19950,132.0,134.0,0.0
+Restricted control,N1,19950,134.0,136.0,0.0
+Restricted control,N1,19950,136.0,138.0,0.0
+Restricted control,N1,19950,138.0,140.0,0.0
+Restricted control,N1,19950,140.0,142.0,0.0
+Restricted control,N1,19950,142.0,144.0,0.0
+Restricted control,N1,19950,144.0,146.0,0.0
+Restricted control,N1,19950,146.0,148.0,4.7225912409083314e-05
+Restricted control,N1,19950,148.0,150.0,0.0
+Restricted control,N1,19950,150.0,152.0,0.0
+Restricted control,N1,19950,152.0,154.0,0.0
+Restricted control,N1,19950,154.0,156.0,0.0
+Restricted control,N1,19950,156.0,158.0,0.00014690327401750648
+Restricted control,N1,19950,158.0,160.0,0.0
+Restricted control,N1,19950,160.0,162.0,0.0
+Restricted control,N1,19950,162.0,164.0,0.00010136460609167256
+Restricted control,N1,19950,164.0,166.0,0.0002642485062255098
+Restricted control,N1,19950,166.0,168.0,0.0006248659835218018
+Restricted control,N1,19950,168.0,170.0,0.0007423758375046186
+Restricted control,N1,19950,170.0,172.0,0.0004460684799893434
+Restricted control,N1,19950,172.0,174.0,0.001006476102235327
+Restricted control,N1,19950,174.0,176.0,0.0010227399927342238
+Restricted control,N1,19950,176.0,178.0,0.004278029172753337
+Restricted control,N1,19950,178.0,180.0,0.004263873767272787
+Restricted control,N1,19950,180.0,182.0,0.005128683218596976
+Restricted control,N1,19950,182.0,184.0,0.0037479662115357873
+Restricted control,N1,19950,184.0,186.0,0.005243699955009184
+Restricted control,N1,19950,186.0,188.0,0.005305214817508792
+Restricted control,N1,19950,188.0,190.0,0.006191180328534149
+Restricted control,N1,19950,190.0,192.0,0.011630814515517063
+Restricted control,N1,19950,192.0,194.0,0.011415543777734967
+Restricted control,N1,19950,194.0,196.0,0.021899769720917228
+Restricted control,N1,19950,196.0,198.0,0.022641900628592088
+Restricted control,N1,19950,198.0,200.0,0.03367999523973782
+Restricted control,N1,19950,200.0,202.0,0.04162268625684684
+Restricted control,N1,19950,202.0,204.0,0.04758534165576597
+Restricted control,N1,19950,204.0,206.0,0.0669781717925472
+Restricted control,N1,19950,206.0,208.0,0.08977902277115735
+Restricted control,N1,19950,208.0,210.0,0.11652819227013034
+Restricted control,N1,19950,210.0,212.0,0.1371284650843535
+Restricted control,N1,19950,212.0,214.0,0.17252449946797843
+Restricted control,N1,19950,214.0,216.0,0.21674857480181164
+Restricted control,N1,19950,216.0,218.0,0.28092790068565443
+Restricted control,N1,19950,218.0,220.0,0.38982451661890893
+Restricted control,N1,19950,220.0,222.0,0.47297601042535864
+Restricted control,N1,19950,222.0,224.0,0.5795696300086082
+Restricted control,N1,19950,224.0,226.0,0.6666932099742855
+Restricted control,N1,19950,226.0,228.0,0.7204841866521545
+Restricted control,N1,19950,228.0,230.0,0.7130435006273403
+Restricted control,N1,19950,230.0,232.0,0.7255115012917681
+Restricted control,N1,19950,232.0,234.0,0.7552991209707587
+Restricted control,N1,19950,234.0,236.0,0.8337627707151096
+Restricted control,N1,19950,236.0,238.0,0.8621269846548643
+Restricted control,N1,19950,238.0,240.0,0.8088706964363688
+Restricted control,N1,19950,240.0,242.0,0.9646992457611319
+Restricted control,N1,19950,242.0,244.0,0.844988010137758
+Restricted control,N1,19950,244.0,246.0,1.0035595442563654
+Restricted control,N1,19950,246.0,248.0,0.9178990018711133
+Restricted control,N1,19950,248.0,250.0,0.9921790247574354
+Restricted control,N1,19950,250.0,252.0,0.9330090864817606
+Restricted control,N1,19950,252.0,254.0,0.9096091867560716
+Restricted control,N1,19950,254.0,256.0,0.8745284146758134
+Restricted control,N1,19950,256.0,258.0,0.8523511505937762
+Restricted control,N1,19950,258.0,260.0,0.8452870141893705
+Restricted control,N1,19950,260.0,262.0,0.7849861558654752
+Restricted control,N1,19950,262.0,264.0,0.6651044072506842
+Restricted control,N1,19950,264.0,266.0,0.6395418164130788
+Restricted control,N1,19950,266.0,268.0,0.4941138455107392
+Restricted control,N1,19950,268.0,270.0,0.3382433581770279
+Restricted control,N1,19950,270.0,272.0,0.1560131615718383
+Restricted control,N1,19950,272.0,274.0,0.037288006562164355
+Restricted control,N1,19950,274.0,276.0,0.0
+Restricted control,N1,19950,276.0,278.0,0.0
+Restricted control,N1,19950,278.0,280.0,0.0
+Restricted control,N1,19950,280.0,282.0,0.0
+Restricted control,N1,19950,282.0,284.0,0.0
+Flat pre-K,N1,19950,0.0,2.0,0.0
+Flat pre-K,N1,19950,2.0,4.0,0.0
+Flat pre-K,N1,19950,4.0,6.0,0.0
+Flat pre-K,N1,19950,6.0,8.0,0.0
+Flat pre-K,N1,19950,8.0,10.0,0.0
+Flat pre-K,N1,19950,10.0,12.0,0.0
+Flat pre-K,N1,19950,12.0,14.0,0.0
+Flat pre-K,N1,19950,14.0,16.0,0.0
+Flat pre-K,N1,19950,16.0,18.0,0.0
+Flat pre-K,N1,19950,18.0,20.0,0.0
+Flat pre-K,N1,19950,20.0,22.0,2.7983167023914772
+Flat pre-K,N1,19950,22.0,24.0,2.846235883960494
+Flat pre-K,N1,19950,24.0,26.0,2.982650979404915
+Flat pre-K,N1,19950,26.0,28.0,2.871488458242462
+Flat pre-K,N1,19950,28.0,30.0,2.6257795122822785
+Flat pre-K,N1,19950,30.0,32.0,2.2446288764627536
+Flat pre-K,N1,19950,32.0,34.0,2.0970486918654387
+Flat pre-K,N1,19950,34.0,36.0,1.8896074810990413
+Flat pre-K,N1,19950,36.0,38.0,1.8126926641691021
+Flat pre-K,N1,19950,38.0,40.0,1.7255431436813389
+Flat pre-K,N1,19950,40.0,42.0,1.807699566243052
+Flat pre-K,N1,19950,42.0,44.0,1.8335440646904928
+Flat pre-K,N1,19950,44.0,46.0,1.980737912926564
+Flat pre-K,N1,19950,46.0,48.0,2.1738326400814074
+Flat pre-K,N1,19950,48.0,50.0,2.650583847782059
+Flat pre-K,N1,19950,50.0,52.0,2.815560415500741
+Flat pre-K,N1,19950,52.0,54.0,2.2739774143003046
+Flat pre-K,N1,19950,54.0,56.0,2.008561206225828
+Flat pre-K,N1,19950,56.0,58.0,2.0455793109301723
+Flat pre-K,N1,19950,58.0,60.0,1.8510964053483008
+Flat pre-K,N1,19950,60.0,62.0,1.5325245760017339
+Flat pre-K,N1,19950,62.0,64.0,1.4318753389934997
+Flat pre-K,N1,19950,64.0,66.0,1.2806010070659752
+Flat pre-K,N1,19950,66.0,68.0,0.987380436045072
+Flat pre-K,N1,19950,68.0,70.0,0.8465114201996613
+Flat pre-K,N1,19950,70.0,72.0,0.897186640513695
+Flat pre-K,N1,19950,72.0,74.0,0.6805622662940465
+Flat pre-K,N1,19950,74.0,76.0,0.7026035239761157
+Flat pre-K,N1,19950,76.0,78.0,0.73481037084359
+Flat pre-K,N1,19950,78.0,80.0,0.6105151130740651
+Flat pre-K,N1,19950,80.0,82.0,0.7006836056675354
+Flat pre-K,N1,19950,82.0,84.0,0.7040854293459944
+Flat pre-K,N1,19950,84.0,86.0,0.6358568144558205
+Flat pre-K,N1,19950,86.0,88.0,0.6079708886956325
+Flat pre-K,N1,19950,88.0,90.0,0.5661143202778902
+Flat pre-K,N1,19950,90.0,92.0,0.5558824868063539
+Flat pre-K,N1,19950,92.0,94.0,0.5739267034846165
+Flat pre-K,N1,19950,94.0,96.0,0.5548899628485415
+Flat pre-K,N1,19950,96.0,98.0,0.5674237913669273
+Flat pre-K,N1,19950,98.0,100.0,0.5700947813345039
+Flat pre-K,N1,19950,100.0,102.0,0.567672142183909
+Flat pre-K,N1,19950,102.0,104.0,0.5497296342564155
+Flat pre-K,N1,19950,104.0,106.0,0.5374595246956559
+Flat pre-K,N1,19950,106.0,108.0,0.5588925984999733
+Flat pre-K,N1,19950,108.0,110.0,0.5552479824478169
+Flat pre-K,N1,19950,110.0,112.0,0.5543781878214986
+Flat pre-K,N1,19950,112.0,114.0,0.5522008163260494
+Flat pre-K,N1,19950,114.0,116.0,0.5480643631335056
+Flat pre-K,N1,19950,116.0,118.0,0.5487727024532774
+Flat pre-K,N1,19950,118.0,120.0,0.55426379981418
+Flat pre-K,N1,19950,120.0,122.0,0.5632237897751367
+Flat pre-K,N1,19950,122.0,124.0,0.5270513565828026
+Flat pre-K,N1,19950,124.0,126.0,0.5238169973320339
+Flat pre-K,N1,19950,126.0,128.0,0.5267280287803686
+Flat pre-K,N1,19950,128.0,130.0,0.5194587854803103
+Flat pre-K,N1,19950,130.0,132.0,0.5351296021771361
+Flat pre-K,N1,19950,132.0,134.0,0.5194625263874855
+Flat pre-K,N1,19950,134.0,136.0,0.5313461460113444
+Flat pre-K,N1,19950,136.0,138.0,0.5174038765411098
+Flat pre-K,N1,19950,138.0,140.0,0.5411600585845378
+Flat pre-K,N1,19950,140.0,142.0,0.5411630734509743
+Flat pre-K,N1,19950,142.0,144.0,0.5343613798419256
+Flat pre-K,N1,19950,144.0,146.0,0.5357085663463863
+Flat pre-K,N1,19950,146.0,148.0,0.5491336660875419
+Flat pre-K,N1,19950,148.0,150.0,0.5173433909640721
+Flat pre-K,N1,19950,150.0,152.0,0.5610004387088026
+Flat pre-K,N1,19950,152.0,154.0,0.5770314515049364
+Flat pre-K,N1,19950,154.0,156.0,0.5481473775038381
+Flat pre-K,N1,19950,156.0,158.0,0.5855453054890063
+Flat pre-K,N1,19950,158.0,160.0,0.5359343242241579
+Flat pre-K,N1,19950,160.0,162.0,0.5532585508405106
+Flat pre-K,N1,19950,162.0,164.0,0.5393170201439261
+Flat pre-K,N1,19950,164.0,166.0,0.4967690025981
+Flat pre-K,N1,19950,166.0,168.0,0.5442920806158895
+Flat pre-K,N1,19950,168.0,170.0,0.5725915202535532
+Flat pre-K,N1,19950,170.0,172.0,0.514415459880766
+Flat pre-K,N1,19950,172.0,174.0,0.5510903785250179
+Flat pre-K,N1,19950,174.0,176.0,0.5085005752210066
+Flat pre-K,N1,19950,176.0,178.0,0.509566285777268
+Flat pre-K,N1,19950,178.0,180.0,0.5250297868981733
+Flat pre-K,N1,19950,180.0,182.0,0.5808722964165867
+Flat pre-K,N1,19950,182.0,184.0,0.5522495822816182
+Flat pre-K,N1,19950,184.0,186.0,0.5374924739538613
+Flat pre-K,N1,19950,186.0,188.0,0.5293195495087559
+Flat pre-K,N1,19950,188.0,190.0,0.5432293903168386
+Flat pre-K,N1,19950,190.0,192.0,0.5564484497282365
+Flat pre-K,N1,19950,192.0,194.0,0.577041497992866
+Flat pre-K,N1,19950,194.0,196.0,0.5989327476092967
+Flat pre-K,N1,19950,196.0,198.0,0.6203546406081557
+Flat pre-K,N1,19950,198.0,200.0,0.6276778406895147
+Flat pre-K,N1,19950,200.0,202.0,0.6120093224651555
+Flat pre-K,N1,19950,202.0,204.0,0.6044720852222127
+Flat pre-K,N1,19950,204.0,206.0,0.6078960559224811
+Flat pre-K,N1,19950,206.0,208.0,0.5720421059355942
+Flat pre-K,N1,19950,208.0,210.0,0.6280701548124341
+Flat pre-K,N1,19950,210.0,212.0,0.6467016062767073
+Flat pre-K,N1,19950,212.0,214.0,0.675563000972673
+Flat pre-K,N1,19950,214.0,216.0,0.7263105968554981
+Flat pre-K,N1,19950,216.0,218.0,0.7106101366545232
+Flat pre-K,N1,19950,218.0,220.0,0.6708743438584577
+Flat pre-K,N1,19950,220.0,222.0,0.7058512437469204
+Flat pre-K,N1,19950,222.0,224.0,0.6848393623304645
+Flat pre-K,N1,19950,224.0,226.0,0.6574535453751622
+Flat pre-K,N1,19950,226.0,228.0,0.6465593805079095
+Flat pre-K,N1,19950,228.0,230.0,0.5988413838370832
+Flat pre-K,N1,19950,230.0,232.0,0.4842474375816721
+Flat pre-K,N1,19950,232.0,234.0,0.4348615109212801
+Flat pre-K,N1,19950,234.0,236.0,0.2833142124344761
+Flat pre-K,N1,19950,236.0,238.0,0.1723137716742542
+Flat pre-K,N1,19950,238.0,240.0,0.03130714873623219
+Flat pre-K,N1,19950,240.0,242.0,0.0
+Flat pre-K,N1,19950,242.0,244.0,0.0
+Flat pre-K,N1,19950,244.0,246.0,0.0
+Flat pre-K,N1,19950,246.0,248.0,0.0
+Flat pre-K,N1,19950,248.0,250.0,0.0
+Flat pre-K,N1,19950,250.0,252.0,0.0
+Flat pre-K,N1,19950,252.0,254.0,0.0
+Flat pre-K,N1,19950,254.0,256.0,0.0
+Flat pre-K,N1,19950,256.0,258.0,0.0
+Flat pre-K,N1,19950,258.0,260.0,0.0
+Flat pre-K,N1,19950,260.0,262.0,0.0
+Flat pre-K,N1,19950,262.0,264.0,0.0
+Flat pre-K,N1,19950,264.0,266.0,0.0
+Flat pre-K,N1,19950,266.0,268.0,0.0
+Flat pre-K,N1,19950,268.0,270.0,0.0
+Flat pre-K,N1,19950,270.0,272.0,0.0
+Flat pre-K,N1,19950,272.0,274.0,0.0
+Flat pre-K,N1,19950,274.0,276.0,0.0
+Flat pre-K,N1,19950,276.0,278.0,0.0
+Flat pre-K,N1,19950,278.0,280.0,0.0
+Flat pre-K,N1,19950,280.0,282.0,0.0
+Flat pre-K,N1,19950,282.0,284.0,0.0

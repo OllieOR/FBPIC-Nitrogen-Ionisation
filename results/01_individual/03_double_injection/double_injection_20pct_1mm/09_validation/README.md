@@ -1,0 +1,1 @@
+Original and restarted branches are compared independently at shared iterations, with the same leading-bunch detector on each. A restart matching the original at one iteration does not by itself establish long-term numerical convergence. No automatic physical equivalence is claimed.

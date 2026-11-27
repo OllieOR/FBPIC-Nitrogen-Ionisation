@@ -1,0 +1,13 @@
+case,rank,cohort,id,species,anchor_iteration,anchor_K_MeV,entry_outside_iteration,entry_inside_iteration,first_trapped_iteration,last_trapped_iteration,trapped_frames,residence_ps,event,restart_iteration,first_observed_iteration,last_observed_iteration,final_energy_rank,final_xi_um,final_min_separation_um,reference_iteration,reference_z_um,reference_min_separation_um
+Ionisation,1,early,1406000,nitrogen_electrons,6250,1.6337514037824326,6200,6250,6250,10050,77,0.6337717808764891,sustained entry,6000,6200,10750,,,,,,
+Ionisation,2,early,1727881,nitrogen_electrons,7050,1.1937015735238024,7000,7050,7050,10750,75,0.6170935761165817,sustained entry,6000,7000,10750,,,,,,
+Ionisation,3,early,1477433,nitrogen_electrons,6450,1.2284255369900325,6400,6450,6450,9800,68,0.5587198594569047,sustained entry,6000,6400,10750,,,,,,
+Ionisation,1,late,283983,nitrogen_electrons,10750,174.48775524462977,,,,,,,final energy with separation,6000,2000,10750,1,-8.185096487446117,0.1,,,
+Ionisation,2,late,311413,nitrogen_electrons,10750,173.132483193239,,,,,,,final energy with separation,6000,2000,10750,5,-8.083232124886194,0.1,,,
+Ionisation,3,late,280720,nitrogen_electrons,10750,170.774547674511,,,,,,,final energy with separation,6000,2000,10750,66,-8.292356212417758,0.1,,,
+R8,1,early,3000486,electrons,2270,18.98718548754765,2260,2270,2270,4400,102,0.3552457613860319,sustained entry,,2000,10750,,,,,,
+R8,2,early,3163125,electrons,2310,18.92492929310023,2300,2310,2310,4300,96,0.3318962747221613,sustained entry,,2000,10750,,,,,,
+R8,3,early,3369845,electrons,2310,17.69765309630183,2300,2310,2310,4300,96,0.3318962747221613,sustained entry,,2000,10750,,,,,,
+R8,1,late,3154002,electrons,10750,62.373939073200354,,,,,,,final energy with separation,,2000,10750,1,-14.783263187761918,0.1,2860,141.92129056739074,0.1
+R8,2,late,3275605,electrons,10750,54.53804050183332,,,,,,,final energy with separation,,2000,10750,14,-15.04172163121757,0.1,2860,141.8086259608119,0.1
+R8,3,late,3845600,electrons,10750,48.14819394947367,,,,,,,final energy with separation,,2000,10750,55,-15.297419486287367,0.1,2860,141.70451766649722,0.1

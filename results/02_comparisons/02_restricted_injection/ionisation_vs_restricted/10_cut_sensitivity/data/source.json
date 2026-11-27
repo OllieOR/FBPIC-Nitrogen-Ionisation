@@ -1,0 +1,13 @@
+{
+  "origin": "Original Nitrogen_Cut_Sensitivity computed table; copied from results/02_comparisons/nitrogen_cut_sensitivity_20261117_122042/tables/cut_sensitivity_all_snapshots.csv",
+  "original_settings": {
+    "species": "nitrogen_electrons",
+    "selected_mask": "positive q; u_z >= 1; saved longitudinal main-bunch rear/front planes; grid rmax when configured",
+    "charge_averaging": "weighted means, RMS, covariance and normalised emittance",
+    "window_source": "/home/ollie/fbpic-projects/nitrogen-ionization/results/02_comparisons/restricted_four_way_forward/01_wake/snapshots.csv",
+    "baseline_run": "/home/ollie/fbpic-projects/nitrogen-ionization/runs/ionization_run",
+    "restricted_run": "/home/ollie/fbpic-projects/nitrogen-ionization/runs/restricted_100um_run"
+  },
+  "selection_logic": "Values precomputed from original diagnostic particles: thresholds used K >= 20,50,100 MeV; near-axis cut uses K >= 20 MeV and r <= 2 um. Not recomputed from screenshots.",
+  "scope": "Self-contained archived-data plots only. No file IO outside Cut_Sensitivity at runtime."
+}

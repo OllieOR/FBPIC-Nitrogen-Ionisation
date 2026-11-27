@@ -1,0 +1,27 @@
+{
+  "window_source": "/home/ollie/fbpic-projects/nitrogen-ionization/results/02_comparisons/restricted_four_way_forward/01_wake/snapshots.csv",
+  "selection_charge_reference": "/home/ollie/fbpic-projects/nitrogen-ionization/results/02_comparisons/restricted_four_way_forward/03_electrons/data/bunch_evolution.csv",
+  "cases": {
+    "Unrestricted ionisation": "/home/ollie/fbpic-projects/nitrogen-ionization/runs/ionization_run",
+    "Original restricted": "/home/ollie/fbpic-projects/nitrogen-ionization/runs/restricted_100um_run"
+  },
+  "iterations": [
+    2000,
+    2200,
+    2400,
+    4000,
+    6000,
+    8000,
+    10750
+  ],
+  "field_mode": "m=0, on-axis and at valid particle radii",
+  "field_smoothing_sigma_um": 0.2,
+  "charge_bin_width_um": 0.2,
+  "radial_coverage_threshold": 0.99,
+  "near_axis_interpolation": "even-in-radius r^2 extrapolation to r=0 from the first two radial cells",
+  "outer_radius": "no extrapolation outside last saved radial cell centre; report missing charge",
+  "particle_selection": "leading-bunch windows; nitrogen electrons, u_z>=1, all radii",
+  "reference_energy_cut_MeV": 20.0,
+  "minimum_neff_for_field_statistics": 20,
+  "purpose": "Evidence consistent with beam loading; NOT causal measurement of unloaded wakefield"
+}

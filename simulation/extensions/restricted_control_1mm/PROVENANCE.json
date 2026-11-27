@@ -1,0 +1,24 @@
+{
+  "original_restricted_source_hash_sha256": "66f88b27fdcb165392d95fcd62e4eae26d643474756508ec291d9878265210ee",
+  "original_restricted_source": "Original archived source code and ionization_baseline_reference.json from Nitrogen_Ionisation_Clean.zip; matches saved run input fingerprint",
+  "comparison_source": "Second_Nitrogen_Injection_175_205um.zip, validated against actual completed original double run",
+  "length_reference": "Executed Nitrogen_Flat_PreK_1mm input in runs/restricted_100um_flat_pre_k_1mm_run/run_input.py",
+  "new_output": "runs/restricted_100um_1mm_matched_control",
+  "smoke_output": "runs/restricted_100um_1mm_matched_control_smoke",
+  "source_checkpoint_iteration": 10000,
+  "final_iteration": 20000,
+  "plasma_end_m": 0.0012,
+  "window_travel_m": 0.001,
+  "allowed_changed_parameters": [
+    "p_zmax",
+    "window_travel",
+    "N_step",
+    "last_snapshot"
+  ],
+  "species": [
+    "helium",
+    "nitrogen",
+    "electrons",
+    "nitrogen_electrons"
+  ]
+}

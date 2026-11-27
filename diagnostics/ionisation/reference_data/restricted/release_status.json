@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "histories": 55,
+  "unfiltered_period_steps": 200,
+  "identity_limit": "No duplicate IDs in audited files and constant observed weights; uniqueness alone does not prove absence of silent ID reuse.",
+  "release_limit": "Sampled positions and first appearances; no exact source-position or trapping-efficiency inference."
+}

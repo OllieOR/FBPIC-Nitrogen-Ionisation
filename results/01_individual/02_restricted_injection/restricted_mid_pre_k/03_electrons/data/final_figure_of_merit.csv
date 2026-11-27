@@ -1,0 +1,2 @@
+iteration,distance_from_entrance_um,selection_status,charge_pC,maximum_K_MeV,rms_spread_MeV,delta_E_over_E_peak,normalised_emittance_x_mm_mrad,normalised_emittance_y_mm_mrad,effective_macroparticles,F_pC_MeV_per_mm_mrad,case
+10750,530.6249999998902,resolved,145.73856637211532,190.51471980586675,44.66589773213457,0.23444853908217078,12.708006050767917,4.494068984000353,66618.61687942909,15671.007728797147,Mid pre-K
