@@ -35,16 +35,16 @@ from scipy.constants import c, e, m_e
 MC2_MEV = m_e * c * c / e / 1.0e6
 
 REFERENCE = (
-    PROJECT / "results/02_comparisons/02_restricted_injection/restricted_profiles_four_way_forward/01_wake/snapshots.csv"
+    PROJECT / "results/comparisons/restricted_profiles_four_way_forward/01_wake/snapshots.csv"
 )
 REFERENCE_SOURCE = (
-    PROJECT / "results/02_comparisons/02_restricted_injection/restricted_profiles_four_way_forward/source.json"
+    PROJECT / "results/comparisons/restricted_profiles_four_way_forward/source.json"
 )
 REFERENCE_BEAM = (
     PROJECT
-    / "results/02_comparisons/02_restricted_injection/restricted_profiles_four_way_forward/03_electrons/data/bunch_evolution.csv"
+    / "results/comparisons/restricted_profiles_four_way_forward/03_electrons/data/bunch_evolution.csv"
 )
-DEFAULT_OUTPUT = PROJECT / "results/02_comparisons/02_restricted_injection/ionisation_vs_restricted/07_field_and_charge"
+DEFAULT_OUTPUT = PROJECT / "results/comparisons/ionisation_vs_restricted/07_field_and_charge"
 MIN_RADIAL_COVERAGE = 0.99  # Below 99% charge coverage, suppress radial field statistics.
 
 CASE_DATA = (

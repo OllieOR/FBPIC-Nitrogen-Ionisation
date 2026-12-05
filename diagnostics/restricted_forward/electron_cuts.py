@@ -216,8 +216,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     project = args.project.expanduser().resolve()
     result_root = project / "results"
-    parent = result_root / "02_comparisons"
-    output = parent / "02_restricted_injection" / combined.RESULT_NAME
+    parent = result_root / "comparisons"
+    output = parent / combined.RESULT_NAME
     if not output.exists() and (parent / combined.RESULT_NAME).is_dir():
         output = parent / combined.RESULT_NAME
     cases = (*square.CASES.values(), square.UNRESTRICTED)

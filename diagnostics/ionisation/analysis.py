@@ -24,9 +24,9 @@ from diagnostics import (
 ROOT = Path(__file__).resolve().parents[2]
 DATA = Path(__file__).resolve().parent / "reference_data"
 ACTIVE_RESULTS = {
-    "ionisation": "01_individual/01_baselines/ionisation_baseline",
-    "r8": "02_comparisons/01_injection_methods/ionisation_vs_r8",
-    "restricted": "02_comparisons/02_restricted_injection/ionisation_vs_restricted",
+    "ionisation": "individual/ionisation_baseline",
+    "r8": "comparisons/ionisation_vs_r8",
+    "restricted": "comparisons/ionisation_vs_restricted",
 }
 CASES = {
     "ionisation": "ionisation",

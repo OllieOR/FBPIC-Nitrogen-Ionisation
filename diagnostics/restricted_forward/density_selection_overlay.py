@@ -134,8 +134,8 @@ def render(rows, path):
 
 def run(project, iterations):
     result_root = project / "results"
-    parent = result_root / "02_comparisons"
-    output = parent / "02_restricted_injection" / combined.RESULT_NAME
+    parent = result_root / "comparisons"
+    output = parent / combined.RESULT_NAME
     legacy = parent / combined.RESULT_NAME
     if not output.exists() and legacy.is_dir():
         output = legacy

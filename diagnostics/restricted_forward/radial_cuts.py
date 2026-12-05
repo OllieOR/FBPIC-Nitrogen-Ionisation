@@ -282,8 +282,8 @@ def run(project, minimum_energy=combined.ENERGY_MIN, gap_charge_percentages=()):
         for value in percentages
     ]
     result_root = project / 'results'
-    parent = result_root / '02_comparisons'
-    output = parent / '02_restricted_injection' / combined.RESULT_NAME
+    parent = result_root / 'comparisons'
+    output = parent / combined.RESULT_NAME
     if not output.exists() and (parent / combined.RESULT_NAME).is_dir():
         output = parent / combined.RESULT_NAME
     electrons_folder = output / '03_electrons'

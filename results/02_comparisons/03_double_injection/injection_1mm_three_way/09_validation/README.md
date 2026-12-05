@@ -1,1 +1,0 @@
-Overlap compares only the double and restricted checkpoint continuations at shared iterations. Flat pre-K was a fresh run from zero. Coincident initial snapshots are not proof of full physical or numerical convergence.

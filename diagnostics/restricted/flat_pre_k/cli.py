@@ -85,7 +85,7 @@ def main(project):
             if compare:
                 ordered = tuple(runs.values())
                 stages, phase, span = comparison_plan(*ordered)
-                comparison_parent = parent / "02_comparisons/02_restricted_injection"
+                comparison_parent = parent / "comparisons"
                 comparison_parent.mkdir(parents=True, exist_ok=True)
                 name = (
                     "restricted_profiles_three_way"
@@ -94,7 +94,7 @@ def main(project):
                 )
                 build(comparison_parent, name, ordered, stages, phase, span)
             if args.case in ("all", "individual", *CASES):
-                individual_parent = parent / "01_individual/02_restricted_injection"
+                individual_parent = parent / "individual"
                 individual_parent.mkdir(parents=True, exist_ok=True)
                 for key in (key for key in selected if key in CASES):
                     run = runs[key]

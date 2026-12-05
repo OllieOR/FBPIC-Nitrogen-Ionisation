@@ -54,7 +54,7 @@ def locate(project: Path, specified=None):
         (
             specified
             or project
-            / "results/02_comparisons/02_restricted_injection/restricted_profiles_four_way_forward/01_wake/snapshots.csv"
+            / "results/comparisons/restricted_profiles_four_way_forward/01_wake/snapshots.csv"
         )
         .expanduser()
         .resolve()

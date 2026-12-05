@@ -143,7 +143,7 @@ def execute(args):
     if args.dry_run:
         return None
 
-    default = project / "results/02_comparisons/02_restricted_injection/ionisation_vs_restricted/10_cut_sensitivity"
+    default = project / "results/comparisons/ionisation_vs_restricted/10_cut_sensitivity"
     parent = (args.output_parent or default).expanduser().resolve()
     for item in cases.values():
         run = item["path"]

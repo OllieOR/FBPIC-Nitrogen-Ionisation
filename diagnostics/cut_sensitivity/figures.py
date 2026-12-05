@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt
 
 ROOT = (
     Path(__file__).resolve().parents[2]
-    / "results/02_comparisons/02_restricted_injection/ionisation_vs_restricted/10_cut_sensitivity"
+    / "results/comparisons/ionisation_vs_restricted/10_cut_sensitivity"
 )
 INPUT = ROOT / "data/cut_sensitivity.csv"
 

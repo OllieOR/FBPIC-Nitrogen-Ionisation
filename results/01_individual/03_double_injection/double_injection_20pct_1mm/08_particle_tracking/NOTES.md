@@ -1,1 +1,0 @@
-Fixed IDs are selected near the axis (r <= 2 µm) at iterations 10750 and 19950, with K >= 20 MeV; they are then followed without re-ranking. An absent record reflects the saved forward-particle selection, not necessarily physical loss. N1 and N2 ID namespaces are distinct. Gathered Ez is the saved particle E/z and differs from the smoothed on-axis field.

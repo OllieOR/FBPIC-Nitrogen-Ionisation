@@ -252,12 +252,12 @@ def main():
     for key, (label, _, _) in cases.items():
         parser.add_argument(f"--{key}-run", type=Path, help=f"Use this saved run for {label}.")
     parser.add_argument("--output-name", default="restricted_profiles_four_way_square",
-                        help="Name of a new folder under results/02_comparisons/02_restricted_injection.")
+                        help="Name of a new folder under results/comparisons.")
     args = parser.parse_args()
     if Path(args.output_name).name != args.output_name or args.output_name in ("", ".", ".."):
         parser.error("--output-name must be a single folder name.")
     project = args.project.expanduser().resolve()
-    output = project / "results/02_comparisons/02_restricted_injection" / args.output_name
+    output = project / "results/comparisons" / args.output_name
 
     try:
         if output.exists() or output.is_symlink():

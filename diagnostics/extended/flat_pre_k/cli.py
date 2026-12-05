@@ -102,8 +102,8 @@ def main(project):
                 label, output_name = "Flat pre-K vs original restricted", COMPARE_OUTPUT
             else:
                 _, label, output_name, _ = CASES[case]
-            category = "02_comparisons" if paired else "01_individual"
-            group = parent / category / "02_restricted_injection"
+            category = "comparisons" if paired else "individual"
+            group = parent / category
             group.mkdir(parents=True, exist_ok=True)
             output = group / output_name
             try:

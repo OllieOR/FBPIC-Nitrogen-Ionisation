@@ -16,7 +16,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 import numpy as np
 
-from diagnostics.injection_1mm.analysis.core import particles as leading
+from diagnostics.common.leading import particles as leading
 from diagnostics.restricted_forward.flat_pre_k.measurements import statistics
 from diagnostics.result_layout import staged_results
 
@@ -351,8 +351,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     project = args.project.expanduser().resolve()
     result_root = project / "results"
-    parent = result_root / "02_comparisons"
-    output = parent / "02_restricted_injection" / RESULT_NAME
+    parent = result_root / "comparisons"
+    output = parent / RESULT_NAME
     if not output.exists() and (parent / RESULT_NAME).is_dir():
         output = parent / RESULT_NAME
     try:

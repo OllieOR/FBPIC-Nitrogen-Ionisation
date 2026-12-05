@@ -177,7 +177,7 @@ def main():
         if args.dry_run:
             return 0
         results = [scan(run, selected) for run in runs]
-        parent = project / "results/02_comparisons/02_restricted_injection"
+        parent = project / "results/comparisons"
         parent.mkdir(parents=True, exist_ok=True)
         stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")
         name = f"restricted_three_way_1mm_radial_{stamp}"

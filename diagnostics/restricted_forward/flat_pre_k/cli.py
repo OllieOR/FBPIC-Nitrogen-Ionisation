@@ -64,7 +64,7 @@ def main(project):
                 print(f"Reading {label} from {path}", flush=True)
                 runs.append(Run(path.expanduser().resolve(), label, profile, args.allow_partial))
             stages, phase, span = comparison_plan(*runs)
-            comparison_parent = parent / "02_comparisons/02_restricted_injection"
+            comparison_parent = parent / "comparisons"
             comparison_parent.mkdir(parents=True, exist_ok=True)
             build(
                 comparison_parent, "restricted_profiles_four_way_forward", runs, stages, phase, span

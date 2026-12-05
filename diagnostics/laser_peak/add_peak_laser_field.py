@@ -274,8 +274,8 @@ def add_plots(project, explicit):
         raise FileNotFoundError(f"Could not find the ionisation results at {results}")
     folders = sorted(
         folder
-        for group in ("01_individual", "02_comparisons")
-        for folder in (results / group).glob("*/*/02_laser")
+        for group in ("individual", "comparisons")
+        for folder in (results / group).glob("*/02_laser")
         if folder.is_dir()
     )
     if not folders:

@@ -1,0 +1,138 @@
+{
+  "selection_confirmed": false,
+  "optical_reference_confirmed": false,
+  "cases": {
+    "flat_pre_k": {
+      "short": [
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "spot": null,
+            "field": null,
+            "optical": null
+          }
+        },
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "charge": null,
+            "energy": null
+          }
+        }
+      ],
+      "extended": [
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "spot": null,
+            "field": null,
+            "optical": null
+          }
+        },
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "charge": null,
+            "energy": null
+          }
+        }
+      ]
+    },
+    "mid_pre_k": {
+      "short": [
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "spot": null,
+            "field": null,
+            "optical": null
+          }
+        },
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "charge": null,
+            "energy": null
+          }
+        }
+      ],
+      "extended": [
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "spot": null,
+            "field": null,
+            "optical": null
+          }
+        },
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "charge": null,
+            "energy": null
+          }
+        }
+      ]
+    },
+    "original_restricted": {
+      "short": [
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "spot": null,
+            "field": null,
+            "optical": null
+          }
+        },
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "charge": null,
+            "energy": null
+          }
+        }
+      ],
+      "extended": [
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "spot": null,
+            "field": null,
+            "optical": null
+          }
+        },
+        {
+          "path": null,
+          "filters": {},
+          "iteration_column": null,
+          "columns": {
+            "charge": null,
+            "energy": null
+          }
+        }
+      ]
+    }
+  }
+}
